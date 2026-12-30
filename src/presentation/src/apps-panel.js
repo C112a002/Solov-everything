@@ -129,13 +129,13 @@ function build() {
       target: "_blank",
       rel: "noopener noreferrer",
       title: "Open in a new tab",
-      "aria-label": "Open Puter apps in a new tab",
+      "aria-label": "Open Solov 索洛夫 apps in a new tab",
     },
     icon("ExternalLink", 16),
   );
   frame = el("iframe", {
     class: "apps-frame",
-    title: "Your Puter apps",
+    title: "Your Solov 索洛夫 apps",
     referrerpolicy: "strict-origin-when-cross-origin",
     allow: "clipboard-read; clipboard-write",
   });

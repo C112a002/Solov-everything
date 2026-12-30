@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-TW">
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -8,16 +8,14 @@
     />
     <meta
       name="description"
-      content="A quiet space for your next big idea. Create, edit, and present real .pptx files with Presentation on Puter."
+      content="A quiet space for your next big idea. Create, edit, and present real .pptx files with Solov 索洛夫 簡報."
     />
     <meta name="theme-color" content="#c44730" />
-    <title>Presentation</title>
-    <link rel="canonical" href="https://presentation.puter.com/" />
-    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
-    <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
+    <title>Solov 索洛夫 · 簡報</title>
     <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/solov-icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/solov-icon.svg" />
+    <meta name="apple-mobile-web-app-title" content="Solov 索洛夫" />
     <script>
       // The saved appearance applies before the first paint, so a dark
       // window does not flash light while the app loads.
@@ -51,6 +49,7 @@
       plausible.init()
     </script>
     <script type="module" src="/src/i18n-zh-tw.js"></script>
+    <script type="module" src="/src/solov-ui.js"></script>
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
@@ -139,6 +138,6 @@
     <div id="app"></div>
     <div id="drop-overlay" aria-hidden="true"><p></p></div>
     <div id="toast" role="status" aria-live="polite" popover="manual"></div>
-    <noscript>Enable JavaScript to use Presentation.</noscript>
+    <noscript>Enable JavaScript to use Solov 索洛夫 簡報.</noscript>
   </body>
 </html>

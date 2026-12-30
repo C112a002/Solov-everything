@@ -1,21 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-TW">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
-  <title>Documents</title>
-  <meta name="description" content="A fast, private word processor. Real .docx files, saved to your own Puter cloud." />
-  <link rel="canonical" href="https://documents.puter.com/" />
+  <title>Solov 索洛夫 · 文件</title>
+  <meta name="description" content="A fast, private word processor. Real .docx files, saved to your own Solov 索洛夫 cloud." />
   <meta name="theme-color" content="#375f91" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Documents" />
+  <meta name="apple-mobile-web-app-title" content="Solov 索洛夫" />
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
-  <link rel="icon" href="./favicon-32x32.png" type="image/png" sizes="32x32" />
-  <link rel="icon" href="./favicon-16x16.png" type="image/png" sizes="16x16" />
-  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" href="./solov-icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./solov-icon.svg" />
   <script>
     // Apply the saved theme before first paint to avoid a flash.
     (() => {
@@ -28,6 +25,7 @@
   </script>
   <script src="https://js.puter.com/v2/" defer></script>
   <script type="module" src="/src/i18n-zh-tw.js"></script>
+  <script type="module" src="/src/solov-ui.js"></script>
   <script type="module" src="/src/main.js"></script>
   <!-- Privacy-friendly analytics by Plausible -->
   <script async src="https://plausible.io/js/pa-PBhWiJH87qay3hswwlfJa.js"></script>
@@ -59,7 +57,7 @@
   <div id="app" class="app">
     <div class="boot-splash" id="boot-splash" aria-hidden="true">
       <div class="boot-mark">
-        <img src="./icons/icon-192.png" width="64" height="64" alt="" />
+        <img src="./solov-icon.svg" width="64" height="64" alt="" />
       </div>
     </div>
   </div>

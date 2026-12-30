@@ -86,7 +86,7 @@ function build() {
     title: 'Open in new tab', 'aria-label': 'Open apps in a new tab',
   });
   frame = el('iframe.apps-frame', {
-    title: 'Your Puter apps', referrerpolicy: 'strict-origin-when-cross-origin', allow: 'clipboard-read; clipboard-write',
+    title: 'Your Solov 索洛夫 apps', referrerpolicy: 'strict-origin-when-cross-origin', allow: 'clipboard-read; clipboard-write',
   });
   const body = el('div.apps-panel-body.is-loading', {},
     el('div.apps-panel-loading', { role: 'status', 'aria-label': 'Loading apps' },

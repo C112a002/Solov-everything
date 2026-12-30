@@ -1,27 +1,18 @@
 {
-  "name": "Notes",
-  "short_name": "Notes",
-  "description": "A free-form digital notebook stored in your own Puter cloud.",
+  "name": "Solov Notes",
+  "short_name": "Solov",
+  "description": "Solov 索洛夫筆記：筆記本、章節與頁面，支援標籤、墨跡、表格與搜尋，儲存在你自己的雲端。",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f5f5f5",
   "theme_color": "#7e2fa8",
   "icons": [
     {
-      "src": "favicon.svg",
+      "src": "solov-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
     }
-  ]
+  ],
+  "lang": "zh-TW"
 }

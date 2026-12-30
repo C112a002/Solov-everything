@@ -145,7 +145,7 @@ function build() {
   );
   frame = el('iframe', {
     class: 'apps-frame',
-    title: 'Your Puter apps',
+    title: 'Solov 索洛夫應用程式',
     referrerpolicy: 'strict-origin-when-cross-origin',
     allow: 'clipboard-read; clipboard-write',
   });

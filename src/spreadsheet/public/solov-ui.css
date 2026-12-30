@@ -1,0 +1,92 @@
+/* Solov 索洛夫 interface layer: liquid-glass brand pill, spotlight hover,
+   spring micro-interactions. Vanilla equivalents of the React animation
+   libraries (liquid glass / motion / animate-ui / magic-ui spotlight). */
+:root { --solov-accent: #356d49; --solov-accent-2: #5aa469; }
+
+.solov-brand {
+  position: fixed; left: 14px; bottom: 14px; z-index: 2147483000;
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 7px 14px 7px 8px; border-radius: 999px; cursor: pointer;
+  font: 600 13.5px/1.2 system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  color: #17211b;
+  background: linear-gradient(135deg, rgba(255,255,255,.62), rgba(255,255,255,.34));
+  -webkit-backdrop-filter: blur(18px) saturate(1.7);
+  backdrop-filter: blur(18px) saturate(1.7);
+  border: 1px solid rgba(255,255,255,.65);
+  box-shadow: 0 10px 32px rgba(20,40,28,.20), inset 0 1px 0 rgba(255,255,255,.85), inset 0 -1px 0 rgba(255,255,255,.25);
+  transition: transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s cubic-bezier(.22,1,.36,1);
+  animation: solov-rise .7s cubic-bezier(.22,1,.36,1) both;
+  user-select: none; -webkit-user-select: none; touch-action: manipulation;
+}
+.solov-brand::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(120px circle at var(--mx, 50%) var(--my, 50%), rgba(255,255,255,.55), transparent 65%);
+  opacity: 0; transition: opacity .35s ease;
+}
+.solov-brand:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 16px 40px rgba(20,40,28,.26), inset 0 1px 0 rgba(255,255,255,.9); }
+.solov-brand:hover::before { opacity: 1; }
+.solov-brand:active { transform: scale(.97); }
+.solov-brand img, .solov-brand svg { width: 26px; height: 26px; border-radius: 8px; display: block; }
+.solov-brand .solov-brand-app { opacity: .62; font-weight: 500; }
+@media (prefers-color-scheme: dark) {
+  .solov-brand { color: #eef5f0; background: linear-gradient(135deg, rgba(38,48,42,.62), rgba(24,32,28,.42)); border-color: rgba(255,255,255,.22); }
+}
+@keyframes solov-rise { from { opacity: 0; transform: translateY(18px) scale(.92); } to { opacity: 1; transform: none; } }
+
+.solov-about {
+  position: fixed; left: 14px; bottom: 66px; z-index: 2147483000; width: min(300px, calc(100vw - 28px));
+  padding: 16px 18px; border-radius: 20px; color: #17211b;
+  font: 400 13.5px/1.55 system-ui, -apple-system, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  background: linear-gradient(150deg, rgba(255,255,255,.78), rgba(255,255,255,.52));
+  -webkit-backdrop-filter: blur(22px) saturate(1.8);
+  backdrop-filter: blur(22px) saturate(1.8);
+  border: 1px solid rgba(255,255,255,.7);
+  box-shadow: 0 22px 54px rgba(20,40,28,.28), inset 0 1px 0 rgba(255,255,255,.9);
+  transform-origin: 24px 100%;
+  animation: solov-pop .5s cubic-bezier(.34,1.4,.64,1) both;
+}
+.solov-about h2 { margin: 0 0 6px; font-size: 16px; }
+.solov-about p { margin: 0; opacity: .78; }
+.solov-about .solov-about-close {
+  margin-top: 12px; border: 0; border-radius: 999px; padding: 7px 16px; cursor: pointer;
+  background: var(--solov-accent); color: #fff; font: inherit; font-weight: 600;
+  transition: transform .35s cubic-bezier(.22,1,.36,1), filter .35s ease;
+}
+.solov-about .solov-about-close:hover { filter: brightness(1.1); }
+.solov-about .solov-about-close:active { transform: scale(.95); }
+@media (prefers-color-scheme: dark) {
+  .solov-about { color: #eef5f0; background: linear-gradient(150deg, rgba(40,52,45,.82), rgba(26,34,30,.62)); border-color: rgba(255,255,255,.22); }
+}
+@keyframes solov-pop { from { opacity: 0; transform: translateY(10px) scale(.9); } to { opacity: 1; transform: none; } }
+
+/* Entrance for dialogs / menus / popovers added after load. */
+.solov-enter { animation: solov-enter .38s cubic-bezier(.22,1,.36,1) both; }
+@keyframes solov-enter { from { opacity: 0; transform: translateY(8px) scale(.975); } to { opacity: 1; transform: none; } }
+
+/* Spring micro-interactions on interactive elements (transform only, so
+   dense toolbars keep their layout and colors). */
+button, [role="button"], [role="tab"], [role="menuitem"], summary {
+  transition: transform .32s cubic-bezier(.22,1,.36,1), background-color .25s ease, box-shadow .32s cubic-bezier(.22,1,.36,1), opacity .25s ease;
+}
+button:active, [role="button"]:active, [role="tab"]:active, [role="menuitem"]:active { transform: scale(.97); }
+input[type="checkbox"], input[type="radio"] { transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+input[type="checkbox"]:checked, input[type="radio"]:checked { transform: scale(1.14); }
+[role="switch"] { transition: transform .4s cubic-bezier(.34,1.56,.64,1), background-color .3s ease; }
+[role="switch"]:active { transform: scale(.94); }
+:focus-visible { outline: 2px solid var(--solov-accent); outline-offset: 2px; }
+
+/* Spotlight cards: JS tracks the pointer into --mx/--my. */
+.solov-spotlight { position: relative; }
+.solov-spotlight::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(220px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--solov-accent) 16%, transparent), transparent 68%);
+  opacity: 0; transition: opacity .35s ease;
+}
+.solov-spotlight:hover::after { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .solov-brand, .solov-about, .solov-enter { animation: none !important; }
+  .solov-brand, .solov-brand::before, button, [role="button"], [role="tab"], [role="menuitem"],
+  input[type="checkbox"], input[type="radio"], [role="switch"], .solov-spotlight::after { transition: none !important; }
+  .solov-brand:hover, button:active, [role="button"]:active { transform: none !important; }
+}

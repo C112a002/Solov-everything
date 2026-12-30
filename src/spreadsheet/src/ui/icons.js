@@ -1,4 +1,4 @@
-import brandIconUrl from '../../icon.png';
+const brandIconUrl = `${import.meta.env.BASE_URL}solov-icon.svg`; // Solov 索洛夫 brand mark (public/solov-icon.svg)
 import { commandIcon } from './command-icons.js';
 import {
   createElement, UsersRound,

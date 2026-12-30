@@ -3,14 +3,14 @@ import { escape } from "./model.js";
 
 addTranslations({
   "Sign in": "登入",
-  "Sign in to Puter": "登入 Puter",
+  "Sign in to Puter": "登入 Solov 索洛夫",
   Account: "帳戶",
   "Account menu": "帳戶選單",
-  "Signed in with Puter": "已使用 Puter 登入",
+  "Signed in with Puter": "已使用 Solov 索洛夫登入",
   "Loading your account…": "正在載入你的帳戶…",
   "Sign out": "登出",
   "Signed in as {name}.": "已以 {name} 登入。",
-  "Signed in with Puter.": "已使用 Puter 登入。",
+  "Signed in with Puter.": "已使用 Solov 索洛夫登入。",
   "Signed out. Your local boards are still available.":
     "已登出。你的本機白板仍可使用。",
   "Could not sign in. Try again.": "無法登入。請再試一次。",
@@ -71,11 +71,11 @@ export function createAccountUI({
     const detail = user?.email && user.email !== label ? user.email : "";
     const heading = label
       ? `<strong data-user-content>${escape(label)}</strong>`
-      : `<strong>${loading ? "Loading your account…" : "Signed in with Puter"}</strong>`;
+      : `<strong>${loading ? "Loading your account…" : "Signed in with Solov 索洛夫"}</strong>`;
     const line = detail
       ? `<small data-user-content>${escape(detail)}</small>`
       : label
-        ? `<small>Signed in with Puter</small>`
+        ? `<small>Signed in with Solov 索洛夫</small>`
         : "";
     // Only menu items are read inside a menu, so the account's name and
     // email describe the menu instead.

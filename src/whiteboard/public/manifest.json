@@ -1,8 +1,8 @@
 {
-  "id": "./",
-  "name": "Whiteboard",
-  "short_name": "Whiteboard",
-  "description": "A personal whiteboard for thinking, planning, and creating.",
+  "id": "solov-whiteboard",
+  "name": "Solov Whiteboard",
+  "short_name": "Solov",
+  "description": "Solov 索洛夫白板：思考、規劃與創作的個人白板。",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,22 +10,11 @@
   "theme_color": "#238cfd",
   "icons": [
     {
-      "src": "icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
+      "src": "./solov-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
-    },
-    {
-      "src": "icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
-  ]
+  ],
+  "lang": "zh-TW"
 }

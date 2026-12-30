@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Solov 索洛夫">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6db9ff"/>
+      <stop offset="1" stop-color="#238cfd"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#g)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#sheen)"/>
+  <path d="M340 176c-14-34-46-54-88-54-50 0-86 30-86 74 0 96 182 62 182 140 0 34-32 56-82 56-46 0-84-24-100-62" fill="none" stroke="#ffffff" stroke-width="52" stroke-linecap="round"/>
+  <circle cx="372" cy="372" r="26" fill="#ffffff" opacity=".92"/>
+</svg>

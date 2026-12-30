@@ -4,7 +4,7 @@ addTranslations({
   Apps: "應用程式",
   "Open in new tab": "在新分頁開啟",
   "Open apps in a new tab": "在新分頁開啟應用程式",
-  "Your Puter apps": "你的 Puter 應用程式",
+  "Your Puter apps": "你的 Solov 索洛夫應用程式",
   "Loading apps": "正在載入應用程式",
 });
 
@@ -99,7 +99,7 @@ export function createAppsPanel({
     panel.innerHTML = `<div class="apps-panel-header"><span class="apps-panel-title">Apps</span><div class="apps-panel-actions"><a class="icon-btn apps-panel-action apps-panel-newtab" href="${APPS_NEWTAB_URL}" target="_blank" rel="noopener noreferrer" title="Open in new tab" aria-label="Open apps in a new tab">${icon("external-link")}</a><button type="button" class="icon-btn apps-panel-action apps-panel-close" title="Close" aria-label="Close">${icon("x")}</button></div></div><div class="apps-panel-body is-loading"><div class="apps-panel-loading" role="status" aria-label="Loading apps"><span class="spinner" aria-hidden="true"></span></div></div>`;
     frame = document.createElement("iframe");
     frame.className = "apps-frame";
-    frame.title = "Your Puter apps";
+    frame.title = "你的 Solov 索洛夫應用程式";
     frame.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
     frame.setAttribute("allow", "clipboard-read; clipboard-write");
     const body = panel.querySelector(".apps-panel-body");

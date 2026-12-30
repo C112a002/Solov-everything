@@ -191,14 +191,10 @@ export function openLocaleDialog() {
   return modal;
 }
 
-const COMPANY = 'Puter Technologies Inc.';
+const COMPANY = 'Solov 索洛夫';
 
-/** Puter's own pages, for the row of links under the description. */
-const ABOUT_LINKS = [
-  ['appmenu.links.website', 'https://puter.com'],
-  ['appmenu.links.privacy', 'https://puter.com/privacy'],
-  ['appmenu.links.terms', 'https://puter.com/terms'],
-];
+/** Brand links for the row under the description (none under the Solov brand). */
+const ABOUT_LINKS = [];
 
 /**
  * The open-source work the app is built on, each with the license it came under. Every license is shipped
@@ -244,7 +240,7 @@ export function openAbout() {
         el('p.about-name', {}, t('common.spreadsheet'))),
       el('p.about-meta', {}, t('appmenu.version', { version: APP_VERSION }), el('span.about-dot', { 'aria-hidden': 'true' }, ' · '), t('appmenu.byCompany', { company: COMPANY })),
       el('p.modal-text.about-tagline', {}, t('appmenu.tagline')),
-      el('nav.about-links', { 'aria-label': 'Puter' }, ABOUT_LINKS.map(([label, href]) =>
+      el('nav.about-links', { 'aria-label': 'Solov 索洛夫' }, ABOUT_LINKS.map(([label, href]) =>
         el('a.about-link', { href, ...external, 'aria-label': t('appmenu.opensInNewTab', { label: t(label) }) }, t(label), opensNew.cloneNode(true)))),
       credits,
       el('p.about-legal', {}, t('appmenu.copyright', { year: new Date().getFullYear(), company: COMPANY }))),

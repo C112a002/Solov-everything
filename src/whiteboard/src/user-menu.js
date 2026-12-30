@@ -8,7 +8,7 @@ addTranslations({
   Account: "帳戶",
   "Manage account": "管理帳戶",
   Usage: "使用量",
-  "Open Puter": "開啟 Puter",
+  "Open Puter": "開啟 Solov 索洛夫",
   "Send feedback": "傳送意見反應",
 });
 
@@ -23,7 +23,7 @@ const LABELS = {
   "account-label": "Account",
   "manage-account-label": "Manage account",
   "usage-label": "Usage",
-  "open-puter-label": "Open Puter",
+  "open-puter-label": "Open Solov 索洛夫",
   "feedback-label": "Send feedback",
 };
 

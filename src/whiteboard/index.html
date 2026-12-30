@@ -1,59 +1,43 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-TW">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#238cfd" />
     <meta
       name="description"
-      content="A little space for your next big idea. A personal whiteboard for thinking, planning, and creating."
+      content="Solov 索洛夫白板：給下一個大想法的小空間，思考、規劃與創作的個人白板。"
     />
-    <title>Whiteboard</title>
-    <meta name="application-name" content="Whiteboard" />
-    <link rel="canonical" href="https://whiteboard.puter.com/" />
+    <title>Solov 索洛夫 · 白板</title>
+    <meta name="application-name" content="Solov 索洛夫" />
+    <meta name="apple-mobile-web-app-title" content="Solov 索洛夫" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Whiteboard" />
-    <meta property="og:title" content="Whiteboard" />
+    <meta property="og:site_name" content="Solov 索洛夫" />
+    <meta property="og:title" content="Solov 索洛夫 · 白板" />
     <meta
       property="og:description"
-      content="A little space for your next big idea. A personal whiteboard for thinking, planning, and creating."
+      content="Solov 索洛夫白板：給下一個大想法的小空間，思考、規劃與創作的個人白板。"
     />
-    <meta property="og:url" content="https://whiteboard.puter.com/" />
-    <meta
-      property="og:image"
-      content="https://whiteboard.puter.com/icons/icon-512.png"
-    />
-    <meta property="og:image:type" content="image/png" />
-    <meta property="og:image:width" content="512" />
-    <meta property="og:image:height" content="512" />
-    <meta property="og:image:alt" content="Whiteboard app icon" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Whiteboard" />
+    <meta name="twitter:title" content="Solov 索洛夫 · 白板" />
     <meta
       name="twitter:description"
-      content="A little space for your next big idea. A personal whiteboard for thinking, planning, and creating."
+      content="Solov 索洛夫白板：給下一個大想法的小空間，思考、規劃與創作的個人白板。"
     />
-    <meta
-      name="twitter:image"
-      content="https://whiteboard.puter.com/icons/icon-512.png"
-    />
-    <meta name="twitter:image:alt" content="Whiteboard app icon" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebApplication",
-        "name": "Whiteboard",
-        "url": "https://whiteboard.puter.com/",
-        "description": "A little space for your next big idea. A personal whiteboard for thinking, planning, and creating.",
+        "name": "Solov 索洛夫 · 白板",
+        "description": "Solov 索洛夫白板：思考、規劃與創作的個人白板。",
         "applicationCategory": "ProductivityApplication",
         "operatingSystem": "Any"
       }
     </script>
-    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="./solov-icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./solov-icon.svg" />
+    <link rel="stylesheet" href="./solov-ui.css" />
     <script>
       // The app's scripts wait for Puter's, so the saved or system theme is
       // applied now, before the first paint, as main.js applies it later.
@@ -68,6 +52,7 @@
       } catch {}
     </script>
     <script src="https://js.puter.com/v2/" defer></script>
+    <script src="./solov-ui.js" defer></script>
     <!-- Privacy-friendly analytics by Plausible -->
     <script
       async
@@ -89,7 +74,7 @@
   </head>
   <body>
     <div id="app">
-      <p class="app-loading" role="status">Loading your boards…</p>
+      <p class="app-loading" role="status">正在載入你的白板…</p>
     </div>
     <div id="toast" role="status" aria-live="polite"></div>
     <script type="module" src="/src/main.js"></script>

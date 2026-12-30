@@ -1,4 +1,3 @@
-<p align="center"><img src="" width="300" alt="Everything"></p>
 
 <h3 align="center">The world’s software. Rebuilt, and open-sourced.</h3>
 

@@ -2,8 +2,8 @@
  * The interface languages the app ships, and how one is chosen for a person.
  *
  * Languages are named by BCP 47 tag with the script where a language is written in more than one:
- * zh-Hans is Simplified Chinese, whatever the region (mainland China, Singapore, Malaysia). A
- * Traditional Chinese reader (zh-TW, zh-HK, zh-Hant…) is not given Simplified Chinese in its place:
+ * zh-Hant is Traditional Chinese, whatever the region (Taiwan, Hong Kong, Macau). A
+ * Simplified Chinese reader (zh-CN, zh-Hans…) is not given Traditional Chinese in its place:
  * the choice falls through to their next language, as a browser's does.
  */
 
@@ -16,7 +16,7 @@ export const SOURCE_LANGUAGE = 'en';
  */
 export const LANGUAGES = Object.freeze([
   Object.freeze({ id: 'en', name: 'English', dir: 'ltr' }),
-  Object.freeze({ id: 'zh-Hans', name: '简体中文', dir: 'ltr' }),
+  Object.freeze({ id: 'zh-Hant', name: '繁體中文', dir: 'ltr' }),
 ]);
 
 /**

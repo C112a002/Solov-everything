@@ -5,21 +5,21 @@ import { SHAPE_COLORS } from "./shape-specs.js";
 // Reusable composite components are ordinary objects inserted as one group,
 // so they can be moved together, ungrouped, restyled, and edited in place.
 export const COMPONENT_GROUPS = [
-  { id: "web", name: ["Web design system", "Système de design Web"] },
-  { id: "wireframe", name: ["Wireframe kits", "Trousses de maquettes"] },
+  { id: "web", name: ["Web design system", "網頁設計系統"] },
+  { id: "wireframe", name: ["Wireframe kits", "線框圖套件"] },
   {
     id: "diagram",
-    name: ["Diagram building blocks", "Éléments de diagramme"],
+    name: ["Diagram building blocks", "圖表建構元件"],
   },
   {
     id: "facilitation",
-    name: ["Facilitation kits", "Trousses d’animation"],
+    name: ["Facilitation kits", "引導活動套件"],
   },
   {
     id: "delivery",
     name: [
       "Service design and delivery kits",
-      "Trousses de conception et de livraison",
+      "服務設計與交付套件",
     ],
   },
 ];
@@ -126,12 +126,12 @@ export const COMPONENTS = [
   {
     id: "web-header",
     group: "web",
-    name: ["Page header", "En-tête de page"],
+    name: ["Page header", "頁首"],
     description: [
       "Logo placeholder, language toggle, search, menu, and breadcrumb.",
-      "Espace pour le logo, lien de langue, recherche, menu et fil d’Ariane.",
+      "Logo 預留位置、語言切換、搜尋、選單與麵包屑導覽。",
     ],
-    keywords: ["website header banner", "site Web en-tête bannière"],
+    keywords: ["website header banner", "網站 頁首 橫幅"],
     build(k) {
       panel(k, 0, 0, 960, 240);
       k.card(
@@ -139,7 +139,7 @@ export const COMPONENTS = [
         20,
         340,
         50,
-        k.t("[Organization logo]", "[Logo de l’organisation]"),
+        k.t("[Organization logo]", "[組織標誌]"),
         {
           color: WEB.light,
           fontSize: 14,
@@ -147,7 +147,7 @@ export const COMPONENTS = [
           textColor: WEB.hint,
         },
       );
-      link(k, 780, 20, 160, k.t("Français", "English"), {
+      link(k, 780, 20, 160, k.t("繁體中文", "English"), {
         textAlign: "right",
       });
       field(
@@ -156,12 +156,12 @@ export const COMPONENTS = [
         80,
         320,
         44,
-        k.t("Search the site", "Rechercher dans le site"),
+        k.t("Search the site", "搜尋網站"),
         { textColor: WEB.hint },
       );
-      button(k, 820, 80, 120, 44, k.t("Search", "Rechercher"));
+      button(k, 820, 80, 120, 44, k.t("Search", "搜尋"));
       panel(k, 0, 140, 960, 50, WEB.light);
-      button(k, 20, 146, 120, 38, k.t("Menu", "Menu"), "primary", {
+      button(k, 20, 146, 120, 38, k.t("Menu", "選單"), "primary", {
         fontSize: 15,
       });
       link(
@@ -171,7 +171,7 @@ export const COMPONENTS = [
         920,
         k.t(
           "Home  >  Services  >  Memberships",
-          "Accueil  >  Services  >  Adhésions",
+          "首頁  >  服務  >  會員資格",
         ),
         { fontSize: 15 },
       );
@@ -180,33 +180,33 @@ export const COMPONENTS = [
   {
     id: "web-footer",
     group: "web",
-    name: ["Page footer", "Pied de page"],
+    name: ["Page footer", "頁尾"],
     description: [
       "Navy link band with a sub-footer and a logo placeholder.",
-      "Bande de liens bleu marine, pied de page secondaire et espace pour le logo.",
+      "深藍色連結帶，含次頁尾與 Logo 預留位置。",
     ],
-    keywords: ["website footer links", "site Web pied de page liens"],
+    keywords: ["website footer links", "網站 頁尾 連結"],
     build(k) {
       panel(k, 0, 0, 960, 210, WEB.navy);
-      strong(k, 30, 24, 600, k.t("About us", "À propos de nous"), {
+      strong(k, 30, 24, 600, k.t("About us", "關於我們"), {
         fontSize: 20,
         textColor: WEB.white,
       });
       const columns = [
         [
-          ["Contact us", "Contactez-nous"],
-          ["Locations", "Nos bureaux"],
-          ["Careers", "Carrières"],
+          ["Contact us", "聯絡我們"],
+          ["Locations", "據點"],
+          ["Careers", "職缺"],
         ],
         [
-          ["News", "Nouvelles"],
-          ["Policies and terms", "Politiques et conditions"],
-          ["Annual reports", "Rapports annuels"],
+          ["News", "最新消息"],
+          ["Policies and terms", "政策與條款"],
+          ["Annual reports", "年度報告"],
         ],
         [
-          ["Leadership", "Direction"],
-          ["How we work", "Notre fonctionnement"],
-          ["Open data", "Données ouvertes"],
+          ["Leadership", "領導團隊"],
+          ["How we work", "我們的工作方式"],
+          ["Open data", "開放資料"],
         ],
       ];
       columns.forEach((links, c) =>
@@ -225,7 +225,7 @@ export const COMPONENTS = [
         680,
         k.t(
           "Social media · Mobile applications · About this site · Terms and conditions · Privacy",
-          "Médias sociaux · Applications mobiles · À propos de ce site · Avis · Confidentialité",
+          "社群媒體 · 行動應用程式 · 關於本網站 · 條款與條件 · 隱私",
         ),
         { fontSize: 14, underline: false },
       );
@@ -234,7 +234,7 @@ export const COMPONENTS = [
         225,
         190,
         50,
-        k.t("[Organization logo]", "[Logo de l’organisme]"),
+        k.t("[Organization logo]", "[組織標誌]"),
         {
           color: WEB.white,
           fontSize: 14,
@@ -247,105 +247,105 @@ export const COMPONENTS = [
   {
     id: "web-alert-info",
     group: "web",
-    name: ["Information alert", "Alerte d’information"],
+    name: ["Information alert", "資訊提醒"],
     description: [
       "Blue accent banner for helpful context.",
-      "Bannière à accent bleu pour un contexte utile.",
+      "藍色強調橫幅，提供實用背景資訊。",
     ],
-    keywords: ["alert banner notice info", "alerte bannière avis info"],
+    keywords: ["alert banner notice info", "提醒 橫幅 通知 資訊"],
     build: alert(
       "info",
-      ["Applications open on May 1", "Les demandes ouvrent le 1er mai"],
+      ["Applications open on May 1", "申請於 5 月 1 日開放"],
       [
         "Prepare your documents in advance to apply faster.",
-        "Préparez vos documents à l’avance pour faire une demande plus rapidement.",
+        "請提前備妥文件，以便更快完成申請。",
       ],
     ),
   },
   {
     id: "web-alert-success",
     group: "web",
-    name: ["Success alert", "Alerte de réussite"],
+    name: ["Success alert", "成功提醒"],
     description: [
       "Green accent banner confirming a completed action.",
-      "Bannière à accent vert qui confirme une action terminée.",
+      "綠色強調橫幅，確認動作已完成。",
     ],
-    keywords: ["alert banner confirmation", "alerte bannière confirmation"],
+    keywords: ["alert banner confirmation", "提醒 橫幅 確認"],
     build: alert(
       "success",
-      ["Your application was submitted", "Votre demande a été soumise"],
+      ["Your application was submitted", "您的申請已送出"],
       [
         "Your reference number is A-2026-0412. Keep it for your records.",
-        "Votre numéro de référence est A-2026-0412. Conservez-le pour vos dossiers.",
+        "您的參考編號是 A-2026-0412。請保留以供查考。",
       ],
     ),
   },
   {
     id: "web-alert-warning",
     group: "web",
-    name: ["Warning alert", "Alerte d’avertissement"],
+    name: ["Warning alert", "警告提醒"],
     description: [
       "Orange accent banner for important cautions.",
-      "Bannière à accent orange pour les mises en garde importantes.",
+      "橘色強調橫幅，提示重要注意事項。",
     ],
-    keywords: ["alert banner caution", "alerte bannière mise en garde"],
+    keywords: ["alert banner caution", "提醒 橫幅 注意"],
     build: alert(
       "warning",
-      ["Your session will expire soon", "Votre session expirera bientôt"],
+      ["Your session will expire soon", "您的連線工作階段即將到期"],
       [
         "Save your progress to avoid losing your answers.",
-        "Enregistrez votre progression pour ne pas perdre vos réponses.",
+        "請儲存進度，以免遺失您的答案。",
       ],
     ),
   },
   {
     id: "web-alert-danger",
     group: "web",
-    name: ["Danger alert", "Alerte de danger"],
+    name: ["Danger alert", "危險提醒"],
     description: [
       "Red accent banner for errors that block progress.",
-      "Bannière à accent rouge pour les erreurs qui bloquent la progression.",
+      "紅色強調橫幅，提示阻礙進度的錯誤。",
     ],
-    keywords: ["alert banner error", "alerte bannière erreur"],
+    keywords: ["alert banner error", "提醒 橫幅 錯誤"],
     build: alert(
       "danger",
-      ["There are 2 errors on this page", "Il y a 2 erreurs sur cette page"],
+      ["There are 2 errors on this page", "此頁面有 2 處錯誤"],
       [
         "Correct the highlighted fields before you continue.",
-        "Corrigez les champs en évidence avant de continuer.",
+        "請修正標示的欄位後再繼續。",
       ],
     ),
   },
   {
     id: "web-buttons",
     group: "web",
-    name: ["Buttons", "Boutons"],
+    name: ["Buttons", "按鈕"],
     description: [
       "Primary, secondary, danger, and link-style buttons.",
-      "Boutons principal, secondaire, de danger et de style lien.",
+      "主要、次要、危險與連結樣式按鈕。",
     ],
-    keywords: ["button action", "bouton action"],
+    keywords: ["button action", "按鈕 動作"],
     build(k) {
-      button(k, 0, 0, 160, 48, k.t("Continue", "Continuer"));
-      button(k, 180, 0, 160, 48, k.t("Cancel", "Annuler"), "secondary");
-      button(k, 360, 0, 160, 48, k.t("Delete", "Supprimer"), "danger");
-      link(k, 540, 12, 160, k.t("Go back", "Retour"));
+      button(k, 0, 0, 160, 48, k.t("Continue", "繼續"));
+      button(k, 180, 0, 160, 48, k.t("Cancel", "取消"), "secondary");
+      button(k, 360, 0, 160, 48, k.t("Delete", "刪除"), "danger");
+      link(k, 540, 12, 160, k.t("Go back", "返回"));
     },
   },
   {
     id: "web-call-to-action",
     group: "web",
-    name: ["Start now button", "Bouton Commencer"],
+    name: ["Start now button", "立即開始按鈕"],
     description: [
       "Prominent call to action that starts a service task.",
-      "Appel à l’action bien visible qui lance une tâche de service.",
+      "醒目的行動呼籲，用於開始服務任務。",
     ],
     keywords: [
       "call to action supertask start",
-      "appel à l’action tâche commencer",
+      "行動呼籲 核心任務 開始",
     ],
     build(k) {
-      button(k, 0, 0, 240, 60, k.t("Start now  ›", "Commencer  ›"), "cta", {
+      button(k, 0, 0, 240, 60, k.t("Start now  ›", "立即開始  ›"), "cta", {
         fontSize: 18,
         bold: true,
       });
@@ -354,21 +354,21 @@ export const COMPONENTS = [
         0,
         76,
         360,
-        k.t("It takes about 20 minutes.", "Cela prend environ 20 minutes."),
+        k.t("It takes about 20 minutes.", "大約需要 20 分鐘。"),
       );
     },
   },
   {
     id: "web-text-field",
     group: "web",
-    name: ["Text field", "Champ de texte"],
+    name: ["Text field", "文字欄位"],
     description: [
       "Label, hint, and input for a single answer.",
-      "Étiquette, indice et champ pour une réponse unique.",
+      "單一答案的標籤、提示與輸入框。",
     ],
-    keywords: ["form input label hint", "formulaire champ étiquette indice"],
+    keywords: ["form input label hint", "表單 輸入 標籤 提示"],
     build(k) {
-      strong(k, 0, 0, 460, k.t("Full name", "Nom complet"));
+      strong(k, 0, 0, 460, k.t("Full name", "全名"));
       hint(
         k,
         0,
@@ -376,7 +376,7 @@ export const COMPONENTS = [
         460,
         k.t(
           "Enter your name as it appears on your ID.",
-          "Inscrivez votre nom tel qu’il figure sur votre pièce d’identité.",
+          "請輸入身分證件上的姓名。",
         ),
       );
       field(k, 0, 60, 460, 48);
@@ -385,15 +385,15 @@ export const COMPONENTS = [
   {
     id: "web-error-field",
     group: "web",
-    name: ["Field with error", "Champ avec erreur"],
+    name: ["Field with error", "含錯誤的欄位"],
     description: [
       "Error message and accent that explain how to fix an answer.",
-      "Message d’erreur et accent qui expliquent comment corriger une réponse.",
+      "錯誤訊息與強調標示，說明如何修正答案。",
     ],
-    keywords: ["form validation error", "formulaire validation erreur"],
+    keywords: ["form validation error", "表單 驗證 錯誤"],
     build(k) {
       panel(k, 0, 0, 10, 134, WEB.error);
-      strong(k, 30, 0, 440, k.t("Date of birth", "Date de naissance"));
+      strong(k, 30, 0, 440, k.t("Date of birth", "出生日期"));
       // White on red reads on either theme's board; red text alone cannot.
       k.card(
         30,
@@ -402,7 +402,7 @@ export const COMPONENTS = [
         42,
         k.t(
           "Error: Enter a real date of birth",
-          "Erreur : Entrez une date de naissance réelle",
+          "錯誤：請輸入真實的出生日期",
         ),
         {
           color: WEB.error,
@@ -419,23 +419,23 @@ export const COMPONENTS = [
   {
     id: "web-radio-group",
     group: "web",
-    name: ["Radio buttons", "Boutons radio"],
+    name: ["Radio buttons", "單選按鈕"],
     description: [
       "A question with one answer to choose.",
-      "Une question avec une seule réponse à choisir.",
+      "只能選擇一個答案的問題。",
     ],
-    keywords: ["form radio choice", "formulaire radio choix"],
+    keywords: ["form radio choice", "表單 單選 選擇"],
     build(k) {
       strong(
         k,
         0,
         0,
         480,
-        k.t("Do you already have an account?", "Avez-vous déjà un compte?"),
+        k.t("Do you already have an account?", "你已經有帳戶了嗎？"),
       );
       [
-        ["Yes", "Oui"],
-        ["No", "Non"],
+        ["Yes", "是"],
+        ["No", "否"],
       ].forEach((text, n) =>
         widget(k, "wf-radio", 0, 40 + n * 44, 300, 36, k.t(...text), {
           textAlign: "left",
@@ -446,12 +446,12 @@ export const COMPONENTS = [
   {
     id: "web-checkbox-group",
     group: "web",
-    name: ["Checkboxes", "Cases à cocher"],
+    name: ["Checkboxes", "核取方塊"],
     description: [
       "A question with several answers to choose.",
-      "Une question avec plusieurs réponses possibles.",
+      "可選擇多個答案的問題。",
     ],
-    keywords: ["form checkbox multiple", "formulaire case à cocher multiple"],
+    keywords: ["form checkbox multiple", "表單 核取方塊 多選"],
     build(k) {
       strong(
         k,
@@ -460,13 +460,13 @@ export const COMPONENTS = [
         480,
         k.t(
           "Which services are you interested in?",
-          "Quels services vous intéressent?",
+          "你對哪些服務有興趣？",
         ),
       );
       [
-        ["Home delivery", "Livraison à domicile"],
-        ["Online support", "Soutien en ligne"],
-        ["Newsletter", "Infolettre"],
+        ["Home delivery", "宅配到府"],
+        ["Online support", "線上支援"],
+        ["Newsletter", "電子報"],
       ].forEach((text, n) =>
         widget(k, "wf-checkbox", 0, 40 + n * 44, 340, 36, k.t(...text), {
           textAlign: "left",
@@ -477,14 +477,14 @@ export const COMPONENTS = [
   {
     id: "web-select",
     group: "web",
-    name: ["Select field", "Liste déroulante"],
+    name: ["Select field", "下拉選單欄位"],
     description: [
       "Label and dropdown for a long list of options.",
-      "Étiquette et liste déroulante pour une longue liste d’options.",
+      "標籤與下拉選單，適用於較長的選項清單。",
     ],
-    keywords: ["form select dropdown", "formulaire liste déroulante"],
+    keywords: ["form select dropdown", "表單 選取 下拉選單"],
     build(k) {
-      strong(k, 0, 0, 400, k.t("Region", "Région"));
+      strong(k, 0, 0, 400, k.t("Region", "地區"));
       widget(
         k,
         "wf-dropdown",
@@ -492,7 +492,7 @@ export const COMPONENTS = [
         32,
         400,
         48,
-        k.t("Select a region", "Choisissez une région"),
+        k.t("Select a region", "選擇地區"),
         { textAlign: "left" },
       );
     },
@@ -500,25 +500,25 @@ export const COMPONENTS = [
   {
     id: "web-date-input",
     group: "web",
-    name: ["Date input", "Champ de date"],
+    name: ["Date input", "日期輸入"],
     description: [
       "Separate day, month, and year fields.",
-      "Champs distincts pour le jour, le mois et l’année.",
+      "分開的日、月、年欄位。",
     ],
-    keywords: ["form date birth", "formulaire date naissance"],
+    keywords: ["form date birth", "表單 日期 出生"],
     build(k) {
-      strong(k, 0, 0, 400, k.t("Date of birth", "Date de naissance"));
+      strong(k, 0, 0, 400, k.t("Date of birth", "出生日期"));
       hint(
         k,
         0,
         28,
         400,
-        k.t("For example, 27 3 2007", "Par exemple, 27 3 2007"),
+        k.t("For example, 27 3 2007", "例如，27 3 2007"),
       );
       [
-        [0, 80, ["Day", "Jour"]],
-        [100, 80, ["Month", "Mois"]],
-        [200, 120, ["Year", "Année"]],
+        [0, 80, ["Day", "日"]],
+        [100, 80, ["Month", "月"]],
+        [200, 120, ["Year", "年"]],
       ].forEach(([x, w, name]) => {
         label(k, x, 60, w, k.t(...name), { fontSize: 14 });
         field(k, x, 90, w, 48);
@@ -528,17 +528,17 @@ export const COMPONENTS = [
   {
     id: "web-file-upload",
     group: "web",
-    name: ["File upload", "Téléversement de fichier"],
+    name: ["File upload", "檔案上傳"],
     description: [
       "Label, accepted formats, and a choose file button.",
-      "Étiquette, formats acceptés et bouton pour choisir un fichier.",
+      "標籤、接受的格式與選擇檔案按鈕。",
     ],
     keywords: [
       "form upload attachment document",
-      "formulaire téléverser pièce jointe document",
+      "表單 上傳 附件 文件",
     ],
     build(k) {
-      strong(k, 0, 0, 480, k.t("Proof of address", "Preuve d’adresse"));
+      strong(k, 0, 0, 480, k.t("Proof of address", "地址證明"));
       hint(
         k,
         0,
@@ -546,7 +546,7 @@ export const COMPONENTS = [
         480,
         k.t(
           "PDF, JPG or PNG, 10 MB maximum",
-          "PDF, JPG ou PNG, 10 Mo au maximum",
+          "PDF、JPG 或 PNG，最大 10 MB",
         ),
       );
       button(
@@ -555,24 +555,24 @@ export const COMPONENTS = [
         64,
         200,
         44,
-        k.t("Choose file", "Choisir un fichier"),
+        k.t("Choose file", "選擇檔案"),
         "secondary",
         {
           fontSize: 15,
         },
       );
-      hint(k, 220, 76, 260, k.t("No file chosen", "Aucun fichier choisi"));
+      hint(k, 220, 76, 260, k.t("No file chosen", "未選擇檔案"));
     },
   },
   {
     id: "web-breadcrumb",
     group: "web",
-    name: ["Breadcrumb", "Fil d’Ariane"],
+    name: ["Breadcrumb", "麵包屑導覽"],
     description: [
       "Trail of links showing where the page sits.",
-      "Suite de liens qui situe la page.",
+      "顯示頁面所在位置的連結路徑。",
     ],
-    keywords: ["breadcrumb navigation trail", "fil d’ariane navigation"],
+    keywords: ["breadcrumb navigation trail", "麵包屑導覽 導覽 路徑"],
     build(k) {
       panel(k, 0, 0, 720, 50, WEB.white);
       link(
@@ -582,7 +582,7 @@ export const COMPONENTS = [
         680,
         k.t(
           "Home  >  Services  >  Membership plans",
-          "Accueil  >  Services  >  Forfaits d’adhésion",
+          "首頁  >  服務  >  會員方案",
         ),
         { fontSize: 15 },
       );
@@ -591,16 +591,16 @@ export const COMPONENTS = [
   {
     id: "web-card",
     group: "web",
-    name: ["Service card", "Carte de service"],
+    name: ["Service card", "服務卡片"],
     description: [
       "Image placeholder, linked title, and summary.",
-      "Espace pour image, titre avec lien et résumé.",
+      "圖片預留位置、連結標題與摘要。",
     ],
-    keywords: ["card tile", "carte tuile"],
+    keywords: ["card tile", "卡片 磚塊"],
     build(k) {
       panel(k, 0, 0, 300, 340);
       widget(k, "wf-image", 0, 0, 300, 160);
-      link(k, 20, 180, 260, k.t("Membership plans", "Forfaits d’adhésion"), {
+      link(k, 20, 180, 260, k.t("Membership plans", "會員方案"), {
         fontSize: 18,
         bold: true,
       });
@@ -611,7 +611,7 @@ export const COMPONENTS = [
         260,
         k.t(
           "Find out if you are eligible and how to apply.",
-          "Découvrez si vous êtes admissible et comment présenter une demande.",
+          "了解你是否符合資格，以及如何申請。",
         ),
         { fontSize: 15 },
       );
@@ -620,14 +620,14 @@ export const COMPONENTS = [
   {
     id: "web-page-details",
     group: "web",
-    name: ["Page details", "Détails de la page"],
+    name: ["Page details", "頁面詳細資訊"],
     description: [
       "Report a problem button and date modified.",
-      "Bouton pour signaler un problème et date de modification.",
+      "回報問題按鈕與修改日期。",
     ],
     keywords: [
       "report problem date modified",
-      "signaler problème date de modification",
+      "回報 問題 修改日期",
     ],
     build(k) {
       panel(k, 0, 0, 720, 130, WEB.light);
@@ -639,7 +639,7 @@ export const COMPONENTS = [
         44,
         k.t(
           "Report a problem or mistake on this page",
-          "Signaler un problème ou une erreur sur cette page",
+          "回報此頁面的問題或錯誤",
         ),
         "secondary",
         { fontSize: 14 },
@@ -649,7 +649,7 @@ export const COMPONENTS = [
         20,
         84,
         680,
-        k.t("Date modified: 2026-09-26", "Date de modification : 2026-09-26"),
+        k.t("Date modified: 2026-09-26", "修改日期：2026-09-26"),
         { fontSize: 14 },
       );
     },
@@ -657,23 +657,23 @@ export const COMPONENTS = [
   {
     id: "web-stepper",
     group: "web",
-    name: ["Progress stepper", "Indicateur d’étapes"],
+    name: ["Progress stepper", "進度步驟指示器"],
     description: [
       "Numbered steps showing progress through a form.",
-      "Étapes numérotées qui montrent la progression dans un formulaire.",
+      "編號步驟，顯示表單填寫進度。",
     ],
     keywords: [
       "progress steps indicator form",
-      "progression étapes indicateur formulaire",
+      "進度 步驟 指示器 表單",
     ],
     build(k) {
       stepper(
         k,
         [
-          [["Eligibility", "Admissibilité"], "done"],
-          [["Personal information", "Renseignements personnels"], "current"],
-          [["Review", "Vérification"], "next"],
-          [["Submit", "Soumission"], "next"],
+          [["Eligibility", "資格"], "done"],
+          [["Personal information", "個人資訊"], "current"],
+          [["Review", "檢視"], "next"],
+          [["Submit", "送出"], "next"],
         ],
         {
           done: [WEB.green, WEB.white],
@@ -686,14 +686,14 @@ export const COMPONENTS = [
   {
     id: "web-details",
     group: "web",
-    name: ["Expandable details", "Détails extensibles"],
+    name: ["Expandable details", "可展開的詳細資訊"],
     description: [
       "A summary link that reveals more information.",
-      "Un lien sommaire qui affiche plus de renseignements.",
+      "摘要連結，點擊可顯示更多資訊。",
     ],
     keywords: [
       "details disclosure accordion expand",
-      "détails divulgation accordéon",
+      "詳細資訊 揭露 手風琴 展開",
     ],
     build(k) {
       widget(k, "triangle", 0, 6, 16, 14, "", {
@@ -705,7 +705,7 @@ export const COMPONENTS = [
         26,
         0,
         560,
-        k.t("Who can apply", "Qui peut présenter une demande"),
+        k.t("Who can apply", "誰可以申請"),
       );
       panel(k, 0, 40, 600, 110, WEB.white);
       panel(k, 0, 40, 10, 110, "#cccccc");
@@ -716,7 +716,7 @@ export const COMPONENTS = [
         550,
         k.t(
           "You can apply if you are 18 or older and live in the service area.",
-          "Vous pouvez présenter une demande si vous avez 18 ans ou plus et habitez dans la zone desservie.",
+          "如果你年滿 18 歲且居住在服務地區，即可申請。",
         ),
         { fontSize: 15 },
       );
@@ -725,43 +725,43 @@ export const COMPONENTS = [
   {
     id: "web-data-table",
     group: "web",
-    name: ["Data table", "Tableau de données"],
+    name: ["Data table", "資料表"],
     description: [
       "Captioned table with a header row.",
-      "Tableau avec légende et rangée d’en-tête.",
+      "含標題與標題列的表格。",
     ],
-    keywords: ["table data rows", "tableau données rangées"],
+    keywords: ["table data rows", "表格 資料 列"],
     build(k) {
       strong(
         k,
         0,
         0,
         720,
-        k.t("Service centre hours", "Heures des centres de service"),
+        k.t("Service centre hours", "服務中心營業時間"),
         {
           fontSize: 18,
         },
       );
       k.table(0, 40, 720, [
         [
-          k.t("Office", "Bureau"),
-          k.t("Hours", "Heures"),
-          k.t("Appointments", "Rendez-vous"),
+          k.t("Office", "辦公據點"),
+          k.t("Hours", "營業時間"),
+          k.t("Appointments", "預約"),
         ],
         [
-          k.t("Downtown", "Centre-ville"),
-          k.t("8:30 to 16:30", "8 h 30 à 16 h 30"),
-          k.t("Recommended", "Recommandés"),
+          k.t("Downtown", "市中心"),
+          k.t("8:30 to 16:30", "8:30 至 16:30"),
+          k.t("Recommended", "建議"),
         ],
         [
-          k.t("North end", "Secteur nord"),
-          k.t("8:30 to 16:00", "8 h 30 à 16 h"),
-          k.t("Walk-in welcome", "Sans rendez-vous"),
+          k.t("North end", "北區"),
+          k.t("8:30 to 16:00", "8:30 至 16:00"),
+          k.t("Walk-in welcome", "歡迎直接到場"),
         ],
         [
-          k.t("Riverside", "Bord de l’eau"),
-          k.t("9:00 to 16:00", "9 h à 16 h"),
-          k.t("Required", "Obligatoires"),
+          k.t("Riverside", "河濱區"),
+          k.t("9:00 to 16:00", "9:00 至 16:00"),
+          k.t("Required", "必須"),
         ],
       ]);
     },
@@ -770,21 +770,21 @@ export const COMPONENTS = [
   {
     id: "wf-login",
     group: "wireframe",
-    name: ["Sign-in form", "Formulaire de connexion"],
+    name: ["Sign-in form", "登入表單"],
     description: [
       "Email, password, remember me, and sign-in button.",
-      "Courriel, mot de passe, mémorisation et bouton de connexion.",
+      "電子郵件、密碼、記住我與登入按鈕。",
     ],
     keywords: [
       "login sign in authentication",
-      "connexion ouvrir une session authentification",
+      "登入 登入頁 身分驗證",
     ],
     build(k) {
       panel(k, 0, 0, 360, 420, wire.surface);
-      strong(k, 30, 24, 300, k.t("Sign in", "Connexion"), { fontSize: 24 });
-      label(k, 30, 80, 300, k.t("Email", "Courriel"), { fontSize: 14 });
+      strong(k, 30, 24, 300, k.t("Sign in", "登入"), { fontSize: 24 });
+      label(k, 30, 80, 300, k.t("Email", "電子郵件"), { fontSize: 14 });
       field(k, 30, 104, 300, 44, "name@example.com", { textColor: WEB.hint });
-      label(k, 30, 164, 300, k.t("Password", "Mot de passe"), { fontSize: 14 });
+      label(k, 30, 164, 300, k.t("Password", "密碼"), { fontSize: 14 });
       field(k, 30, 188, 300, 44, "********");
       widget(
         k,
@@ -793,12 +793,12 @@ export const COMPONENTS = [
         248,
         300,
         36,
-        k.t("Remember me", "Se souvenir de moi"),
+        k.t("Remember me", "記住我"),
         {
           textAlign: "left",
         },
       );
-      widget(k, "wf-button", 30, 300, 300, 48, k.t("Sign in", "Se connecter"), {
+      widget(k, "wf-button", 30, 300, 300, 48, k.t("Sign in", "登入"), {
         color: wire.primary,
         fontSize: 16,
       });
@@ -807,7 +807,7 @@ export const COMPONENTS = [
         30,
         368,
         300,
-        k.t("Forgot your password?", "Mot de passe oublié?"),
+        k.t("Forgot your password?", "忘記密碼？"),
         {
           fontSize: 14,
           textAlign: "center",
@@ -818,21 +818,21 @@ export const COMPONENTS = [
   {
     id: "wf-signup",
     group: "wireframe",
-    name: ["Sign-up form", "Formulaire d’inscription"],
+    name: ["Sign-up form", "註冊表單"],
     description: [
       "Account creation with terms acceptance.",
-      "Création de compte avec acceptation des conditions.",
+      "建立帳號並接受條款。",
     ],
-    keywords: ["register create account", "inscription créer un compte"],
+    keywords: ["register create account", "註冊 建立 帳號"],
     build(k) {
       panel(k, 0, 0, 360, 500, wire.surface);
-      strong(k, 30, 24, 300, k.t("Create an account", "Créer un compte"), {
+      strong(k, 30, 24, 300, k.t("Create an account", "建立帳戶"), {
         fontSize: 24,
       });
       [
-        ["Full name", "Nom complet"],
-        ["Email", "Courriel"],
-        ["Password", "Mot de passe"],
+        ["Full name", "全名"],
+        ["Email", "電子郵件"],
+        ["Password", "密碼"],
       ].forEach((name, n) => {
         label(k, 30, 80 + n * 84, 300, k.t(...name), { fontSize: 14 });
         field(k, 30, 104 + n * 84, 300, 44);
@@ -846,7 +846,7 @@ export const COMPONENTS = [
         36,
         k.t(
           "I accept the terms of use",
-          "J’accepte les conditions d’utilisation",
+          "我接受使用條款",
         ),
         { textAlign: "left", fontSize: 14 },
       );
@@ -857,7 +857,7 @@ export const COMPONENTS = [
         396,
         300,
         48,
-        k.t("Create account", "Créer le compte"),
+        k.t("Create account", "建立帳戶"),
         {
           color: wire.primary,
           fontSize: 16,
@@ -868,7 +868,7 @@ export const COMPONENTS = [
         30,
         456,
         300,
-        k.t("Already registered? Sign in", "Déjà inscrit? Connectez-vous"),
+        k.t("Already registered? Sign in", "已經註冊？登入"),
         {
           fontSize: 14,
           textAlign: "center",
@@ -879,35 +879,35 @@ export const COMPONENTS = [
   {
     id: "wf-site-header",
     group: "wireframe",
-    name: ["Site header", "En-tête de site"],
+    name: ["Site header", "網站頁首"],
     description: [
       "Logo, navigation links, search, and sign in.",
-      "Logo, liens de navigation, recherche et connexion.",
+      "Logo、導覽連結、搜尋與登入。",
     ],
     keywords: [
       "header navigation menu top bar",
-      "en-tête navigation menu barre",
+      "頁首 導覽 選單 頂部列",
     ],
     build(k) {
       panel(k, 0, 0, 960, 72, wire.surface);
       // A labelled box: an image placeholder has no room for its label here.
-      widget(k, "rectangle", 20, 12, 120, 48, k.t("Logo", "Logo"), {
+      widget(k, "rectangle", 20, 12, 120, 48, k.t("Logo", "標誌"), {
         color: wire.muted,
         textAlign: "center",
       });
       [
-        ["Home", "Accueil"],
-        ["Services", "Services"],
-        ["About", "À propos"],
-        ["Contact", "Contact"],
+        ["Home", "首頁"],
+        ["Services", "服務"],
+        ["About", "關於"],
+        ["Contact", "聯絡方式"],
       ].forEach((name, n) =>
         label(k, 170 + n * 100, 24, 90, k.t(...name), { textColor: wire.ink }),
       );
-      widget(k, "wf-search", 600, 14, 220, 44, k.t("Search", "Rechercher"), {
+      widget(k, "wf-search", 600, 14, 220, 44, k.t("Search", "搜尋"), {
         textAlign: "left",
         textColor: WEB.hint,
       });
-      widget(k, "wf-button", 840, 14, 100, 44, k.t("Sign in", "Connexion"), {
+      widget(k, "wf-button", 840, 14, 100, 44, k.t("Sign in", "登入"), {
         color: wire.primary,
         fontSize: 14,
       });
@@ -916,29 +916,29 @@ export const COMPONENTS = [
   {
     id: "wf-footer",
     group: "wireframe",
-    name: ["Site footer", "Pied de page de site"],
+    name: ["Site footer", "網站頁尾"],
     description: [
       "Three link columns and a copyright line.",
-      "Trois colonnes de liens et une ligne de droits d’auteur.",
+      "三欄連結與一行版權聲明。",
     ],
-    keywords: ["footer links bottom", "pied de page liens bas"],
+    keywords: ["footer links bottom", "頁尾 連結 底部"],
     build(k) {
       panel(k, 0, 0, 960, 200, wire.muted);
       [
         [
-          ["Services", "Services"],
-          ["Apply", "Présenter une demande"],
-          ["Check status", "Vérifier l’état"],
+          ["Services", "服務"],
+          ["Apply", "申請"],
+          ["Check status", "查詢狀態"],
         ],
         [
-          ["Help", "Aide"],
-          ["Contact us", "Nous joindre"],
-          ["Accessibility", "Accessibilité"],
+          ["Help", "說明"],
+          ["Contact us", "聯絡我們"],
+          ["Accessibility", "無障礙"],
         ],
         [
-          ["About", "À propos"],
-          ["Privacy", "Confidentialité"],
-          ["Terms", "Conditions"],
+          ["About", "關於"],
+          ["Privacy", "隱私"],
+          ["Terms", "條款"],
         ],
       ].forEach(([heading, ...links], c) => {
         strong(k, 40 + c * 300, 24, 260, k.t(...heading), {
@@ -956,19 +956,19 @@ export const COMPONENTS = [
         40,
         156,
         880,
-        k.t("© 2026 Example service", "© 2026 Service exemple"),
+        k.t("© 2026 Example service", "© 2026 範例服務"),
       );
     },
   },
   {
     id: "wf-hero",
     group: "wireframe",
-    name: ["Hero section", "Section vedette"],
+    name: ["Hero section", "主視覺區"],
     description: [
       "Headline, summary, two actions, and an image.",
-      "Titre, résumé, deux actions et une image.",
+      "標題、摘要、兩個動作與一張圖片。",
     ],
-    keywords: ["hero banner landing", "bannière vedette accueil"],
+    keywords: ["hero banner landing", "主視覺 橫幅 登陸頁"],
     build(k) {
       panel(k, 0, 0, 960, 360, wire.muted);
       strong(
@@ -978,7 +978,7 @@ export const COMPONENTS = [
         440,
         k.t(
           "Renew your membership online",
-          "Renouvelez votre adhésion en ligne",
+          "線上續辦會員資格",
         ),
         { fontSize: 34, textColor: wire.ink },
       );
@@ -989,7 +989,7 @@ export const COMPONENTS = [
         440,
         k.t(
           "Most people can apply in about 20 minutes.",
-          "La plupart des gens peuvent présenter une demande en 20 minutes environ.",
+          "大多數人可在約 20 分鐘內完成申請。",
         ),
         { fontSize: 18, textColor: wire.ink },
       );
@@ -1000,7 +1000,7 @@ export const COMPONENTS = [
         260,
         180,
         52,
-        k.t("Get started", "Commencer"),
+        k.t("Get started", "開始使用"),
         {
           color: wire.primary,
           fontSize: 16,
@@ -1013,7 +1013,7 @@ export const COMPONENTS = [
         260,
         180,
         52,
-        k.t("Learn more", "En savoir plus"),
+        k.t("Learn more", "了解更多"),
         {
           fontSize: 16,
         },
@@ -1024,17 +1024,17 @@ export const COMPONENTS = [
   {
     id: "wf-card-grid",
     group: "wireframe",
-    name: ["Card grid", "Grille de cartes"],
+    name: ["Card grid", "卡片格線"],
     description: [
       "Three content cards in a row.",
-      "Trois cartes de contenu alignées.",
+      "一列三張內容卡片。",
     ],
-    keywords: ["cards tiles grid", "cartes tuiles grille"],
+    keywords: ["cards tiles grid", "卡片 磚塊 格線"],
     build(k) {
       [
-        ["Apply", "Présenter une demande"],
-        ["Check status", "Vérifier l’état"],
-        ["Get help", "Obtenir de l’aide"],
+        ["Apply", "申請"],
+        ["Check status", "查詢狀態"],
+        ["Get help", "取得協助"],
       ].forEach((name, n) =>
         widget(k, "wf-card", n * 300, 0, 280, 240, k.t(...name), {
           fontSize: 16,
@@ -1045,14 +1045,14 @@ export const COMPONENTS = [
   {
     id: "wf-data-table",
     group: "wireframe",
-    name: ["Data table with filters", "Tableau de données avec filtres"],
+    name: ["Data table with filters", "含篩選的資料表"],
     description: [
       "Search, filter, table, and pagination.",
-      "Recherche, filtre, tableau et pagination.",
+      "搜尋、篩選、表格與分頁。",
     ],
     keywords: [
       "table grid list filter pagination",
-      "tableau grille liste filtre pagination",
+      "表格 格線 清單 篩選 分頁",
     ],
     build(k) {
       widget(
@@ -1062,7 +1062,7 @@ export const COMPONENTS = [
         0,
         300,
         44,
-        k.t("Search cases", "Rechercher des dossiers"),
+        k.t("Search cases", "搜尋案件"),
         {
           textAlign: "left",
           textColor: WEB.hint,
@@ -1075,28 +1075,28 @@ export const COMPONENTS = [
         0,
         220,
         44,
-        k.t("Status: all", "État : tous"),
+        k.t("Status: all", "狀態：全部"),
         {
           textAlign: "left",
         },
       );
       k.table(0, 64, 760, [
         [
-          k.t("Case", "Dossier"),
-          k.t("Applicant", "Demandeur"),
-          k.t("Status", "État"),
-          k.t("Updated", "Mis à jour"),
+          k.t("Case", "案件"),
+          k.t("Applicant", "申請人"),
+          k.t("Status", "狀態"),
+          k.t("Updated", "更新時間"),
         ],
-        ["A-1024", "M. Tremblay", k.t("In review", "En examen"), "2026-09-21"],
-        ["A-1025", "J. Singh", k.t("Approved", "Approuvé"), "2026-09-22"],
+        ["A-1024", "M. Tremblay", k.t("In review", "審查中"), "2026-09-21"],
+        ["A-1025", "J. Singh", k.t("Approved", "已核准"), "2026-09-22"],
         [
           "A-1026",
           "L. Nguyen",
-          k.t("Needs information", "Renseignements requis"),
+          k.t("Needs information", "需要補充資訊"),
           "2026-09-23",
         ],
-        ["A-1027", "S. Okafor", k.t("Submitted", "Soumis"), "2026-09-24"],
-        ["A-1028", "É. Roy", k.t("In review", "En examen"), "2026-09-25"],
+        ["A-1027", "S. Okafor", k.t("Submitted", "已提交"), "2026-09-24"],
+        ["A-1028", "É. Roy", k.t("In review", "審查中"), "2026-09-25"],
       ]);
       widget(k, "wf-pagination", 0, 324, 260, 40);
     },
@@ -1104,21 +1104,21 @@ export const COMPONENTS = [
   {
     id: "wf-avatar-list",
     group: "wireframe",
-    name: ["List with avatars", "Liste avec avatars"],
+    name: ["List with avatars", "含頭像的清單"],
     description: [
       "People or items with a name and supporting detail.",
-      "Personnes ou éléments avec un nom et un détail.",
+      "人員或項目，含名稱與輔助詳細資訊。",
     ],
     keywords: [
       "list people contacts avatar",
-      "liste personnes contacts avatar",
+      "清單 人員 聯絡人 頭像",
     ],
     build(k) {
       [
-        ["Amira Haddad", ["Product owner", "Responsable de produit"]],
-        ["Luc Gagnon", ["Service designer", "Concepteur de services"]],
-        ["Priya Raman", ["Developer", "Développeuse"]],
-        ["Tom Whitefeather", ["Policy advisor", "Conseiller en politiques"]],
+        ["Amira Haddad", ["Product owner", "產品負責人"]],
+        ["Luc Gagnon", ["Service designer", "服務設計師"]],
+        ["Priya Raman", ["Developer", "開發者"]],
+        ["Tom Whitefeather", ["Policy advisor", "政策顧問"]],
       ].forEach(([name, role], n) => {
         const y = n * 80;
         panel(k, 0, y, 480, 72, wire.surface);
@@ -1131,12 +1131,12 @@ export const COMPONENTS = [
   {
     id: "wf-search-results",
     group: "wireframe",
-    name: ["Search results", "Résultats de recherche"],
+    name: ["Search results", "搜尋結果"],
     description: [
       "Search field, result count, and three results.",
-      "Champ de recherche, nombre de résultats et trois résultats.",
+      "搜尋欄位、結果數量與三筆結果。",
     ],
-    keywords: ["search results page", "résultats de recherche page"],
+    keywords: ["search results page", "搜尋 結果 頁面"],
     build(k) {
       widget(
         k,
@@ -1145,16 +1145,16 @@ export const COMPONENTS = [
         0,
         640,
         48,
-        k.t("membership renewal", "renouvellement d’adhésion"),
+        k.t("membership renewal", "會員續辦"),
         {
           textAlign: "left",
         },
       );
-      hint(k, 0, 64, 640, k.t("3 results", "3 résultats"));
+      hint(k, 0, 64, 640, k.t("3 results", "3 筆結果"));
       [
-        ["Renew a membership", "Renouveler une adhésion"],
-        ["Membership fees", "Frais d’adhésion"],
-        ["Check your application status", "Vérifier l’état de votre demande"],
+        ["Renew a membership", "續訂會員資格"],
+        ["Membership fees", "會員費"],
+        ["Check your application status", "查詢您的申請狀態"],
       ].forEach((title, n) => {
         const y = 100 + n * 110;
         link(k, 0, y, 640, k.t(...title), { fontSize: 18 });
@@ -1166,12 +1166,12 @@ export const COMPONENTS = [
   {
     id: "wf-empty-state",
     group: "wireframe",
-    name: ["Empty state", "État vide"],
+    name: ["Empty state", "空狀態"],
     description: [
       "Illustration, message, and first action.",
-      "Illustration, message et première action.",
+      "插圖、訊息與第一個動作。",
     ],
-    keywords: ["empty no results zero state", "vide aucun résultat"],
+    keywords: ["empty no results zero state", "空 無結果 零 狀態"],
     build(k) {
       panel(k, 0, 0, 480, 330, wire.surface);
       widget(k, "wf-image", 170, 30, 140, 100);
@@ -1180,7 +1180,7 @@ export const COMPONENTS = [
         40,
         150,
         400,
-        k.t("No applications yet", "Aucune demande pour l’instant"),
+        k.t("No applications yet", "尚無申請"),
         {
           fontSize: 22,
           textAlign: "center",
@@ -1194,7 +1194,7 @@ export const COMPONENTS = [
         400,
         k.t(
           "Start an application and it will appear here.",
-          "Commencez une demande et elle s’affichera ici.",
+          "開始申請後，申請將顯示在這裡。",
         ),
         { fontSize: 15, textAlign: "center", textColor: wire.ink },
       );
@@ -1205,7 +1205,7 @@ export const COMPONENTS = [
         250,
         220,
         48,
-        k.t("Start an application", "Commencer une demande"),
+        k.t("Start an application", "開始申請"),
         {
           color: wire.primary,
           fontSize: 15,
@@ -1216,20 +1216,20 @@ export const COMPONENTS = [
   {
     id: "wf-stepper",
     group: "wireframe",
-    name: ["Multi-step progress", "Progression en plusieurs étapes"],
+    name: ["Multi-step progress", "多步驟進度"],
     description: [
       "Wireframe progress indicator for a task flow.",
-      "Indicateur de progression pour un parcours de tâches.",
+      "任務流程的線框圖進度指示器。",
     ],
-    keywords: ["steps wizard progress", "étapes assistant progression"],
+    keywords: ["steps wizard progress", "步驟 精靈 進度"],
     build(k) {
       stepper(
         k,
         [
-          [["Account", "Compte"], "done"],
-          [["Details", "Détails"], "current"],
-          [["Documents", "Documents"], "next"],
-          [["Confirm", "Confirmation"], "next"],
+          [["Account", "帳號"], "done"],
+          [["Details", "詳細資訊"], "current"],
+          [["Documents", "文件"], "next"],
+          [["Confirm", "確認"], "next"],
         ],
         {
           done: [wire.muted, wire.ink],
@@ -1242,12 +1242,12 @@ export const COMPONENTS = [
   {
     id: "wf-toast",
     group: "wireframe",
-    name: ["Toast notification", "Notification éphémère"],
+    name: ["Toast notification", "Toast 通知"],
     description: [
       "Short confirmation with an undo action.",
-      "Brève confirmation avec action d’annulation.",
+      "簡短確認訊息，含復原動作。",
     ],
-    keywords: ["toast snackbar message notification", "message notification"],
+    keywords: ["toast snackbar message notification", "Toast Snackbar 訊息 通知"],
     build(k) {
       panel(k, 0, 0, 400, 70, wire.ink);
       label(
@@ -1255,12 +1255,12 @@ export const COMPONENTS = [
         24,
         22,
         260,
-        k.t("Changes saved", "Modifications enregistrées"),
+        k.t("Changes saved", "變更已儲存"),
         {
           textColor: WEB.white,
         },
       );
-      link(k, 290, 22, 90, k.t("Undo", "Annuler"), {
+      link(k, 290, 22, 90, k.t("Undo", "復原"), {
         textColor: WEB.white,
         textAlign: "right",
         bold: true,
@@ -1270,14 +1270,14 @@ export const COMPONENTS = [
   {
     id: "wf-modal-dialog",
     group: "wireframe",
-    name: ["Confirmation dialog", "Boîte de confirmation"],
+    name: ["Confirmation dialog", "確認對話框"],
     description: [
       "Modal with title, message, and two actions.",
-      "Fenêtre modale avec titre, message et deux actions.",
+      "含標題、訊息與兩個動作的模態視窗。",
     ],
     keywords: [
       "modal dialog popup confirm",
-      "modale boîte de dialogue confirmer",
+      "模態 對話框 彈出視窗 確認",
     ],
     build(k) {
       // Built from plain parts: the modal dialog shape draws placeholder
@@ -1294,7 +1294,7 @@ export const COMPONENTS = [
         24,
         20,
         320,
-        k.t("Delete this draft?", "Supprimer cette ébauche?"),
+        k.t("Delete this draft?", "要刪除這份草稿嗎？"),
         {
           fontSize: 20,
           textColor: wire.ink,
@@ -1307,14 +1307,14 @@ export const COMPONENTS = [
         372,
         k.t(
           "Your answers will be removed. This cannot be undone.",
-          "Vos réponses seront supprimées. Cette action est irréversible.",
+          "你的回答將被移除，且無法復原。",
         ),
         { fontSize: 15, textColor: wire.ink },
       );
-      widget(k, "wf-button", 120, 190, 130, 44, k.t("Cancel", "Annuler"), {
+      widget(k, "wf-button", 120, 190, 130, 44, k.t("Cancel", "取消"), {
         fontSize: 15,
       });
-      widget(k, "wf-button", 266, 190, 130, 44, k.t("Delete", "Supprimer"), {
+      widget(k, "wf-button", 266, 190, 130, 44, k.t("Delete", "刪除"), {
         color: wire.primary,
         fontSize: 15,
       });
@@ -1323,26 +1323,26 @@ export const COMPONENTS = [
   {
     id: "wf-settings",
     group: "wireframe",
-    name: ["Settings with toggles", "Paramètres avec interrupteurs"],
+    name: ["Settings with toggles", "含切換開關的設定"],
     description: [
       "Preference list with on and off switches.",
-      "Liste de préférences avec interrupteurs.",
+      "偏好設定清單，含開啟與關閉開關。",
     ],
     keywords: [
       "settings preferences switch toggle",
-      "paramètres préférences interrupteur",
+      "設定 偏好設定 開關 切換",
     ],
     build(k) {
       panel(k, 0, 0, 420, 250, wire.surface);
-      strong(k, 20, 16, 380, k.t("Notifications", "Notifications"), {
+      strong(k, 20, 16, 380, k.t("Notifications", "通知"), {
         fontSize: 20,
         textColor: wire.ink,
       });
       [
-        ["Email updates", "Mises à jour par courriel"],
-        ["Text messages", "Messages texte"],
-        ["Appointment reminders", "Rappels de rendez-vous"],
-        ["Newsletter", "Bulletin"],
+        ["Email updates", "電子郵件更新通知"],
+        ["Text messages", "簡訊"],
+        ["Appointment reminders", "預約提醒"],
+        ["Newsletter", "電子報"],
       ].forEach((name, n) =>
         widget(k, "wf-toggle", 20, 60 + n * 44, 380, 36, k.t(...name), {
           textAlign: "left",
@@ -1353,12 +1353,12 @@ export const COMPONENTS = [
   {
     id: "wf-mobile-header",
     group: "wireframe",
-    name: ["Mobile app header", "En-tête d’application mobile"],
+    name: ["Mobile app header", "行動應用程式頁首"],
     description: [
       "Status bar and title bar for a phone screen.",
-      "Barre d’état et barre de titre pour un écran de téléphone.",
+      "手機畫面的狀態列與標題列。",
     ],
-    keywords: ["mobile app bar header", "mobile barre application en-tête"],
+    keywords: ["mobile app bar header", "行動裝置 應用程式 列 頁首"],
     build(k) {
       panel(k, 0, 0, 360, 30, wire.muted);
       label(k, 16, 6, 100, "9:41", {
@@ -1366,7 +1366,7 @@ export const COMPONENTS = [
         bold: true,
         textColor: wire.ink,
       });
-      widget(k, "wf-navbar", 0, 30, 360, 56, k.t("My account", "Mon compte"), {
+      widget(k, "wf-navbar", 0, 30, 360, 56, k.t("My account", "我的帳戶"), {
         fontSize: 17,
         bold: true,
       });
@@ -1375,23 +1375,23 @@ export const COMPONENTS = [
   {
     id: "wf-tab-bar",
     group: "wireframe",
-    name: ["Mobile tab bar", "Barre d’onglets mobile"],
+    name: ["Mobile tab bar", "行動裝置分頁列"],
     description: [
       "Bottom navigation with four destinations.",
-      "Navigation inférieure avec quatre destinations.",
+      "底部導覽，含四個目的地。",
     ],
     keywords: [
       "bottom navigation tabs mobile",
-      "navigation inférieure onglets mobile",
+      "底部 導覽 分頁 行動裝置",
     ],
     build(k) {
       widget(k, "wf-tabbar", 0, 0, 360, 64);
       // One label under each of the bar's four tabs.
       [
-        ["Home", "Accueil"],
-        ["Search", "Recherche"],
-        ["Inbox", "Messages"],
-        ["Profile", "Profil"],
+        ["Home", "首頁"],
+        ["Search", "搜尋"],
+        ["Inbox", "收件匣"],
+        ["Profile", "個人檔案"],
       ].forEach((text, n) =>
         label(k, n * 90, 34, 90, k.t(...text), {
           fontSize: 12,
@@ -1404,29 +1404,29 @@ export const COMPONENTS = [
   {
     id: "wf-comments",
     group: "wireframe",
-    name: ["Comment thread", "Fil de commentaires"],
+    name: ["Comment thread", "留言串"],
     description: [
       "Comments with avatars and a reply field.",
-      "Commentaires avec avatars et champ de réponse.",
+      "含頭像的留言與回覆欄位。",
     ],
     keywords: [
       "comments discussion thread reply",
-      "commentaires discussion fil réponse",
+      "留言 討論 串 回覆",
     ],
     build(k) {
       [
         [
           "Amira",
-          ["Can we simplify step 2?", "Peut-on simplifier l’étape 2?"],
-          k.t("10:02", "10 h 02"),
+          ["Can we simplify step 2?", "我們可以簡化步驟 2 嗎？"],
+          k.t("10:02", "10:02"),
         ],
         [
           "Luc",
           [
             "Yes, I will merge the two address fields.",
-            "Oui, je vais fusionner les deux champs d’adresse.",
+            "可以，我會合併兩個地址欄位。",
           ],
-          k.t("10:15", "10 h 15"),
+          k.t("10:15", "10:15"),
         ],
       ].forEach(([name, text, time], n) => {
         const y = n * 90;
@@ -1438,10 +1438,10 @@ export const COMPONENTS = [
           textColor: wire.ink,
         });
       });
-      field(k, 0, 190, 360, 44, k.t("Write a reply", "Écrire une réponse"), {
+      field(k, 0, 190, 360, 44, k.t("Write a reply", "撰寫回覆"), {
         textColor: WEB.hint,
       });
-      widget(k, "wf-button", 380, 190, 100, 44, k.t("Post", "Publier"), {
+      widget(k, "wf-button", 380, 190, 100, 44, k.t("Post", "發布"), {
         color: wire.primary,
         fontSize: 15,
       });
@@ -1451,14 +1451,14 @@ export const COMPONENTS = [
   {
     id: "uml-class-box",
     group: "diagram",
-    name: ["UML class", "Classe UML"],
+    name: ["UML class", "UML 類別"],
     description: [
       "Name, attributes, and operations compartments.",
-      "Compartiments pour le nom, les attributs et les opérations.",
+      "名稱、屬性與操作區段。",
     ],
-    keywords: ["uml class object model", "uml classe modèle objet"],
+    keywords: ["uml class object model", "UML 類別 物件 模型"],
     build(k) {
-      k.card(0, 0, 240, 50, k.t("Application", "Demande"), {
+      k.card(0, 0, 240, 50, k.t("Application", "申請"), {
         bold: true,
         textAlign: "center",
         autoFontSize: false,
@@ -1470,7 +1470,7 @@ export const COMPONENTS = [
         100,
         k.t(
           "- id: UUID\n- status: Status\n- submitted: Date",
-          "- id : UUID\n- état : État\n- soumise : Date",
+          "- id: UUID\n- 狀態: 狀態\n- 提交: 日期",
         ),
         {
           fontSize: 14,
@@ -1484,7 +1484,7 @@ export const COMPONENTS = [
         80,
         k.t(
           "+ submit(): void\n+ withdraw(): void",
-          "+ soumettre() : void\n+ retirer() : void",
+          "+ 提交(): void\n+ 撤回(): void",
         ),
         {
           fontSize: 14,
@@ -1496,22 +1496,22 @@ export const COMPONENTS = [
   {
     id: "uml-sequence",
     group: "diagram",
-    name: ["Sequence participants", "Participants de séquence"],
+    name: ["Sequence participants", "循序圖參與者"],
     description: [
       "Two lifelines with a request and a response.",
-      "Deux lignes de vie avec une requête et une réponse.",
+      "兩條生命線，含一項請求與一項回應。",
     ],
     keywords: [
       "uml sequence lifeline message",
-      "uml séquence ligne de vie message",
+      "UML 循序 生命線 訊息",
     ],
     build(k) {
       [
-        ["Applicant portal", "Portail du demandeur"],
-        ["Case service", "Service des dossiers"],
+        ["Applicant portal", "申請人入口網站"],
+        ["Case service", "案件服務"],
       ].forEach((name, n) => {
         const x = n * 300;
-        // Longer French names shrink to fit rather than being cut off.
+        // Longer translated names shrink to fit rather than being cut off.
         k.shape("rectangle", x, 0, 180, 50, k.t(...name), {
           textAlign: "center",
           autoFontSize: true,
@@ -1522,28 +1522,28 @@ export const COMPONENTS = [
       });
       k.line(100, 130, 380, 130, {
         endCap: "arrow",
-        text: k.t("submit(application)", "soumettre(demande)"),
+        text: k.t("submit(application)", "提交(申請)"),
       });
       k.line(380, 250, 100, 250, {
         endCap: "arrow",
         lineStyle: "dashed",
-        text: k.t("reference number", "numéro de référence"),
+        text: k.t("reference number", "參考編號"),
       });
     },
   },
   {
     id: "swimlanes",
     group: "diagram",
-    name: ["Swimlane pair", "Paire de couloirs"],
+    name: ["Swimlane pair", "泳道對"],
     description: [
       "Two labelled lanes for cross-functional flows.",
-      "Deux couloirs étiquetés pour les flux interfonctionnels.",
+      "兩條標示標籤的泳道，用於跨職能流程。",
     ],
-    keywords: ["swimlane lane process", "couloir processus"],
+    keywords: ["swimlane lane process", "泳道 通道 流程"],
     build(k) {
       [
-        ["Applicant", "Demandeur"],
-        ["Service agent", "Agent de service"],
+        ["Applicant", "申請人"],
+        ["Service agent", "服務人員"],
       ].forEach((name, n) => {
         k.shape("lane-header", 0, n * 120, 180, 120, k.t(...name), {
           color: n ? PALETTE.green : PALETTE.blue,
@@ -1556,12 +1556,12 @@ export const COMPONENTS = [
   {
     id: "decision-branch",
     group: "diagram",
-    name: ["Decision branch", "Embranchement de décision"],
+    name: ["Decision branch", "決策分支"],
     description: [
       "A decision with Yes and No outcomes.",
-      "Une décision avec des issues Oui et Non.",
+      "含「是」與「否」結果的決策。",
     ],
-    keywords: ["flowchart decision yes no", "logigramme décision oui non"],
+    keywords: ["flowchart decision yes no", "流程圖 決策 是 否"],
     build(k) {
       const choice = k.shape(
         "diamond",
@@ -1569,7 +1569,7 @@ export const COMPONENTS = [
         0,
         220,
         120,
-        k.t("Eligible?", "Admissible?"),
+        k.t("Eligible?", "符合資格？"),
         {
           color: PALETTE.yellow,
           autoFontSize: false,
@@ -1582,7 +1582,7 @@ export const COMPONENTS = [
         240,
         200,
         80,
-        k.t("Send approval", "Envoyer l’approbation"),
+        k.t("Send approval", "送出核准"),
         {
           color: PALETTE.green,
         },
@@ -1593,24 +1593,24 @@ export const COMPONENTS = [
         240,
         200,
         80,
-        k.t("Ask for more information", "Demander plus de renseignements"),
+        k.t("Ask for more information", "要求提供更多資訊"),
         {
           color: PALETTE.orange,
         },
       );
-      k.connect(choice, yes, { lineType: "elbow", text: k.t("Yes", "Oui") });
-      k.connect(choice, no, { lineType: "elbow", text: k.t("No", "Non") });
+      k.connect(choice, yes, { lineType: "elbow", text: k.t("Yes", "是") });
+      k.connect(choice, no, { lineType: "elbow", text: k.t("No", "否") });
     },
   },
   {
     id: "bpmn-mini",
     group: "diagram",
-    name: ["BPMN mini process", "Mini processus BPMN"],
+    name: ["BPMN mini process", "BPMN 小型流程"],
     description: [
       "Start, task, gateway, and end events connected.",
-      "Événements de début et de fin, tâche et passerelle reliés.",
+      "連接開始、任務、閘道與結束事件。",
     ],
-    keywords: ["bpmn process flow gateway", "bpmn processus flux passerelle"],
+    keywords: ["bpmn process flow gateway", "BPMN 流程圖 流程 閘道"],
     build(k) {
       const start = k.shape("start-event", 0, 15, 60, 60, "");
       const task = k.shape(
@@ -1619,34 +1619,34 @@ export const COMPONENTS = [
         0,
         160,
         90,
-        k.t("Review application", "Examiner la demande"),
+        k.t("Review application", "審查申請"),
       );
       const gate = k.shape("gateway-exclusive", 340, 10, 70, 70, "");
       const end = k.shape("end-event", 560, 15, 60, 60, "");
       k.connect(start, task);
       k.connect(task, gate);
-      k.connect(gate, end, { text: k.t("Complete", "Complète") });
+      k.connect(gate, end, { text: k.t("Complete", "完整") });
     },
   },
   {
     id: "legend",
     group: "diagram",
-    name: ["Legend", "Légende"],
+    name: ["Legend", "圖例"],
     description: [
       "Color key explaining what each color means.",
-      "Clé de couleurs qui explique chaque couleur.",
+      "色彩圖例，說明每種顏色的含義。",
     ],
-    keywords: ["legend key colors", "légende clé couleurs"],
+    keywords: ["legend key colors", "圖例 說明 顏色"],
     build(k) {
       panel(k, 0, 0, 260, 220, PALETTE.white);
-      strong(k, 20, 16, 220, k.t("Legend", "Légende"), {
+      strong(k, 20, 16, 220, k.t("Legend", "圖例"), {
         textColor: PALETTE.ink,
       });
       [
-        [PALETTE.yellow, ["Customer action", "Action du client"]],
-        [PALETTE.blue, ["Frontstage", "Avant-scène"]],
-        [PALETTE.green, ["Backstage", "Arrière-scène"]],
-        [PALETTE.orange, ["Pain point", "Point de friction"]],
+        [PALETTE.yellow, ["Customer action", "顧客動作"]],
+        [PALETTE.blue, ["Frontstage", "前台"]],
+        [PALETTE.green, ["Backstage", "後台"]],
+        [PALETTE.orange, ["Pain point", "痛點"]],
       ].forEach(([color, name], n) => {
         k.card(20, 56 + n * 40, 30, 30, "", { color });
         label(k, 64, 60 + n * 40, 180, k.t(...name), {
@@ -1659,14 +1659,14 @@ export const COMPONENTS = [
   {
     id: "architecture-tier",
     group: "diagram",
-    name: ["Architecture tier", "Niveau d’architecture"],
+    name: ["Architecture tier", "架構層級"],
     description: [
       "API, application service, and database connected.",
-      "API, service applicatif et base de données reliés.",
+      "連接 API、應用程式服務與資料庫。",
     ],
     keywords: [
       "architecture api database service",
-      "architecture api base de données service",
+      "架構 API 資料庫 服務",
     ],
     build(k) {
       const api = k.shape(
@@ -1675,7 +1675,7 @@ export const COMPONENTS = [
         10,
         200,
         90,
-        k.t("API gateway", "Passerelle API"),
+        k.t("API gateway", "API 閘道"),
       );
       const app = k.shape(
         "container",
@@ -1683,7 +1683,7 @@ export const COMPONENTS = [
         10,
         200,
         90,
-        k.t("Case service", "Service des dossiers"),
+        k.t("Case service", "案件服務"),
       );
       const db = k.shape(
         "cylinder",
@@ -1691,7 +1691,7 @@ export const COMPONENTS = [
         0,
         160,
         110,
-        k.t("Case database", "Base de données des dossiers"),
+        k.t("Case database", "案件資料庫"),
       );
       k.connect(api, app);
       k.connect(app, db);
@@ -1700,22 +1700,22 @@ export const COMPONENTS = [
   {
     id: "blueprint-lanes",
     group: "diagram",
-    name: ["Service blueprint lanes", "Couloirs de plan de service"],
+    name: ["Service blueprint lanes", "服務藍圖泳道"],
     description: [
       "Five labelled lanes with interaction and visibility lines.",
-      "Cinq couloirs étiquetés avec lignes d’interaction et de visibilité.",
+      "五條標示標籤的泳道，含互動線與可見線。",
     ],
     keywords: [
       "service blueprint lanes line of visibility",
-      "plan de service couloirs ligne de visibilité",
+      "服務 藍圖 泳道 可見線",
     ],
     build(k) {
       const lanes = [
-        [["Physical evidence", "Éléments tangibles"], PALETTE.grey],
-        [["Customer actions", "Actions du client"], PALETTE.yellow],
-        [["Frontstage", "Avant-scène"], PALETTE.blue],
-        [["Backstage", "Arrière-scène"], PALETTE.green],
-        [["Support processes", "Processus de soutien"], PALETTE.purple],
+        [["Physical evidence", "實體證據"], PALETTE.grey],
+        [["Customer actions", "顧客行動"], PALETTE.yellow],
+        [["Frontstage", "前台"], PALETTE.blue],
+        [["Backstage", "後台"], PALETTE.green],
+        [["Support processes", "支援流程"], PALETTE.purple],
       ];
       lanes.forEach(([name, color], n) => {
         k.shape("lane-header", 0, n * 120, 180, 100, k.t(...name), {
@@ -1725,9 +1725,9 @@ export const COMPONENTS = [
         k.card(190, n * 120, 770, 100, "", { color: PALETTE.white });
       });
       [
-        [2, ["Line of interaction", "Ligne d’interaction"]],
-        [3, ["Line of visibility", "Ligne de visibilité"]],
-        [4, ["Line of internal interaction", "Ligne d’interaction interne"]],
+        [2, ["Line of interaction", "互動線"]],
+        [3, ["Line of visibility", "可見線"]],
+        [4, ["Line of internal interaction", "內部互動線"]],
       ].forEach(([n, text]) =>
         k.line(0, n * 120 - 10, 960, n * 120 - 10, {
           lineStyle: "dashed",
@@ -1741,14 +1741,14 @@ export const COMPONENTS = [
   {
     id: "dot-voting",
     group: "facilitation",
-    name: ["Dot voting set", "Jeu de votes par points"],
+    name: ["Dot voting set", "點投票組合"],
     description: [
       "Five voting dots for each participant.",
-      "Cinq points de vote pour chaque participant.",
+      "每位參與者有五個投票點。",
     ],
-    keywords: ["dot vote voting prioritize", "vote points prioriser"],
+    keywords: ["dot vote voting prioritize", "點 投票 表決 優先順序"],
     build(k) {
-      strong(k, 0, 0, 300, k.t("5 votes each", "5 votes chacun"), {
+      strong(k, 0, 0, 300, k.t("5 votes each", "每人 5 票"), {
         fontSize: 15,
         textColor: PALETTE.ink,
       });
@@ -1759,20 +1759,20 @@ export const COMPONENTS = [
   {
     id: "timebox",
     group: "facilitation",
-    name: ["Timebox card", "Carte de temps limité"],
+    name: ["Timebox card", "時間盒卡片"],
     description: [
       "Shows the time allowed for the current activity.",
-      "Indique le temps alloué à l’activité en cours.",
+      "顯示目前活動的可用時間。",
     ],
-    keywords: ["timebox timer duration", "temps limité minuterie durée"],
+    keywords: ["timebox timer duration", "時間盒 計時器 時長"],
     build(k) {
       panel(k, 0, 0, 240, 150, PALETTE.white);
-      label(k, 20, 16, 200, k.t("Timebox", "Temps limité"), {
+      label(k, 20, 16, 200, k.t("Timebox", "時間盒"), {
         fontSize: 15,
         textColor: PALETTE.muted,
       });
       strong(k, 20, 44, 200, "10:00", { fontSize: 44, textColor: PALETTE.ink });
-      label(k, 20, 110, 200, k.t("Silent writing", "Écriture en silence"), {
+      label(k, 20, 110, 200, k.t("Silent writing", "靜默書寫"), {
         fontSize: 15,
         textColor: PALETTE.ink,
       });
@@ -1781,15 +1781,15 @@ export const COMPONENTS = [
   {
     id: "parking-lot",
     group: "facilitation",
-    name: ["Parking lot", "Stationnement d’idées"],
+    name: ["Parking lot", "議題暫存區"],
     description: [
       "Space for important topics to revisit later.",
-      "Espace pour les sujets importants à revoir plus tard.",
+      "存放稍後要再討論的重要議題的空間。",
     ],
-    keywords: ["parking lot later topics", "sujets plus tard stationnement"],
+    keywords: ["parking lot later topics", "暫存區 稍後 議題"],
     build(k) {
       panel(k, 0, 0, 420, 320, PALETTE.white);
-      strong(k, 20, 16, 380, k.t("Parking lot", "Stationnement d’idées"), {
+      strong(k, 20, 16, 380, k.t("Parking lot", "議題暫存區"), {
         fontSize: 22,
         textColor: PALETTE.ink,
       });
@@ -1800,7 +1800,7 @@ export const COMPONENTS = [
         380,
         k.t(
           "Topics worth discussing after this session.",
-          "Sujets à aborder après cette séance.",
+          "值得在這場活動後討論的議題。",
         ),
       );
       k.note(
@@ -1808,14 +1808,14 @@ export const COMPONENTS = [
         110,
         k.t(
           "Budget for user research",
-          "Budget pour la recherche auprès des utilisateurs",
+          "使用者研究預算",
         ),
         {
           w: 180,
           h: 180,
         },
       );
-      k.note(220, 110, k.t("Add a topic", "Ajoutez un sujet"), {
+      k.note(220, 110, k.t("Add a topic", "新增議題"), {
         w: 180,
         h: 180,
       });
@@ -1824,23 +1824,23 @@ export const COMPONENTS = [
   {
     id: "how-might-we",
     group: "facilitation",
-    name: ["How might we notes", "Notes Comment pourrions-nous"],
+    name: ["How might we notes", "「我們可以如何」筆記"],
     description: [
       "Prompts that reframe problems as opportunities.",
-      "Amorces qui transforment les problèmes en occasions.",
+      "將問題重新框架為機會的提示。",
     ],
-    keywords: ["how might we hmw reframe", "comment pourrions-nous recadrer"],
+    keywords: ["how might we hmw reframe", "我們可以如何 hmw 重新框架"],
     build(k) {
       [
         [
           "How might we reduce waiting time?",
-          "Comment pourrions-nous réduire l’attente?",
+          "我們可以如何縮短等待時間？",
         ],
         [
           "How might we make status clear?",
-          "Comment pourrions-nous clarifier l’état du dossier?",
+          "我們可以如何讓狀態更清楚？",
         ],
-        ["How might we ...?", "Comment pourrions-nous ...?"],
+        ["How might we ...?", "我們可以如何 ...?"],
       ].forEach((text, n) =>
         k.note(n * 200, 0, k.t(...text), { color: PALETTE.blue }),
       );
@@ -1849,14 +1849,14 @@ export const COMPONENTS = [
   {
     id: "agenda-card",
     group: "facilitation",
-    name: ["Agenda card", "Carte d’ordre du jour"],
+    name: ["Agenda card", "議程卡片"],
     description: [
       "Timed agenda table for a session.",
-      "Tableau d’ordre du jour minuté pour une séance.",
+      "一場活動的計時議程表。",
     ],
-    keywords: ["agenda schedule session", "ordre du jour horaire séance"],
+    keywords: ["agenda schedule session", "議程 排程 場次"],
     build(k) {
-      strong(k, 0, 0, 560, k.t("Agenda", "Ordre du jour"), {
+      strong(k, 0, 0, 560, k.t("Agenda", "議程"), {
         fontSize: 22,
         textColor: PALETTE.ink,
       });
@@ -1866,28 +1866,28 @@ export const COMPONENTS = [
         560,
         [
           [
-            k.t("Time", "Heure"),
-            k.t("Activity", "Activité"),
-            k.t("Lead", "Animation"),
+            k.t("Time", "時間"),
+            k.t("Activity", "活動"),
+            k.t("Lead", "負責人"),
           ],
           [
-            k.t("9:00", "9 h"),
-            k.t("Welcome and check-in", "Accueil et tour de table"),
+            k.t("9:00", "9:00"),
+            k.t("Welcome and check-in", "歡迎與簽到"),
             "Amira",
           ],
           [
-            k.t("9:15", "9 h 15"),
-            k.t("Explore the problem", "Explorer le problème"),
+            k.t("9:15", "9:15"),
+            k.t("Explore the problem", "探索問題"),
             "Luc",
           ],
           [
-            k.t("9:45", "9 h 45"),
-            k.t("Generate ideas", "Générer des idées"),
+            k.t("9:45", "9:45"),
+            k.t("Generate ideas", "發想點子"),
             "Priya",
           ],
           [
-            k.t("10:15", "10 h 15"),
-            k.t("Decide next steps", "Décider des prochaines étapes"),
+            k.t("10:15", "10:15"),
+            k.t("Decide next steps", "決定下一步"),
             "Amira",
           ],
         ],
@@ -1898,38 +1898,38 @@ export const COMPONENTS = [
   {
     id: "roles-card",
     group: "facilitation",
-    name: ["Session roles", "Rôles de la séance"],
+    name: ["Session roles", "活動角色"],
     description: [
       "Facilitator, timekeeper, and note taker duties.",
-      "Tâches de l’animateur, du gardien du temps et du preneur de notes.",
+      "引導者、計時員與記錄者的職責。",
     ],
     keywords: [
       "roles facilitator timekeeper note taker",
-      "rôles animateur gardien du temps preneur de notes",
+      "角色 引導者 計時員 記錄者",
     ],
     build(k) {
       [
         [
-          ["Facilitator", "Animation"],
+          ["Facilitator", "引導者"],
           [
             "Guides the process and keeps everyone included.",
-            "Guide le processus et veille à inclure tout le monde.",
+            "引導流程，並確保每個人都能參與。",
           ],
           PALETTE.blue,
         ],
         [
-          ["Timekeeper", "Gardien du temps"],
+          ["Timekeeper", "計時員"],
           [
             "Tracks each timebox and signals the last minute.",
-            "Suit chaque période et signale la dernière minute.",
+            "追蹤每個時間盒，並提醒最後一分鐘。",
           ],
           PALETTE.green,
         ],
         [
-          ["Note taker", "Prise de notes"],
+          ["Note taker", "記錄者"],
           [
             "Captures decisions, actions, and open questions.",
-            "Consigne les décisions, les actions et les questions.",
+            "記錄決策、行動項目與待解問題。",
           ],
           PALETTE.purple,
         ],
@@ -1948,14 +1948,14 @@ export const COMPONENTS = [
   {
     id: "mood-meter",
     group: "facilitation",
-    name: ["Check-in mood meter", "Météo d’accueil"],
+    name: ["Check-in mood meter", "開場心情量表"],
     description: [
       "Participants mark how they are arriving.",
-      "Les participants indiquent leur état d’esprit à l’arrivée.",
+      "參與者標示自己到場時的心情狀態。",
     ],
     keywords: [
       "check-in mood emotion icebreaker",
-      "accueil humeur émotion brise-glace",
+      "簽到 心情 情緒 破冰",
     ],
     build(k) {
       strong(
@@ -1963,13 +1963,13 @@ export const COMPONENTS = [
         0,
         0,
         360,
-        k.t("How are you arriving today?", "Comment arrivez-vous aujourd’hui?"),
+        k.t("How are you arriving today?", "你今天到場時的心情如何？"),
         { fontSize: 18, textColor: PALETTE.ink },
       );
       [
-        ["emotion-high", ["Energized", "Plein d’énergie"], PALETTE.green],
-        ["emotion-neutral", ["Okay", "Correct"], PALETTE.yellow],
-        ["emotion-low", ["Tired", "Fatigué"], PALETTE.orange],
+        ["emotion-high", ["Energized", "精力充沛"], PALETTE.green],
+        ["emotion-neutral", ["Okay", "還可以"], PALETTE.yellow],
+        ["emotion-low", ["Tired", "疲倦"], PALETTE.orange],
       ].forEach(([key, name, color], n) => {
         k.shape(key, n * 130, 44, 90, 90, "", { color });
         label(k, n * 130 - 10, 144, 110, k.t(...name), {
@@ -1983,14 +1983,14 @@ export const COMPONENTS = [
   {
     id: "decision-log",
     group: "facilitation",
-    name: ["Decision log", "Registre des décisions"],
+    name: ["Decision log", "決策紀錄"],
     description: [
       "Record decisions with rationale and owner.",
-      "Consigner les décisions, leur justification et le responsable.",
+      "記錄決策及其理由與負責人。",
     ],
-    keywords: ["decision log record", "registre décisions consigner"],
+    keywords: ["decision log record", "決策 紀錄 記錄"],
     build(k) {
-      strong(k, 0, 0, 720, k.t("Decision log", "Registre des décisions"), {
+      strong(k, 0, 0, 720, k.t("Decision log", "決策紀錄"), {
         fontSize: 22,
         textColor: PALETTE.ink,
       });
@@ -2000,20 +2000,20 @@ export const COMPONENTS = [
         720,
         [
           [
-            k.t("Date", "Date"),
-            k.t("Decision", "Décision"),
-            k.t("Rationale", "Justification"),
-            k.t("Owner", "Responsable"),
+            k.t("Date", "日期"),
+            k.t("Decision", "決策"),
+            k.t("Rationale", "理由"),
+            k.t("Owner", "負責人"),
           ],
           [
             "2026-09-26",
             k.t(
               "Pilot online renewal in two regions",
-              "Mettre à l’essai le renouvellement en ligne dans deux régions",
+              "在兩個地區試行線上續辦",
             ),
             k.t(
               "Limits risk while we learn",
-              "Limite le risque pendant l’apprentissage",
+              "在學習過程中控制風險",
             ),
             "Amira",
           ],
@@ -2031,14 +2031,14 @@ export const COMPONENTS = [
   {
     id: "persona-card",
     group: "delivery",
-    name: ["Persona card", "Fiche persona"],
+    name: ["Persona card", "人物誌卡片"],
     description: [
       "A person to design for: context, goals, pain points, and a quote.",
-      "Une personne pour qui concevoir : contexte, objectifs, irritants et citation.",
+      "設計所針對的人物：背景、目標、痛點與一句引言。",
     ],
     keywords: [
       "persona user profile service design research archetype",
-      "persona profil utilisateur conception de services recherche archétype",
+      "人物誌 使用者 個人資料 服務設計 研究 原型",
     ],
     build(k) {
       panel(k, 0, 0, 380, 300, PALETTE.white);
@@ -2053,25 +2053,25 @@ export const COMPONENTS = [
         260,
         k.t(
           "First-time applicant, works shifts",
-          "Première demande, horaires variables",
+          "首次申請者，輪班工作",
         ),
         { fontSize: 14, textColor: PALETTE.muted },
       );
       [
         [
           104,
-          ["Goals", "Objectifs"],
+          ["Goals", "目標"],
           [
             "Finish the application on a break",
-            "Terminer la demande pendant une pause",
+            "在休息時間完成申請",
           ],
         ],
         [
           176,
-          ["Pain points", "Irritants"],
+          ["Pain points", "痛點"],
           [
             "Unsure which documents to have ready",
-            "Ne sait pas quels documents préparer",
+            "不確定要準備哪些文件",
           ],
         ],
       ].forEach(([y, title, text]) => {
@@ -2089,7 +2089,7 @@ export const COMPONENTS = [
         20,
         256,
         340,
-        k.t("“I will finish this later.”", "« Je terminerai plus tard. »"),
+        k.t("“I will finish this later.”", "“我稍後再完成。”"),
         { fontSize: 15, italic: true, textColor: PALETTE.muted },
       );
     },
@@ -2097,17 +2097,17 @@ export const COMPONENTS = [
   {
     id: "journey-stage",
     group: "delivery",
-    name: ["Journey stage", "Étape du parcours"],
+    name: ["Journey stage", "旅程階段"],
     description: [
       "One stage of a journey map: doing, feeling, touchpoints, pain points, and opportunities.",
-      "Une étape d’une carte de parcours : actions, émotions, points de contact, irritants et pistes.",
+      "使用者旅程地圖的一個階段：行為、感受、接觸點、痛點與機會。",
     ],
     keywords: [
       "journey map stage column touchpoints pain points opportunities service design",
-      "carte de parcours étape colonne points de contact irritants pistes conception de services",
+      "旅程 地圖 階段 欄位 接觸點 痛點 機會 服務設計",
     ],
     build(k) {
-      k.card(0, 0, 280, 60, k.t("Stage: Apply", "Étape : Demande"), {
+      k.card(0, 0, 280, 60, k.t("Stage: Apply", "階段：申請"), {
         color: PALETTE.navy,
         textColor: "#ffffff",
         bold: true,
@@ -2116,30 +2116,30 @@ export const COMPONENTS = [
       });
       [
         [
-          ["Doing", "Actions"],
-          ["Fills in the online form", "Remplit le formulaire en ligne"],
+          ["Doing", "行為"],
+          ["Fills in the online form", "填寫線上表單"],
           PALETTE.blue,
         ],
         [
-          ["Thinking and feeling", "Pensées et émotions"],
-          ["Worried about mistakes", "Craint de se tromper"],
+          ["Thinking and feeling", "想法與感受"],
+          ["Worried about mistakes", "擔心填錯"],
           PALETTE.purple,
         ],
         [
-          ["Touchpoints", "Points de contact"],
-          ["Website, phone line", "Site Web, ligne téléphonique"],
+          ["Touchpoints", "接觸點"],
+          ["Website, phone line", "網站、電話專線"],
           PALETTE.white,
         ],
         [
-          ["Pain points", "Irritants"],
-          ["The session times out", "La session expire"],
+          ["Pain points", "痛點"],
+          ["The session times out", "工作階段逾時"],
           PALETTE.red,
         ],
         [
-          ["Opportunities", "Pistes"],
+          ["Opportunities", "機會"],
           [
             "Save progress automatically",
-            "Enregistrer la progression automatiquement",
+            "自動儲存進度",
           ],
           PALETTE.green,
         ],
@@ -2160,14 +2160,14 @@ export const COMPONENTS = [
   {
     id: "user-story-card",
     group: "delivery",
-    name: ["User story card", "Fiche de récit utilisateur"],
+    name: ["User story card", "使用者故事卡片"],
     description: [
       "A user story with acceptance criteria and an estimate.",
-      "Un récit utilisateur avec ses critères d’acceptation et son estimation.",
+      "附有驗收標準與估算的使用者故事。",
     ],
     keywords: [
       "user story card agile backlog acceptance criteria estimate points",
-      "récit utilisateur fiche agile carnet critères d’acceptation estimation points",
+      "使用者 故事 卡片 敏捷 待辦清單 驗收標準 估算 點數",
     ],
     build(k) {
       panel(k, 0, 0, 380, 300, PALETTE.yellow);
@@ -2188,7 +2188,7 @@ export const COMPONENTS = [
         340,
         k.t(
           "As a first-time applicant, I want to save my application so that I can finish it later.",
-          "En tant que personne qui fait une première demande, je veux enregistrer ma demande afin de la terminer plus tard.",
+          "身為首次申請者，我希望能儲存申請，以便稍後完成。",
         ),
         { textColor: PALETTE.ink },
       );
@@ -2197,7 +2197,7 @@ export const COMPONENTS = [
         20,
         170,
         340,
-        k.t("Acceptance criteria", "Critères d’acceptation"),
+        k.t("Acceptance criteria", "驗收標準"),
         { fontSize: 14, textColor: PALETTE.ink },
       );
       label(
@@ -2207,7 +2207,7 @@ export const COMPONENTS = [
         340,
         k.t(
           "Given I am signed in, when I select Save, my answers are kept for 30 days.",
-          "Si je suis connecté et que je choisis Enregistrer, mes réponses sont conservées 30 jours.",
+          "在我已登入的情況下，當我選擇「儲存」時，我的回答會保留 30 天。",
         ),
         { fontSize: 14, textColor: PALETTE.ink },
       );
@@ -2216,14 +2216,14 @@ export const COMPONENTS = [
   {
     id: "definition-of-done",
     group: "delivery",
-    name: ["Definition of done", "Définition de terminé"],
+    name: ["Definition of done", "完成定義"],
     description: [
       "A shared checklist every backlog item meets before it is done.",
-      "Une liste commune que chaque élément du carnet respecte avant d’être terminé.",
+      "每個待辦項目完成前都須符合的共同檢查清單。",
     ],
     keywords: [
       "definition of done checklist quality agile scrum",
-      "définition de terminé liste de vérification qualité agile scrum",
+      "完成定義 檢查清單 品質 敏捷 scrum",
     ],
     build(k) {
       panel(k, 0, 0, 380, 320, PALETTE.white);
@@ -2232,19 +2232,19 @@ export const COMPONENTS = [
         20,
         18,
         340,
-        k.t("Definition of done", "Définition de terminé"),
+        k.t("Definition of done", "完成定義"),
         {
           textColor: PALETTE.ink,
         },
       );
       [
-        ["Code reviewed by a teammate", "Code révisé par un collègue"],
-        ["Automated tests pass", "Tests automatisés réussis"],
-        ["Meets WCAG 2.1 AA", "Conforme aux WCAG 2.1 AA"],
-        ["Available in English and French", "Offert en français et en anglais"],
+        ["Code reviewed by a teammate", "程式碼已由隊友審查"],
+        ["Automated tests pass", "自動化測試通過"],
+        ["Meets WCAG 2.1 AA", "符合 WCAG 2.1 AA"],
+        ["Available in English and French", "提供英文與繁體中文版本"],
         [
           "Accepted by the product owner",
-          "Accepté par la responsable du produit",
+          "已由產品負責人驗收",
         ],
       ].forEach((text, n) =>
         widget(k, "wf-checkbox", 20, 64 + n * 48, 340, 36, k.t(...text), {
@@ -2256,19 +2256,19 @@ export const COMPONENTS = [
   {
     id: "double-diamond",
     group: "delivery",
-    name: ["Double diamond", "Double diamant"],
+    name: ["Double diamond", "雙鑽模型"],
     description: [
       "The design process model: discover and define the problem, then develop and deliver the solution.",
-      "Le modèle de conception : découvrir et définir le problème, puis développer et livrer la solution.",
+      "設計流程模型：先探索並定義問題，再開發並交付解決方案。",
     ],
     keywords: [
       "double diamond design process model discover define develop deliver diverge converge service design",
-      "double diamant processus de conception modèle découvrir définir développer livrer diverger converger conception de services",
+      "雙鑽 設計 流程 模型 探索 定義 開發 交付 發散 收斂 服務設計",
     ],
     build(k) {
       [
-        [0, PALETTE.blue, ["Discover", "Découvrir"], ["Define", "Définir"]],
-        [380, PALETTE.green, ["Develop", "Développer"], ["Deliver", "Livrer"]],
+        [0, PALETTE.blue, ["Discover", "探索"], ["Define", "定義"]],
+        [380, PALETTE.green, ["Develop", "開發"], ["Deliver", "交付"]],
       ].forEach(([x, color, first, second]) => {
         k.shape("diamond", x, 0, 360, 220, "", { color });
         label(k, x + 30, 98, 140, k.t(...first), {
@@ -2283,8 +2283,8 @@ export const COMPONENTS = [
         });
       });
       [
-        [0, ["The right problem", "Le bon problème"]],
-        [380, ["The right solution", "La bonne solution"]],
+        [0, ["The right problem", "正確的問題"]],
+        [380, ["The right solution", "正確的解決方案"]],
       ].forEach(([x, text]) =>
         label(k, x, 236, 360, k.t(...text), {
           fontSize: 14,
@@ -2297,35 +2297,35 @@ export const COMPONENTS = [
   {
     id: "hypothesis-card",
     group: "delivery",
-    name: ["Hypothesis card", "Fiche d’hypothèse"],
+    name: ["Hypothesis card", "假設卡片"],
     description: [
       "A testable assumption with the result and the signal you expect.",
-      "Une hypothèse vérifiable avec le résultat et le signal attendus.",
+      "一個可驗證的假設，包含預期結果與訊號。",
     ],
     keywords: [
       "hypothesis assumption experiment lean test learn measure",
-      "hypothèse supposition expérience lean tester apprendre mesurer",
+      "假設 前提 實驗 精實 測試 學習 量測",
     ],
     build(k) {
       panel(k, 0, 0, 380, 300, PALETTE.purple);
-      strong(k, 20, 18, 340, k.t("Hypothesis", "Hypothèse"), {
+      strong(k, 20, 18, 340, k.t("Hypothesis", "假設"), {
         textColor: PALETTE.ink,
       });
       [
         [
-          ["We believe", "Nous croyons que"],
-          ["a checklist before the form", "une liste avant le formulaire"],
+          ["We believe", "我們相信"],
+          ["a checklist before the form", "表單前的檢查清單"],
         ],
         [
-          ["will result in", "mènera à"],
+          ["will result in", "將帶來"],
           [
             "more applications finished in one sitting",
-            "plus de demandes terminées en une seule séance",
+            "更多申請能一次完成",
           ],
         ],
         [
-          ["We will know when", "Nous le saurons quand"],
-          ["80% finish within a day", "80 % les terminent en un jour"],
+          ["We will know when", "我們將在以下情況得知"],
+          ["80% finish within a day", "80% 在一天內完成"],
         ],
       ].forEach(([lead, text], n) => {
         strong(k, 20, 60 + n * 78, 340, k.t(...lead), {
@@ -2342,14 +2342,14 @@ export const COMPONENTS = [
   {
     id: "working-agreement",
     group: "delivery",
-    name: ["Team working agreement", "Entente de travail d’équipe"],
+    name: ["Team working agreement", "團隊工作協議"],
     description: [
       "How the team agrees to work together, ready to adapt.",
-      "La façon dont l’équipe convient de travailler ensemble, à adapter.",
+      "團隊約定的合作方式，可隨時調整。",
     ],
     keywords: [
       "working agreement team charter norms collaboration agile",
-      "entente de travail charte d’équipe normes collaboration agile",
+      "工作協議 團隊 章程 規範 協作 敏捷",
     ],
     build(k) {
       panel(k, 0, 0, 380, 300, PALETTE.green);
@@ -2358,20 +2358,20 @@ export const COMPONENTS = [
         20,
         18,
         340,
-        k.t("Team working agreement", "Entente de travail d’équipe"),
+        k.t("Team working agreement", "團隊工作協議"),
         { textColor: PALETTE.ink },
       );
       [
         [
           "Cameras optional, voices welcome",
-          "Caméra facultative, voix bienvenues",
+          "鏡頭可開可不開，歡迎發言",
         ],
-        ["Decisions go in the decision log", "Les décisions vont au registre"],
-        ["Core hours 10:00 to 15:00", "Heures communes de 10 h à 15 h"],
-        ["Ask for help early", "Demander de l’aide tôt"],
+        ["Decisions go in the decision log", "決策都記錄在決策紀錄中"],
+        ["Core hours 10:00 to 15:00", "核心時段 10:00 至 15:00"],
+        ["Ask for help early", "及早求助"],
         [
           "Work in English or French, your choice",
-          "Travailler en français ou en anglais, au choix",
+          "以英文或繁體中文工作，由你選擇",
         ],
       ].forEach((text, n) =>
         label(k, 20, 62 + n * 44, 340, `• ${k.t(...text)}`, {
@@ -2439,7 +2439,7 @@ export function componentItems(id, lang = "en") {
       i.lang === undefined &&
       (i.text || i.alt || i.cells?.some((row) => row.some(Boolean)))
     )
-      i.lang = lang === "fr" ? "fr-CA" : "en";
+      i.lang = lang === "zh-TW" ? "zh-TW" : "en";
   themeInk(k.items);
   if (k.items.length > 1) k.group(k.items);
   updateConnectors(k.items);

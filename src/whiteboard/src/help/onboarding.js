@@ -270,63 +270,63 @@ export function createOnboarding({
 }
 
 addTranslations({
-  "Add sticky notes": "Ajouter des notes adhésives",
+  "Add sticky notes": "新增便利貼",
   "Press N, or choose Sticky note and click the board. Type right away; Tab goes on to the next note, and clicking outside finishes.":
-    "Appuyez sur N, ou choisissez Note adhésive et cliquez sur le tableau. Tapez tout de suite; Tab passe à la note suivante, et un clic ailleurs termine.",
-  "Select, move, and connect": "Sélectionner, déplacer et relier",
+    "按 N，或選擇「便利貼」並點按白板。立即輸入；Tab 可前往下一張便利貼，點按外部即可完成。",
+  "Select, move, and connect": "選取、移動與連接",
   "Drag objects to move them. Hover a selected shape or note and use its blue handles to connect it to another object.":
-    "Faites glisser les objets pour les déplacer. Survolez une forme ou une note sélectionnée et utilisez ses poignées bleues pour la relier à un autre objet.",
+    "拖曳物件即可移動。將游標停留在已選取的形狀或便利貼上，使用藍色控制點將其連接到另一個物件。",
   "Choose Sticky note and tap the board. Type right away; tapping outside finishes.":
-    "Choisissez Note adhésive et touchez le tableau. Écrivez tout de suite; touchez ailleurs pour terminer.",
+    "選擇「便利貼」並點按白板，即可立即輸入；點按外部即可完成。",
   "Drag objects to move them. Tap a shape or note, then tap one of its blue handles to add a connected object, or drag a handle onto another object to connect them.":
-    "Faites glisser les objets pour les déplacer. Touchez une forme ou une note, puis touchez l’une de ses poignées bleues pour ajouter un objet relié, ou faites glisser une poignée sur un autre objet pour les relier.",
-  "Organize with frames": "Organiser avec des cadres",
+    "拖曳物件即可移動。點按形狀或筆記，再點按其藍色控制點之一，即可新增已連接的物件；或將控制點拖曳到另一個物件上以連接兩者。",
+  "Organize with frames": "使用框架整理",
   "Frames group content into sections. They power navigation, presentation, section links, and exports.":
-    "Les cadres regroupent le contenu en sections. Ils servent à la navigation, à la présentation, aux liens de section et aux exportations.",
-  "Navigate large boards": "Parcourir les grands tableaux",
+    "框架會將內容分組為區段，並支援導覽、簡報、區段連結與匯出功能。",
+  "Navigate large boards": "瀏覽大型白板",
   "Frames and navigation lists every section like a table of contents. The minimap (M) and Find on board (Ctrl/Cmd F) help too.":
-    "Cadres et navigation énumère chaque section comme une table des matières. La mini-carte (M) et Rechercher dans le tableau (Ctrl/Cmd F) aident aussi.",
+    "「框架與導覽」會像目錄一樣列出每個區段。迷你地圖（M）與「在白板上尋找」（Ctrl/Cmd F）也很有幫助。",
   "Frames and navigation lists every section like a table of contents. The minimap and Find on board, in the same row, help too.":
-    "Cadres et navigation énumère chaque section comme une table des matières. La mini-carte et Rechercher dans le tableau, dans la même rangée, aident aussi.",
-  "Discuss asynchronously": "Discuter en différé",
+    "「框架與導覽」會像目錄一樣列出每個區段。同一列的小地圖與「在白板上尋找」也有幫助。",
+  "Discuss asynchronously": "非同步討論",
   "Pin comments to objects, reply in threads, and mention people with @name so they are notified.":
-    "Épinglez des commentaires aux objets, répondez dans les fils et mentionnez des personnes avec @nom pour les aviser.",
-  "Share and collaborate": "Partager et collaborer",
+    "將留言釘選到物件、在討論串中回覆，並以 @name 提及人員，讓他們收到通知。",
+  "Share and collaborate": "分享與協作",
   "Invite people to edit, comment, or view. Everyone sees live cursors and changes as they happen.":
-    "Invitez des personnes à modifier, commenter ou consulter. Tout le monde voit les curseurs et les changements en direct.",
-  "Run workshops": "Animer des ateliers",
+    "邀請他人編輯、留言或檢視。所有人都能即時看到游標和變更。",
+  "Run workshops": "舉辦工作坊",
   "Use the timer, bring everyone to your view from Participants, and present frames one at a time.":
-    "Utilisez le minuteur, amenez tout le monde à votre vue depuis Participants et présentez les cadres un à la fois.",
-  "Find any command": "Trouver n’importe quelle commande",
+    "使用計時器，從「參與者」將所有人帶到你的檢視畫面，並逐一呈現框架。",
+  "Find any command": "尋找任何指令",
   "Press Ctrl/Cmd K to search every tool, template, and setting. Open Help and training at any time for guides.":
-    "Appuyez sur Ctrl/Cmd K pour chercher un outil, un modèle ou un paramètre. Ouvrez Aide et formation en tout temps pour consulter les guides.",
+    "按下 Ctrl/Cmd K 搜尋所有工具、範本與設定。隨時開啟「說明與訓練」查看指南。",
   "Tip: drag across the board to draw a frame. Objects inside it move with it.":
-    "Astuce : faites glisser sur le tableau pour dessiner un cadre. Les objets qu’il contient se déplacent avec lui.",
+    "提示：在白板上拖曳可繪製框架，框架內的物件會隨之移動。",
   "Tip: start the arrow on an object and end it on another to connect them.":
-    "Astuce : commencez la flèche sur un objet et terminez-la sur un autre pour les relier.",
+    "提示：讓箭頭從一個物件開始、結束於另一個物件，即可連接兩者。",
   "Tip: drawings can be selected, moved, and recolored like any other object.":
-    "Astuce : les dessins peuvent être sélectionnés, déplacés et recolorés comme tout autre objet.",
+    "提示：繪圖可以像其他物件一樣選取、移動與變更顏色。",
   "Tip: the eraser removes whole drawings. Undo brings them back.":
-    "Astuce : la gomme efface des dessins entiers. Annuler les fait revenir.",
+    "提示：橡皮擦會移除整個繪圖。復原可將其帶回。",
   "Tip: click an object to pin a comment to it, or empty space for a board comment.":
-    "Astuce : cliquez sur un objet pour y épingler un commentaire, ou sur un espace vide pour un commentaire du tableau.",
+    "提示：點按物件可將留言釘選到該物件，點按空白處則可新增白板留言。",
   "Tip: text grows as you type. Select words to format them or add links.":
-    "Astuce : le texte s’agrandit à mesure que vous tapez. Sélectionnez des mots pour les mettre en forme ou ajouter des liens.",
+    "提示：文字會隨著輸入而放大。選取文字即可設定格式或新增連結。",
   "Tap the command palette to search every tool, template, and setting. Help and training has guides at any time, beside the zoom controls or under More tools on small screens.":
-    "Touchez la palette de commandes pour chercher un outil, un modèle ou un paramètre. Aide et formation offre des guides en tout temps, à côté des commandes de zoom ou dans Autres outils sur les petits écrans.",
-  "Skip tour": "Passer la visite",
-  "Getting started": "Premiers pas",
-  "New here?": "Nouveau ici?",
-  "Take a one-minute tour": "Faire une visite d’une minute",
-  Dismiss: "Fermer",
-  "Open a board to take the tour.": "Ouvrez un tableau pour faire la visite.",
+    "點按指令面板以搜尋所有工具、範本與設定。「說明與訓練」隨時提供指南，位於縮放控制項旁，或在小螢幕上的「更多工具」中。",
+  "Skip tour": "略過導覽",
+  "Getting started": "開始使用",
+  "New here?": "第一次來嗎？",
+  "Take a one-minute tour": "進行一分鐘導覽",
+  Dismiss: "關閉",
+  "Open a board to take the tour.": "開啟白板以開始導覽。",
   "The tour starts once the board connects.":
-    "La visite commencera une fois le tableau connecté.",
-  "AI assistant": "Assistant IA",
-  "Help and training": "Aide et formation",
-  "Take the tour": "Faire la visite",
-  "Migrate from Miro": "Migrer depuis Miro",
-  Back: "Précédent",
-  Next: "Suivant",
-  Finish: "Terminer",
+    "白板連線後，導覽就會開始。",
+  "AI assistant": "AI 助理",
+  "Help and training": "說明與訓練",
+  "Take the tour": "開始導覽",
+  "Migrate from Miro": "從 Miro 遷移",
+  Back: "返回",
+  Next: "下一個",
+  Finish: "完成",
 });

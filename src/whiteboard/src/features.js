@@ -206,89 +206,89 @@ const EXPORT_TYPES = {
 };
 addTranslations({
   "You’re viewing a different board. Return to the original board to save this selection, or close this dialog and select content again.":
-    "Vous consultez un autre tableau. Revenez au tableau d’origine pour enregistrer cette sélection, ou fermez cette fenêtre et sélectionnez de nouveau le contenu.",
+    "您正在檢視不同的白板。請返回原始白板以儲存此選取範圍，或關閉此對話框並重新選取內容。",
   "Content saved. You changed its name while saving. Save again to update the name.":
-    "Contenu enregistré. Vous avez modifié son nom pendant l’enregistrement. Enregistrez de nouveau pour mettre le nom à jour.",
+    "內容已儲存。你在儲存時變更了名稱。請再次儲存以更新名稱。",
   "Enter a name for this reusable content.":
-    "Saisissez un nom pour ce contenu réutilisable.",
+    "請為這個可重複使用的內容輸入名稱。",
   "None of the selected objects are available to copy. Close this dialog and select visible objects again.":
-    "Aucun des objets sélectionnés ne peut être copié. Fermez cette fenêtre et sélectionnez de nouveau des objets visibles.",
+    "所選物件都無法複製。請關閉此對話框，並重新選取可見的物件。",
   "Restoring a version. Please wait before choosing another.":
-    "Restauration d’une version en cours. Veuillez attendre avant d’en choisir une autre.",
+    "正在還原版本。請等候後再選擇其他版本。",
   "You’re viewing a different board. Return to the original board to use this history, or close this dialog and open history again.":
-    "Vous consultez un autre tableau. Revenez au tableau d’origine pour utiliser cet historique, ou fermez cette fenêtre et rouvrez l’historique.",
-  "Enter a label for the link.": "Saisissez un libellé pour le lien.",
+    "您正在檢視另一塊白板。請返回原始白板以使用此歷史紀錄，或關閉此對話框並重新開啟歷史紀錄。",
+  "Enter a label for the link.": "輸入連結標籤。",
   [EXPORT_HELP.pdf]:
-    "Les grandes zones sont réparties sur plusieurs pages à une échelle lisible, avec une page de vue d’ensemble qui montre la grille des pages.",
+    "大型區域會以可讀的比例拆分到多個頁面，並附上顯示頁面格線的總覽頁。",
   [EXPORT_HELP.pptx]:
-    "Une diapositive par cadre, ou une seule pour le tableau ou la sélection. Une zone trop grande pour être lisible sur une seule diapositive reçoit une diapositive de vue d’ensemble et une diapositive par partie. Chaque diapositive présente une image haute résolution, le titre du cadre et son texte dans les notes de l’orateur.",
+    "每個框架一張投影片，或整個白板或選取範圍一張投影片。太大的區域無法在一張投影片上讀清時，會有一張總覽投影片和每個部分各一張投影片。每張投影片顯示高解析度圖片、框架標題，以及講者備忘錄中的框架文字。",
   [EXPORT_HELP.png]:
-    "Chaque image compte jusqu’à 64 mégapixels et 16 384 pixels sur le côté le plus long, ou 16 mégapixels sur les téléphones et les tablettes. Plusieurs cadres se téléchargent dans un fichier ZIP, une image par cadre. Utilisez le PDF pour les très grands tableaux.",
+    "每張圖片最多 6400 萬像素、最長邊 16,384 像素，手機和平板上則為 1600 萬像素。多個框架會下載為 ZIP 檔案，每個框架一張圖片。非常大的白板請使用 PDF。",
   [EXPORT_HELP.svg]:
-    "Une image vectorielle avec du texte sélectionnable et des images intégrées. Plusieurs cadres sont empilés dans un seul fichier.",
+    "具有可選取文字與內嵌圖片的向量圖片。多個框架堆疊在單一檔案中。",
   [EXPORT_HELP.xlsx]:
-    "Un classeur avec une feuille des objets texte (y compris les champs de tâche comme le responsable, le début, l’échéance et le statut), une feuille Tâches avec les responsables et les dépendances lorsque la zone contient des tâches, une feuille par tableau de données et la liste des cadres.",
+    "一個活頁簿，包含文字物件工作表（包括負責人、開始、到期與狀態等任務欄位）、含負責人與相依性的「任務」工作表（當區域包含任務時）、每個資料表各一張工作表，以及框架清單。",
   [EXPORT_HELP.csv]:
-    "Valeurs séparées par des virgules en UTF-8 pour Excel et d’autres tableurs.",
+    "適用於 Excel 與其他試算表應用程式的 UTF-8 逗號分隔值。",
   [EXPORT_HELP.json]:
-    "Un fichier Whiteboard modifiable que vous pouvez importer de nouveau.",
+    "可再次匯入的可編輯 Whiteboard 檔案。",
   [PDF_SCALE_HELP.fit]:
-    "Chaque zone tient sur une seule page, réduite pour s’y ajuster. Le texte d’une grande zone peut devenir trop petit pour être lu ; choisissez Détail lisible pour la répartir sur plusieurs pages.",
+    "每個區域列印在一頁上，縮小以符合頁面。大型區域的文字可能變得太小而無法閱讀；選擇「可讀細節」將其拆分到多個頁面。",
   [PDF_SCALE_HELP.percent]:
-    "Les zones plus grandes qu’une page sont réparties sur plusieurs pages à {scale}, avec une page de vue d’ensemble qui montre la grille des pages.",
+    "大於一頁的區域會以 {scale} 拆分到多個頁面，並附上顯示頁面格線的總覽頁。",
   [PDF_SCALE_HELP.page]:
-    "Chaque zone est imprimée sur une page dimensionnée selon son contenu.",
+    "每個區域列印在一頁上，頁面大小依其內容調整。",
   [RENDERING_HELP.raster]:
-    "Le rendu en image reproduit exactement le tableau, polices comprises. Une copie invisible de son texte et des descriptions d’images peut être recherchée, sélectionnée et lue à voix haute.",
+    "圖片轉譯與白板完全一致，包括字型。其文字與圖片說明的隱形副本可供搜尋、選取與朗讀。",
   [RENDERING_HELP.vector]:
-    "Le rendu vectoriel garde le texte et les formes nets à tout niveau de zoom et rend le texte sélectionnable. Des polices PDF standard remplacent celles du tableau, ce qui peut modifier légèrement l’espacement. Les images et les caractères absents de ces polices restent des images.",
-  "Frames to export": "Cadres à exporter",
-  "Documents and slides": "Documents et diapositives",
-  Images: "Images",
-  Spreadsheets: "Feuilles de calcul",
-  Editable: "Modifiable",
-  "PowerPoint slides": "Diapositives PowerPoint",
-  "SVG vector image": "Image vectorielle SVG",
-  "Excel workbook": "Classeur Excel",
-  "CSV spreadsheet": "Feuille de calcul CSV",
-  "PDF options": "Options PDF",
-  "Page size": "Format de page",
-  Letter: "Lettre",
-  Legal: "Légal",
-  Tabloid: "Tabloïd",
+    "向量轉譯讓文字與形狀在任何縮放下都保持銳利，並使文字可選取。標準 PDF 字型會取代白板字型，因此間距可能略有不同。這些字型缺少的圖片與字元會保留為圖片。",
+  "Frames to export": "要匯出的框架",
+  "Documents and slides": "文件與投影片",
+  Images: "圖片",
+  Spreadsheets: "試算表",
+  Editable: "可編輯",
+  "PowerPoint slides": "PowerPoint 投影片",
+  "SVG vector image": "SVG 向量圖片",
+  "Excel workbook": "Excel 活頁簿",
+  "CSV spreadsheet": "CSV 試算表",
+  "PDF options": "PDF 選項",
+  "Page size": "頁面大小",
+  Letter: "Letter",
+  Legal: "法律",
+  Tabloid: "Tabloid",
   A4: "A4",
   A3: "A3",
-  "Fit to content": "Ajusté au contenu",
-  Orientation: "Orientation",
-  Automatic: "Automatique",
-  Landscape: "Paysage",
-  Portrait: "Portrait",
-  Scale: "Échelle",
-  "Readable detail": "Détail lisible",
-  "Fit each area on one page": "Chaque zone sur une seule page",
-  Margins: "Marges",
-  Narrow: "Étroites",
-  Normal: "Normales",
-  Wide: "Larges",
-  Rendering: "Rendu",
-  "Image (matches the board exactly)": "Image (identique au tableau)",
-  "Vector (text and shapes)": "Vectoriel (texte et formes)",
+  "Fit to content": "符合內容大小",
+  Orientation: "方向",
+  Automatic: "自動",
+  Landscape: "橫向",
+  Portrait: "直向",
+  Scale: "縮放比例",
+  "Readable detail": "可讀的細節",
+  "Fit each area on one page": "每個區域各放一頁",
+  Margins: "邊界",
+  Narrow: "窄",
+  Normal: "一般",
+  Wide: "寬幅",
+  Rendering: "轉譯",
+  "Image (matches the board exactly)": "圖片（與白板完全一致）",
+  "Vector (text and shapes)": "向量（文字與形狀）",
   "Show page boundaries and labels":
-    "Afficher les limites et les libellés des pages",
-  "Spreadsheet content": "Contenu de la feuille de calcul",
-  "Text objects and tasks": "Objets texte et tâches",
-  "Estimated length: 1 page.": "Longueur estimée : 1 page.",
-  "Estimated length: {count} pages.": "Longueur estimée : {count} pages.",
+    "顯示頁面邊界與標籤",
+  "Spreadsheet content": "試算表內容",
+  "Text objects and tasks": "文字物件與任務",
+  "Estimated length: 1 page.": "預估長度：1 頁。",
+  "Estimated length: {count} pages.": "預估長度：{count} 頁。",
   "Detail is shown at {percent}% to keep the export to a reasonable length. Export frames or a selected region for more detail.":
-    "Le détail est affiché à {percent} % pour que l’exportation garde une longueur raisonnable. Exportez des cadres ou une région sélectionnée pour plus de détail.",
-  "Exporting image {n} of {total}…": "Exportation de l’image {n} sur {total}…",
+    "詳細程度以 {percent}% 顯示，以將匯出長度保持在合理範圍內。匯出框架或選取區域可獲得更多詳細資訊。",
+  "Exporting image {n} of {total}…": "正在匯出第 {n} 張圖片，共 {total} 張…",
   "Export up to 50 frames as images at a time, or use PDF.":
-    "Exportez au plus 50 cadres en images à la fois, ou utilisez le PDF.",
-  "Preparing export…": "Préparation de l’exportation…",
-  "Exporting page {n} of {total}…": "Exportation de la page {n} sur {total}…",
+    "一次最多將 50 個框架匯出為圖片，或使用 PDF。",
+  "Preparing export…": "正在準備匯出…",
+  "Exporting page {n} of {total}…": "正在匯出第 {n} 頁，共 {total} 頁…",
   "Exporting slide {n} of {total}…":
-    "Exportation de la diapositive {n} sur {total}…",
-  "Export ready.": "Exportation prête.",
+    "正在匯出投影片 {n} / {total}…",
+  "Export ready.": "匯出已就緒。",
 });
 // Feature modules add More tools entries ([action, label, run]) and shape
 // library choices ({ key, name, hint, icon, run }).
@@ -1638,7 +1638,7 @@ export function createFeatures(api) {
         for (const sync of restoreState.dialogs) sync();
       };
     }
-    const locale = () => (language === "fr" ? "fr-CA" : "en-CA");
+    const locale = () => (language === "zh-TW" ? "zh-TW" : "en-CA");
     const when = (at) => new Date(at).toLocaleString(locale());
     // Versions are listed under their day, at the minute they were saved;
     // seconds tell apart neighbours saved in the same minute.
@@ -2833,7 +2833,7 @@ export function createFeatures(api) {
   }
   async function templateLibrary(tab = "templates") {
     const custom = await api.local.templates(),
-      l = language === "fr" ? 1 : 0,
+      l = 0, // Template/component/icon catalog names are English/French; zh-TW uses the English names.
       onBoard = !!api.board();
     library.tab = onBoard ? tab : "templates";
     const tabs = [
@@ -2871,7 +2871,7 @@ export function createFeatures(api) {
         for (const b of custom) savedPreviews.set(b.id, b.items || []);
         const savedDate = (at) =>
           at
-            ? new Date(at).toLocaleDateString(l ? "fr-CA" : "en-CA", {
+            ? new Date(at).toLocaleDateString(language === "zh-TW" ? "zh-TW" : "en-CA", {
                 year: "numeric",
                 month: "short",
                 day: "numeric",

@@ -101,7 +101,7 @@ export function createAltText({
                   return;
                 const text = await ai.ask(
                   "describe",
-                  `Write alternative text for this image from a collaborative whiteboard, in ${field.lang || (language === "fr" ? "Canadian French" : "English")}. Describe the essential content in one or two plain sentences (at most 300 characters). Transcribe short visible text. Do not start with "Image of". Reply with the text only.`,
+                  `Write alternative text for this image from a collaborative whiteboard, in ${field.lang || (language === "zh-TW" ? "Traditional Chinese (Taiwan)" : "English")}. Describe the essential content in one or two plain sentences (at most 300 characters). Transcribe short visible text. Do not start with "Image of". Reply with the text only.`,
                   source,
                 );
                 if (closed || !d.isConnected || contentChanged(current()))
@@ -161,43 +161,43 @@ export function createAltText({
 }
 
 addTranslations({
-  "Alternative text": "Texte de remplacement",
+  "Alternative text": "替代文字",
   "Describe what the image shows and why it matters on this board. Leave it empty for purely decorative images.":
-    "Décrivez ce que montre l’image et pourquoi elle est utile sur ce tableau. Laissez vide pour une image purement décorative.",
+    "說明圖片內容，以及它在此白板上的重要性。若為純裝飾圖片，請留空。",
   "Describe what the drawing shows and why it matters on this board. Leave it empty for purely decorative drawings.":
-    "Décrivez ce que montre le dessin et pourquoi il est utile sur ce tableau. Laissez vide pour un dessin purement décoratif.",
+    "描述此繪圖所呈現的內容，以及它在此白板上的重要性。若為純裝飾性繪圖，請留空。",
   "This drawing is no longer on the board.":
-    "Ce dessin n’est plus sur le tableau.",
+    "此繪圖已不在白板上。",
   "Select one image or drawing first.":
-    "Sélectionnez d’abord une image ou un dessin.",
-  "Suggest a description with AI": "Proposer une description avec l’IA",
-  "Save alternative text": "Enregistrer le texte de remplacement",
-  "Describing the image…": "Description de l’image…",
+    "請先選取一張圖片或一幅繪圖。",
+  "Suggest a description with AI": "使用 AI 建議說明",
+  "Save alternative text": "儲存替代文字",
+  "Describing the image…": "正在描述圖片…",
   "Review the suggestion before saving.":
-    "Relisez la suggestion avant d’enregistrer.",
+    "儲存前請先檢視建議。",
   "Your description changed while AI was working. It has been kept. Request another suggestion to replace it.":
-    "Votre description a changé pendant le travail de l’IA. Elle a été conservée. Demandez une autre suggestion pour la remplacer.",
-  "Alternative text saved.": "Texte de remplacement enregistré.",
+    "AI 處理期間你的說明已變更，因此已保留原說明。如要取代，請再要求一項建議。",
+  "Alternative text saved.": "替代文字已儲存。",
   "This image is no longer on the board.":
-    "Cette image n’est plus sur le tableau.",
+    "此圖片已不在白板上。",
   "This object is no longer shown to you.":
-    "Cet objet ne vous est plus affiché.",
-  "Marked as decorative.": "Marquée comme décorative.",
-  "Invalid alternative text.": "Texte de remplacement non valide.",
-  Accessibility: "Accessibilité",
-  "Show to participants": "Afficher aux participants",
-  "Hide from participants": "Masquer aux participants",
-  Workshop: "Atelier",
+    "此物件不再向您顯示。",
+  "Marked as decorative.": "已標記為裝飾性。",
+  "Invalid alternative text.": "替代文字無效。",
+  Accessibility: "無障礙功能",
+  "Show to participants": "顯示給參與者",
+  "Hide from participants": "對參與者隱藏",
+  Workshop: "工作坊",
   "Only facilitators can hide objects.":
-    "Seuls les animateurs peuvent masquer des objets.",
+    "只有引導者可以隱藏物件。",
   "Up to 500 objects can be hidden.":
-    "Jusqu’à 500 objets peuvent être masqués.",
+    "最多可隱藏 500 個物件。",
   "Hidden from participants. You still see these objects.":
-    "Masqués aux participants. Vous voyez toujours ces objets.",
-  "Shown to participants.": "Affichés aux participants.",
+    "已對參與者隱藏，您仍可看到這些物件。",
+  "Shown to participants.": "已顯示給參與者。",
   "Objects in a hidden frame stay hidden until the frame is shown.":
-    "Les objets d’un cadre masqué restent masqués jusqu’à ce que le cadre soit affiché.",
+    "隱藏框架中的物件會保持隱藏，直到框架顯示為止。",
   "Read by screen readers. Leave empty for decorative images. The command palette's Alternative text can suggest one with AI.":
-    "Lu par les lecteurs d’écran. Laissez vide pour une image décorative. La commande Texte de remplacement de la palette peut en proposer un avec l’IA.",
-  "Select one image first.": "Sélectionnez d’abord une image.",
+    "會由螢幕閱讀器讀出。裝飾性圖片請留空。指令面板的「替代文字」功能可用 AI 建議替代文字。",
+  "Select one image first.": "請先選取一張圖片。",
 });

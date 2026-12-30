@@ -263,7 +263,7 @@ export function timelineItems(board, rows, options = {}) {
       text(x, origin.y + 56, w, 30, tick.label, {
         fontSize: 12,
         // Match formatDate's supported interface language codes.
-        lang: (options.language || language) === "fr" ? "fr-CA" : "en-CA",
+        lang: (options.language || language) === "zh-TW" ? "zh-TW" : "en-CA",
       }),
     );
   }
@@ -431,7 +431,7 @@ export function placedTimeline(items, frameId) {
       i.fontSize === 12 &&
       !i.bold &&
       !i.textColor &&
-      (i.lang === "en-CA" || i.lang === "fr-CA") &&
+      (i.lang === "en-CA" || i.lang === "zh-TW") &&
       i.y + i.h <= top + 0.5,
   );
   // Every placed timeline has its dates above the lanes.

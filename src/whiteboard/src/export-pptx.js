@@ -16,12 +16,12 @@ import {
 } from "./export.js";
 
 addTranslations({
-  "Board image": "Image du tableau",
+  "Board image": "白板圖片",
   "{title}, row {row} column {column}":
-    "{title}, ligne {row}, colonne {column}",
-  "Slide {slide}": "Diapositive {slide}",
+    "{title}，第 {row} 列第 {column} 欄",
+  "Slide {slide}": "投影片 {slide}",
   "Too many slides. Export fewer frames at a time.":
-    "Trop de diapositives. Exportez moins de cadres à la fois.",
+    "投影片太多了。請一次匯出較少的框架。",
 });
 
 // 16:9 widescreen slides, in EMU (914,400 per inch).
@@ -249,7 +249,7 @@ export async function exportPPTX(
   const plan = regions.flatMap(slidePlan);
   if (plan.length > 200)
     throw Error("Too many slides. Export fewer frames at a time.");
-  const language = lang === "fr" ? "fr-CA" : "en-CA";
+  const language = lang === "zh-TW" ? "zh-TW" : "en-CA";
   const size = slideSize(regions);
   const slides = [],
     scenes = new WeakMap(),

@@ -86,7 +86,7 @@ export function objectRelationships(items, { tags = [], comments = [] } = {}) {
   }
   const label = (value) => escape(t(value));
   // French sets a colon apart with a space.
-  const colon = language === "fr" ? " :" : ":";
+  const colon = language === "zh-TW" ? "：" : ":";
   const count = (n) =>
     `${n} ${label(n === 1 ? "visible object" : "visible objects")}`;
   // A frame holding hundreds of objects is named once for all of them.

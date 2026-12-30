@@ -25,7 +25,7 @@ export function createOrganizationLibrary({
 }) {
   const date = (at) =>
     at
-      ? new Date(at).toLocaleDateString(language === "fr" ? "fr-CA" : "en-CA", {
+      ? new Date(at).toLocaleDateString(language === "zh-TW" ? "zh-TW" : "en-CA", {
           year: "numeric",
           month: "short",
           day: "numeric",
@@ -311,36 +311,36 @@ export function createOrganizationLibrary({
 
 addTranslations({
   "Showing library items {from}–{to} of {total}.":
-    "Éléments {from}–{to} sur {total}.",
+    "顯示 {total} 個資料庫項目中的第 {from}–{to} 個。",
   "Templates shared across your organization. Content a member shares appears for everyone once an administrator approves it.":
-    "Modèles partagés dans votre organisation. Le contenu partagé par un membre apparaît pour tous une fois approuvé par un administrateur.",
-  "Search the library": "Rechercher dans la bibliothèque",
+    "在你的組織中分享的範本。成員分享的內容經管理員核准後，就會顯示給所有人。",
+  "Search the library": "搜尋資料庫",
   "Nothing has been shared to the library yet.":
-    "Rien n’a encore été partagé dans la bibliothèque.",
+    "尚無任何內容分享至資料庫。",
   "No library items match your search.":
-    "Aucun élément de la bibliothèque ne correspond à votre recherche.",
-  item: "élément",
-  items: "éléments",
-  "Shared by": "Partagé par",
-  "Awaiting approval": "En attente d’approbation",
-  Approve: "Approuver",
-  "Confirm removal": "Confirmer le retrait",
+    "沒有符合搜尋條件的資料庫項目。",
+  item: "項目",
+  items: "個項目",
+  "Shared by": "分享者",
+  "Awaiting approval": "等待核准",
+  Approve: "核准",
+  "Confirm removal": "確認移除",
   "Approved for everyone in the organization.":
-    "Approuvé pour toute l’organisation.",
-  "Removed from the library.": "Retiré de la bibliothèque.",
-  "Open a board to share it.": "Ouvrez un tableau pour le partager.",
+    "已核准供組織內所有人使用。",
+  "Removed from the library.": "已從資料庫移除。",
+  "Open a board to share it.": "開啟白板以分享。",
   "Share to organization library":
-    "Partager dans la bibliothèque de l’organisation",
+    "分享至組織資料庫",
   "Everyone in your organization can use it right away.":
-    "Toute votre organisation peut l’utiliser immédiatement.",
+    "您組織中的所有人都可以立即使用。",
   "An administrator approves it before others see it.":
-    "Un administrateur l’approuve avant que d’autres le voient.",
-  General: "Général",
-  "Migrated from Miro": "Migré depuis Miro",
-  "Description (optional)": "Description (facultative)",
-  "Share template": "Partager le modèle",
+    "管理員核准後，其他人才能看到。",
+  General: "一般",
+  "Migrated from Miro": "已從 Miro 遷移",
+  "Description (optional)": "描述（選填）",
+  "Share template": "分享範本",
   "Shared to the organization library.":
-    "Partagé dans la bibliothèque de l’organisation.",
+    "已分享至組織資料庫。",
   "Shared. An administrator will review it.":
-    "Partagé. Un administrateur l’examinera.",
+    "已分享，管理員將進行審查。",
 });

@@ -1076,12 +1076,12 @@ export function createFacilitationUI(api) {
   // Panel markup. Tabs rebuild only when the state they show changes, and
   // keep form drafts and focus across remote updates.
   const time = (ms) =>
-    new Date(ms).toLocaleTimeString(language === "fr" ? "fr-CA" : "en-CA", {
+    new Date(ms).toLocaleTimeString(language === "zh-TW" ? "zh-TW" : "en-CA", {
       hour: "2-digit",
       minute: "2-digit",
     });
   const date = (ms) =>
-    new Date(ms).toLocaleString(language === "fr" ? "fr-CA" : "en-CA", {
+    new Date(ms).toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA", {
       dateStyle: "medium",
       timeStyle: "short",
     });
@@ -1516,7 +1516,7 @@ export function createFacilitationUI(api) {
         const titleId = `fac-history-title-${r.id}`;
         const action = (key, text) => {
           const actionId = `fac-${key}-${r.id}`;
-          return `<button type="button" class="text-btn" data-fac="${key}" data-id="${escape(r.id)}" aria-labelledby="${actionId} ${titleId}"><span id="${actionId}">${t(text)}<span class="sr-only">${language === "fr" ? " :" : ":"}</span></span></button>`;
+          return `<button type="button" class="text-btn" data-fac="${key}" data-id="${escape(r.id)}" aria-labelledby="${actionId} ${titleId}"><span id="${actionId}">${t(text)}<span class="sr-only">${language === "zh-TW" ? "：" : ":"}</span></span></button>`;
         };
         return `<li><details data-section="history-${escape(r.id)}" ${open ? "open" : ""}><summary><strong id="${titleId}">${authoredTextHTML({ lang: r.titleLang, textRuns: r.titleRuns }, r.title)}</strong> · ${t(r.kind === "vote" ? "Dot vote" : "Poll")} · ${date(r.endedAt)} · ${fill("{count} participants", { count: r.participants })}</summary>${r.hidden && manage() ? `<p class="dialog-copy">${t("Only facilitators can see these results until you reveal them.")}</p>` : ""}${shown ? `<div data-history-rows>${open ? historyRows(r) : ""}</div>` : `<p class="dialog-copy">${t("Results are hidden until the facilitator reveals them.")}</p>`}</details>${shown ? `<div class="fac-actions">${r.hidden ? action("history-reveal", "Reveal results") : ""}${action("history-csv", "Export CSV")}${action("history-json", "Export JSON")}</div>` : ""}</li>`;
       })

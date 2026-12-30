@@ -302,22 +302,22 @@ const PDF_DEFAULTS = {
   markers: true,
   mode: "raster",
 };
-const FRENCH = {
-  "Page {page} of {total}": "Page {page} sur {total}",
-  ", row {row} column {column}": ", ligne {row}, colonne {column}",
+const TRANSLATIONS = {
+  "Page {page} of {total}": "第 {page} 頁，共 {total} 頁",
+  ", row {row} column {column}": "，第 {row} 列第 {column} 欄",
   "Overview; details on the following pages":
-    "Vue d’ensemble; détails sur les pages suivantes",
-  "Page {page}": "Page {page}",
+    "總覽；詳細資訊見後續頁面",
+  "Page {page}": "第 {page} 頁",
   "Too many PDF pages. Export fewer frames at a time.":
-    "Trop de pages PDF. Exportez moins de cadres à la fois.",
+    "PDF 頁數太多。請一次匯出較少的框架。",
   "Too many PDF pages. Fit each area on one page, or export fewer frames at a time.":
-    "Trop de pages PDF. Mettez chaque zone sur une seule page, ou exportez moins de cadres à la fois.",
+    "PDF 頁數太多。請將每個區域調整為一頁，或一次匯出較少的框架。",
   "This area is too large for a readable PDF at this scale. Choose a smaller scale, or export frames or a selected region.":
-    "Cette zone est trop grande pour un PDF lisible à cette échelle. Choisissez une échelle plus petite, ou exportez des cadres ou une région sélectionnée.",
+    "此區域太大，無法以此比例產生可讀的 PDF。請選擇較小的比例，或匯出框架或已選取的區域。",
 };
-addTranslations(FRENCH);
+addTranslations(TRANSLATIONS);
 const phrase = (lang, text, values = {}) =>
-  (lang === "fr" ? FRENCH[text] || text : text).replace(
+  (lang === "zh-TW" ? TRANSLATIONS[text] || text : text).replace(
     /\{(\w+)\}/g,
     (_, key) => values[key],
   );
@@ -624,7 +624,7 @@ export async function exportPDF(
   const pdf = await PDFDocument.create();
   pdf.setTitle(b.title);
   pdf.setCreator("Whiteboard");
-  pdf.setLanguage(lang === "fr" ? "fr-CA" : "en-CA");
+  pdf.setLanguage(lang === "zh-TW" ? "zh-TW" : "en-CA");
   const font = await pdf.embedFont(StandardFonts.Helvetica);
   const chars = new Set(font.getCharacterSet());
   const safe = (text, max = 110) =>

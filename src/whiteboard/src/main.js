@@ -3505,7 +3505,7 @@ function mutate(
 }
 // The library sidebar shows an icon beside each preference, like its other rows.
 function themeControl(labelled = false) {
-  return `<label class="language-control">${labelled ? icon("languages") : ""}<span class="sr-only">Language</span><select id="language" aria-label="Language"><option value="en" lang="en" ${language === "en" ? "selected" : ""}>English</option><option value="fr" lang="fr" ${language === "fr" ? "selected" : ""}>Français</option></select></label><label class="theme-control">${icon("sun-moon")}<span class="sr-only">Appearance</span><select aria-label="Appearance" id="theme"><option value="system" ${theme === "system" ? "selected" : ""}>System</option><option value="light" ${theme === "light" ? "selected" : ""}>Light</option><option value="dark" ${theme === "dark" ? "selected" : ""}>Dark</option></select></label>`;
+  return `<label class="language-control">${labelled ? icon("languages") : ""}<span class="sr-only">Language</span><select id="language" aria-label="Language"><option value="en" lang="en" ${language === "en" ? "selected" : ""}>English</option><option value="zh-TW" lang="zh-TW" ${language === "zh-TW" ? "selected" : ""}>繁體中文</option></select></label><label class="theme-control">${icon("sun-moon")}<span class="sr-only">Appearance</span><select aria-label="Appearance" id="theme"><option value="system" ${theme === "system" ? "selected" : ""}>System</option><option value="light" ${theme === "light" ? "selected" : ""}>Light</option><option value="dark" ${theme === "dark" ? "selected" : ""}>Dark</option></select></label>`;
 }
 // The strip of templates on the home page: a blank board, then templates
 // from the catalog under the names their boards get, in the interface's
@@ -3521,7 +3521,7 @@ const featuredTemplates = () => [
     ["project-kickoff", "layout-template"],
   ].map(([id, symbol]) => {
     const def = TEMPLATE_CATALOG.find((d) => d.id === id);
-    const n = language === "fr" ? 1 : 0;
+    const n = 0; // Template catalog names are English/French; zh-TW uses the English names.
     return [id, def.name[n], def.description[n], symbol];
   }),
 ];
@@ -3719,7 +3719,7 @@ function warmLibrarySearch() {
 }
 // Board counts read with the language's digit grouping: 1,500, not 1500.
 function libraryFigure(n) {
-  return new Intl.NumberFormat(language === "fr" ? "fr-CA" : "en-CA").format(n);
+  return new Intl.NumberFormat(language === "zh-TW" ? "zh-TW" : "en-CA").format(n);
 }
 // How many boards the chosen list holds, those only in Puter included.
 function libraryCount() {
@@ -10544,7 +10544,7 @@ const accessKey = () =>
 // old board is not mistaken for one edited this spring.
 function cardDate(updated) {
   const date = new Date(updated);
-  return date.toLocaleDateString(language === "fr" ? "fr-CA" : "en-CA", {
+  return date.toLocaleDateString(language === "zh-TW" ? "zh-TW" : "en-CA", {
     month: "short",
     day: "numeric",
     ...(date.getFullYear() !== new Date().getFullYear()
@@ -12993,7 +12993,7 @@ window.addEventListener("storage", (e) => {
       e.key === null ? localStorage.getItem("whiteboard-language") : e.newValue;
     const apply = () => {
       if (
-        language === (chosen === "fr" ? "fr" : "en") ||
+        language === (chosen === "zh-TW" ? "zh-TW" : chosen === "en" ? "en" : language) ||
         document.querySelector("#language") === null
       )
         return;
@@ -13211,7 +13211,7 @@ function openContentLanguage() {
   const openedLanguage = i.lang;
   const openedText = input?.value;
   const openedRuns = input && JSON.stringify(input.textRuns);
-  root.innerHTML = `<form><label class="field">${t("Apply to")}<select id="content-language-scope">${input ? `<option value="text">${t("Selected text or next typed text")}</option>` : ""}<option value="object">${t("Whole object")}</option></select></label><label class="field">${t("Language tag")}<input id="content-language-tag" maxlength="64" placeholder="fr-CA" aria-describedby="content-language-help content-language-error" autocomplete="off" spellcheck="false"></label><p id="content-language-help" class="dialog-copy">${t("Enter a language tag, such as en, fr-CA, or es. Leave empty to inherit the surrounding language.")}</p><p id="content-language-error" role="alert" hidden></p><div class="dialog-footer"><button id="content-language-cancel" class="secondary" type="button">${t("Cancel")}</button><button id="content-language-save" class="primary" type="submit">${t("Apply language")}</button></div></form>`;
+  root.innerHTML = `<form><label class="field">${t("Apply to")}<select id="content-language-scope">${input ? `<option value="text">${t("Selected text or next typed text")}</option>` : ""}<option value="object">${t("Whole object")}</option></select></label><label class="field">${t("Language tag")}<input id="content-language-tag" maxlength="64" placeholder="zh-TW" aria-describedby="content-language-help content-language-error" autocomplete="off" spellcheck="false"></label><p id="content-language-help" class="dialog-copy">${t("Enter a language tag, such as en, fr-CA, or es. Leave empty to inherit the surrounding language.")}</p><p id="content-language-error" role="alert" hidden></p><div class="dialog-footer"><button id="content-language-cancel" class="secondary" type="button">${t("Cancel")}</button><button id="content-language-save" class="primary" type="submit">${t("Apply language")}</button></div></form>`;
   const tag = root.querySelector("#content-language-tag");
   const scope = root.querySelector("#content-language-scope");
   const sync = () => {

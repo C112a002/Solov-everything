@@ -26,317 +26,317 @@ import {
 } from "./miro-plan.js";
 
 addTranslations({
-  "Migrate from Miro": "Migrer depuis Miro",
+  "Migrate from Miro": "從 Miro 遷移",
   "Copy boards, frames, sticky notes, shapes, connectors, images, docs, mind maps, groups, tags, and member roles from Miro. Miro's API does not provide comments or the cells of tables: tables are kept as links to the Miro board, and each report says what was not copied. Start with a dry run to review the report; nothing is saved until you migrate.":
-    "Copiez les tableaux, cadres, notes adhésives, formes, connecteurs, images, documents, cartes mentales, groupes, étiquettes et rôles des membres depuis Miro. L’API de Miro ne fournit ni les commentaires ni les cellules des tableaux de données : les tableaux de données sont conservés sous forme de liens vers le tableau Miro, et chaque rapport indique ce qui n’a pas été copié. Commencez par un essai pour examiner le rapport; rien n’est enregistré avant la migration.",
-  "Miro access token": "Jeton d’accès Miro",
+    "複製 Miro 的白板、框架、便利貼、形狀、連接線、圖片、文件、心智圖、群組、標籤與成員角色。Miro 的 API 不提供留言或表格儲存格：表格會保留為指向 Miro 白板的連結，每份報告都會說明未複製的內容。請先進行試執行以檢視報告；在你執行遷移之前，不會儲存任何內容。",
+  "Miro access token": "Miro 存取權杖",
   "Use a token with boards:read access (and organizations:read for directory data). It stays in this browser tab and is never saved.":
-    "Utilisez un jeton avec l’accès boards:read (et organizations:read pour l’annuaire). Il reste dans cet onglet et n’est jamais enregistré.",
+    "請使用具有 boards:read 存取權的權杖（如需目錄資料，還需 organizations:read）。權杖只會保留在此瀏覽器分頁中，絕不會儲存。",
   "Keep the token in memory until this page is closed":
-    "Garder le jeton en mémoire jusqu’à la fermeture de cette page",
+    "將權杖保留在記憶體中，直到關閉此頁面",
   "Miro organization ID (optional)":
-    "Identifiant d’organisation Miro (facultatif)",
+    "Miro 組織 ID（選填）",
   "Enterprise plans only. Adds teams and member email addresses.":
-    "Forfaits Enterprise seulement. Ajoute les équipes et les adresses courriel des membres.",
-  "Organization email domains": "Domaines de courriel de l’organisation",
+    "僅限 Enterprise 方案。新增團隊與成員電子郵件地址。",
+  "Organization email domains": "組織電子郵件網域",
   "Separate domains with commas. People with other addresses are marked as guests.":
-    "Séparez les domaines par des virgules. Les personnes ayant d’autres adresses sont désignées comme invitées.",
-  "Owner and email options": "Options de propriétaire et de courriel",
+    "以逗號分隔網域。使用其他地址的人員會標示為訪客。",
+  "Owner and email options": "擁有者與電子郵件選項",
   "User email mapping (optional)":
-    "Correspondance des adresses courriel (facultatif)",
+    "使用者電子郵件對應（選填）",
   "One person per line: Miro user ID, email address.":
-    "Une personne par ligne : identifiant Miro, adresse courriel.",
-  "Fallback owner email": "Courriel du propriétaire de rechange",
+    "每行一人：Miro 使用者 ID、電子郵件地址。",
+  "Fallback owner email": "備用擁有者電子郵件",
   "Used when a board owner’s email address is unknown.":
-    "Utilisé lorsque l’adresse courriel du propriétaire est inconnue.",
-  "Load boards": "Charger les tableaux",
-  "Miro boards": "Tableaux Miro",
-  "Group phases by": "Regrouper les phases par",
-  Team: "Équipe",
-  Owner: "Propriétaire",
-  "Board count": "Nombre de tableaux",
-  "Boards per phase": "Tableaux par phase",
-  Phase: "Phase",
-  "All boards ({count})": "Tous les tableaux ({count})",
-  "Phase {n}: {label} ({count})": "Phase {n} : {label} ({count})",
-  "No team": "Aucune équipe",
-  "Unknown owner": "Propriétaire inconnu",
-  Batch: "Lot",
-  "Filter boards": "Filtrer les tableaux",
-  "Select shown": "Sélectionner les tableaux affichés",
-  "Clear selection": "Effacer la sélection",
+    "當白板擁有者的電子郵件地址不明時使用。",
+  "Load boards": "載入白板",
+  "Miro boards": "Miro 白板",
+  "Group phases by": "依下列方式分組階段",
+  Team: "團隊",
+  Owner: "擁有者",
+  "Board count": "白板數量",
+  "Boards per phase": "每個階段的白板",
+  Phase: "階段",
+  "All boards ({count})": "所有白板 ({count})",
+  "Phase {n}: {label} ({count})": "階段 {n}：{label}（{count}）",
+  "No team": "無團隊",
+  "Unknown owner": "未知擁有者",
+  Batch: "批次",
+  "Filter boards": "篩選白板",
+  "Select shown": "選取已顯示的項目",
+  "Clear selection": "清除選取",
   "{selected} of {total} boards selected":
-    "{selected} tableaux sélectionnés sur {total}",
+    "已選取 {total} 個白板中的 {selected} 個",
   "Showing {shown} of {total} boards. Refine the filter to see more.":
-    "{shown} tableaux affichés sur {total}. Précisez le filtre pour en voir davantage.",
-  "No boards match this filter.": "Aucun tableau ne correspond à ce filtre.",
-  "Import as template": "Importer comme modèle",
-  "unsupported resource URL": "adresse de ressource non prise en charge",
-  "missing resource URL": "adresse de ressource manquante",
-  "file too large": "fichier trop volumineux",
-  "too many redirects": "trop de redirections",
-  "empty download": "téléchargement vide",
-  "larger than 5 MB": "plus de 5 Mo",
-  "larger than 10 MB": "plus de 10 Mo",
-  "board over 100 MB": "tableau de plus de 100 Mo",
-  "unsupported format": "format non pris en charge",
-  "unreadable image": "image illisible",
-  "more than 40 million pixels": "plus de 40 millions de pixels",
-  "no downloader": "aucun téléchargeur",
-  "missing image URL": "adresse de l’image manquante",
+    "顯示 {shown} 個白板，共 {total} 個。請縮小篩選條件以查看更多。",
+  "No boards match this filter.": "沒有符合此篩選條件的白板。",
+  "Import as template": "匯入為範本",
+  "unsupported resource URL": "不支援的資源 URL",
+  "missing resource URL": "缺少資源 URL",
+  "file too large": "檔案過大",
+  "too many redirects": "重新導向次數過多",
+  "empty download": "空的下載",
+  "larger than 5 MB": "大於 5 MB",
+  "larger than 10 MB": "大於 10 MB",
+  "board over 100 MB": "超過 100 MB 的白板",
+  "unsupported format": "不支援的格式",
+  "unreadable image": "無法讀取的圖片",
+  "more than 40 million pixels": "超過 4,000 萬像素",
+  "no downloader": "沒有下載器",
+  "missing image URL": "缺少圖片 URL",
   "Migration stopped. Boards already migrated are kept in the log.":
-    "Migration arrêtée. Les tableaux déjà migrés restent dans le journal.",
+    "遷移已停止。已遷移的白板會保留在記錄中。",
   "Rollback stopped. Boards not rolled back yet are kept in the log.":
-    "Annulation arrêtée. Les tableaux dont la migration n’est pas encore annulée restent dans le journal.",
+    "復原已停止。尚未復原的白板會保留在記錄中。",
   "The migration log could not be loaded from your Puter drive. Close and reopen this dialog to try again before migrating or rolling back.":
-    "Le journal de migration n’a pas pu être chargé depuis votre espace Puter. Fermez et rouvrez cette fenêtre pour réessayer avant de migrer ou d’annuler.",
+    "無法從您的 Puter 雲端硬碟載入遷移紀錄。請關閉並重新開啟此對話框再試一次，然後再進行遷移或回復。",
   "Templates are saved to an organization library.":
-    "Les modèles sont enregistrés dans la bibliothèque d’une organisation.",
+    "範本會儲存至組織資料庫。",
   "Migrate again even if already migrated":
-    "Migrer de nouveau même si déjà migré",
-  "Dry run": "Essai",
-  "Migrate selected": "Migrer la sélection",
+    "即使已遷移也再次遷移",
+  "Dry run": "試執行",
+  "Migrate selected": "遷移所選項目",
   "Confirm migration of {count} board":
-    "Confirmer la migration de {count} tableau",
+    "確認遷移 {count} 個白板",
   "Confirm migration of {count} boards":
-    "Confirmer la migration de {count} tableaux",
-  "Roll back phase": "Annuler la migration de la phase",
+    "確認遷移 {count} 個白板",
+  "Roll back phase": "復原此階段",
   "Confirm rollback of {count} board":
-    "Confirmer l’annulation de {count} tableau",
+    "確認復原 {count} 個白板",
   "Confirm rollback of {count} boards":
-    "Confirmer l’annulation de {count} tableaux",
-  "Download CSV report": "Télécharger le rapport CSV",
-  "Download JSON report": "Télécharger le rapport JSON",
-  "Download inventory": "Télécharger l’inventaire",
-  "Migration progress": "Progression de la migration",
-  "Migration results": "Résultats de la migration",
-  "Enter a Miro access token.": "Saisissez un jeton d’accès Miro.",
+    "確認復原 {count} 個白板",
+  "Download CSV report": "下載 CSV 報告",
+  "Download JSON report": "下載 JSON 報告",
+  "Download inventory": "下載清單",
+  "Migration progress": "遷移進度",
+  "Migration results": "遷移結果",
+  "Enter a Miro access token.": "請輸入 Miro 存取權杖。",
   "Check email mapping lines: {lines}":
-    "Vérifiez les lignes de correspondance des courriels : {lines}",
+    "請檢查電子郵件對應行：{lines}",
   "Without organization domains, guest users cannot be identified.":
-    "Sans domaines d’organisation, les utilisateurs invités ne peuvent pas être repérés.",
-  "Listing boards: {loaded} found": "Liste des tableaux : {loaded} trouvés",
+    "沒有組織網域時，無法識別訪客使用者。",
+  "Listing boards: {loaded} found": "正在列出白板：找到 {loaded} 個",
   "Reading the organization directory…":
-    "Lecture de l’annuaire de l’organisation…",
+    "正在讀取組織目錄…",
   "Reading members: {loaded} of {total} boards":
-    "Lecture des membres : {loaded} tableaux sur {total}",
+    "正在讀取成員：{total} 個白板中的 {loaded} 個",
   "{boards}, {users} ({guests}, {unresolved}), {teams}, {items}.":
     "{boards}, {users} ({guests}, {unresolved}), {teams}, {items}.",
-  "{count} board": "{count} tableau",
-  "{count} boards": "{count} tableaux",
-  "{count} person": "{count} personne",
-  "{count} people": "{count} personnes",
-  "{count} without email": "{count} sans courriel",
-  "{count} team": "{count} équipe",
-  "{count} teams": "{count} équipes",
+  "{count} board": "{count} 塊白板",
+  "{count} boards": "{count} 個白板",
+  "{count} person": "{count} 人",
+  "{count} people": "{count} 人",
+  "{count} without email": "{count} 個沒有電子郵件",
+  "{count} team": "{count} 個團隊",
+  "{count} teams": "{count} 個團隊",
   "The organization directory is unavailable (Enterprise plan and organizations:read are required). Some owner emails may be missing.":
-    "L’annuaire de l’organisation n’est pas accessible (forfait Enterprise et organizations:read requis). Certaines adresses de propriétaires peuvent manquer.",
+    "組織目錄無法使用（需要 Enterprise 方案與 organizations:read 權限）。部分擁有者的電子郵件可能缺失。",
   "The board's members could not be read from Miro. Load the boards again, then migrate it.":
-    "Les membres du tableau n’ont pas pu être lus dans Miro. Chargez de nouveau les tableaux, puis migrez-le.",
-  "Members could not be read": "Membres illisibles",
+    "無法從 Miro 讀取此白板的成員。請重新載入白板，然後再遷移。",
+  "Members could not be read": "無法讀取成員",
   "Finishing the migration that was stopped…":
-    "Fin de la migration qui a été arrêtée…",
+    "正在完成已停止的遷移…",
   "{count} board could not be read completely.":
-    "{count} tableau n’a pas pu être lu au complet.",
+    "{count} 個白板無法完整讀取。",
   "{count} boards could not be read completely.":
-    "{count} tableaux n’ont pas pu être lus au complet.",
+    "{count} 個白板無法完整讀取。",
   "Miro asked to slow down. Retrying in {seconds} s.":
-    "Miro demande de ralentir. Nouvel essai dans {seconds} s.",
+    "Miro 要求放慢速度。將在 {seconds} 秒後重試。",
   "Miro could not be reached. Retrying in {seconds} s.":
-    "Impossible de joindre Miro. Nouvel essai dans {seconds} s.",
-  "Board {index} of {total}": "Tableau {index} sur {total}",
-  "Reading board content": "Lecture du contenu du tableau",
-  "Converting and copying images": "Conversion et copie des images",
-  "Saving board": "Enregistrement du tableau",
-  "Select at least one board.": "Sélectionnez au moins un tableau.",
+    "無法連線至 Miro。將在 {seconds} 秒後重試。",
+  "Board {index} of {total}": "第 {index} 個白板，共 {total} 個",
+  "Reading board content": "正在讀取白板內容",
+  "Converting and copying images": "正在轉換並複製圖片",
+  "Saving board": "正在儲存白板",
+  "Select at least one board.": "請至少選取一塊白板。",
   "Migration cancelled. Completed boards remain in the log.":
-    "Migration annulée. Les tableaux terminés restent dans le journal.",
+    "遷移已取消。已完成的白板仍保留在記錄中。",
   "Dry run complete: {ok} ready, {failed} with errors.":
-    "Essai terminé : {ok} prêts, {failed} avec erreurs.",
+    "試運行完成：{ok} 項就緒，{failed} 項有錯誤。",
   "Migration complete: {migrated} migrated, {failed} failed, {skipped} already migrated.":
-    "Migration terminée : {migrated} migrés, {failed} en échec, {skipped} déjà migrés.",
+    "遷移完成：已遷移 {migrated} 個、失敗 {failed} 個、已遷移而略過 {skipped} 個。",
   "Rollback complete: {done} board removed, {failed} failed.":
-    "Annulation terminée : {done} tableau supprimé, {failed} en échec.",
+    "復原完成：已移除 {done} 個白板，{failed} 個失敗。",
   "Rollback complete: {done} boards removed, {failed} failed.":
-    "Annulation terminée : {done} tableaux supprimés, {failed} en échec.",
+    "復原完成：已移除 {done} 個白板，{failed} 個失敗。",
   "Nothing to roll back in this phase.":
-    "Aucune migration à annuler dans cette phase.",
-  "Rolling back {index} of {total}": "Annulation {index} sur {total}",
+    "此階段沒有可復原的內容。",
+  "Rolling back {index} of {total}": "正在回復第 {index} 個，共 {total} 個",
   "The saved migration log could not be read. A new log will be started.":
-    "Le journal de migration enregistré est illisible. Un nouveau journal sera créé.",
-  "Ready to migrate": "Prêt à migrer",
-  Migrated: "Migré",
-  Failed: "Échec",
-  "Rolled back": "Migration annulée",
-  Pending: "En attente",
-  "Already migrated": "Déjà migré",
-  "Not migrated": "Non migré",
-  "Owner email unknown": "Courriel du propriétaire inconnu",
-  "{count} item": "{count} élément",
-  "{count} items": "{count} éléments",
-  "{count} guest": "{count} invité",
-  "{count} guests": "{count} invités",
+    "無法讀取已儲存的遷移記錄，將開始新的記錄。",
+  "Ready to migrate": "準備遷移",
+  Migrated: "已遷移",
+  Failed: "失敗",
+  "Rolled back": "已回復",
+  Pending: "待處理",
+  "Already migrated": "已遷移",
+  "Not migrated": "未遷移",
+  "Owner email unknown": "擁有者電子郵件不明",
+  "{count} item": "{count} 個項目",
+  "{count} items": "{count} 個項目",
+  "{count} guest": "{count} 位訪客",
+  "{count} guests": "{count} 位訪客",
   "{converted} of {source} objects converted, {skipped} skipped, {warnings} warnings":
-    "{converted} objets convertis sur {source}, {skipped} ignorés, {warnings} avertissements",
-  "Report details": "Détails du rapport",
-  Warnings: "Avertissements",
+    "已轉換 {source} 個物件中的 {converted} 個，略過 {skipped} 個，{warnings} 個警告",
+  "Report details": "報告詳細資訊",
+  Warnings: "警告",
   "Owner email unresolved; ownership assigned to {email}.":
-    "Adresse courriel du propriétaire introuvable; la propriété a été attribuée à {email}.",
+    "無法解析擁有者的電子郵件；擁有權已指派給 {email}。",
   "Owner email unresolved; assign an owner after migration.":
-    "Adresse courriel du propriétaire introuvable; attribuez un propriétaire après la migration.",
+    "無法解析擁有者電子郵件；遷移後請指派擁有者。",
   "Saved only on this device, so its Miro owner and members were not added. An organization administrator can migrate it to a shared board that keeps their roles.":
-    "Enregistré seulement sur cet appareil : son propriétaire et ses membres Miro n’ont donc pas été ajoutés. Un administrateur de l’organisation peut le migrer vers un tableau partagé qui conserve leurs rôles.",
+    "僅儲存在此裝置上，因此未新增其 Miro 擁有者與成員。組織管理員可將其遷移至共用白板，並保留他們的角色。",
   "{count} Miro member has no email address and was not added. Map their Miro user IDs to email addresses and migrate the board again to include them.":
-    "{count} membre Miro n’a pas d’adresse courriel et n’a pas été ajouté. Associez son identifiant Miro à une adresse courriel et migrez de nouveau le tableau pour l’inclure.",
+    "{count} 位 Miro 成員沒有電子郵件地址，因此未被加入。請將其 Miro 使用者 ID 對應至電子郵件地址，並再次遷移白板以納入他們。",
   "{count} Miro members have no email address and were not added. Map their Miro user IDs to email addresses and migrate the board again to include them.":
-    "{count} membres Miro n’ont pas d’adresse courriel et n’ont pas été ajoutés. Associez leurs identifiants Miro à des adresses courriel et migrez de nouveau le tableau pour les inclure.",
+    "{count} 位 Miro 成員沒有電子郵件地址，因此未被加入。請將其 Miro 使用者 ID 對應至電子郵件地址，並再次遷移白板以納入他們。",
   "The Miro owner {email} is a guest here, so they are a facilitator and ownership stays with you until you transfer it to a member.":
-    "Le propriétaire Miro {email} est invité ici : il devient donc animateur, et vous restez propriétaire jusqu’à ce que vous transfériez le tableau à un membre.",
+    "Miro 擁有者 {email} 在此為訪客，因此其身分為引導者；在你將擁有權轉移給成員之前，擁有權仍屬於你。",
   "The Miro owner {email} is deactivated here, so they are a facilitator and ownership stays with you until you transfer it to a member.":
-    "Le propriétaire Miro {email} est désactivé ici : il devient donc animateur, et vous restez propriétaire jusqu’à ce que vous transfériez le tableau à un membre.",
+    "Miro 擁有者 {email} 在此已被停用，因此其身分為引導者，擁有權仍歸您所有，直到您將其轉移給某位成員。",
   "In Miro, everyone in the board's team could view it. Share it with those people here if they still need it.":
-    "Dans Miro, toute l’équipe du tableau pouvait le consulter. Partagez-le ici avec ces personnes si elles en ont encore besoin.",
+    "在 Miro 中，白板所屬團隊的所有人都可以檢視它。如果他們仍需要存取，請在此與他們分享。",
   "In Miro, everyone in the board's team could comment on it. Share it with those people here if they still need it.":
-    "Dans Miro, toute l’équipe du tableau pouvait le commenter. Partagez-le ici avec ces personnes si elles en ont encore besoin.",
+    "在 Miro 中，白板團隊的每位成員都可以留言。如果他們仍需要，請在此與他們分享。",
   "In Miro, everyone in the board's team could edit it. Share it with those people here if they still need it.":
-    "Dans Miro, toute l’équipe du tableau pouvait le modifier. Partagez-le ici avec ces personnes si elles en ont encore besoin.",
+    "在 Miro 中，白板團隊的每個人都可以編輯它。如果這些人仍需要，請在此與他們分享。",
   "In Miro, anyone with the link could view it. It is not shared by link here; turn link sharing on if it is still needed.":
-    "Dans Miro, toute personne ayant le lien pouvait le consulter. Il n’est pas partagé par lien ici; activez le partage par lien s’il est encore nécessaire.",
+    "在 Miro 中，任何擁有連結的人都能檢視。在此並未透過連結分享；如仍需要，請開啟連結分享。",
   "In Miro, anyone with the link could comment on it. It is not shared by link here; turn link sharing on if it is still needed.":
-    "Dans Miro, toute personne ayant le lien pouvait le commenter. Il n’est pas partagé par lien ici; activez le partage par lien s’il est encore nécessaire.",
+    "在 Miro 中，任何持有連結的人都可以留言。此處未透過連結分享；若仍有需要，請開啟連結分享。",
   "In Miro, anyone with the link could edit it. It is not shared by link here; turn link sharing on if it is still needed.":
-    "Dans Miro, toute personne ayant le lien pouvait le modifier. Il n’est pas partagé par lien ici; activez le partage par lien s’il est encore nécessaire.",
-  "Object type": "Type d’objet",
-  "In Miro": "Dans Miro",
-  Converted: "Converti",
-  "…and {count} more": "…et {count} autres",
-  "Sticky notes": "Notes adhésives",
-  Shapes: "Formes",
-  Frames: "Cadres",
-  Images: "Images",
-  Cards: "Cartes",
-  "App cards": "Cartes d’application",
-  Documents: "Documents",
-  Embeds: "Intégrations",
-  "Link previews": "Aperçus de liens",
-  Connectors: "Connecteurs",
-  Tags: "Étiquettes",
-  Docs: "Documents Miro",
-  "Mind map nodes": "Nœuds de carte mentale",
+    "在 Miro 中，任何擁有連結的人都可以編輯。在此並未透過連結分享；如仍需要，請開啟連結分享。",
+  "Object type": "物件類型",
+  "In Miro": "在 Miro 中",
+  Converted: "已轉換",
+  "…and {count} more": "…以及其他 {count} 項",
+  "Sticky notes": "便利貼",
+  Shapes: "形狀",
+  Frames: "框架",
+  Images: "圖片",
+  Cards: "卡片",
+  "App cards": "應用程式卡片",
+  Documents: "文件",
+  Embeds: "嵌入內容",
+  "Link previews": "連結預覽",
+  Connectors: "連接線",
+  Tags: "標籤",
+  Docs: "文件",
+  "Mind map nodes": "心智圖節點",
   "Not copied from Miro. Open the link to see it on the Miro board.":
-    "Non copié depuis Miro. Ouvrez le lien pour le voir sur le tableau Miro.",
-  Assignee: "Responsable",
-  Due: "Échéance",
-  Status: "Statut",
-  "Image not migrated": "Image non migrée",
-  Document: "Document",
+    "未從 Miro 複製。開啟連結以在 Miro 白板上檢視。",
+  Assignee: "指派對象",
+  Due: "到期日",
+  Status: "狀態",
+  "Image not migrated": "圖片未遷移",
+  Document: "文件",
   "Miro could not be reached. Check the connection.":
-    "Impossible de joindre Miro. Vérifiez la connexion.",
+    "無法連線至 Miro，請檢查連線。",
   "The Miro access token was rejected. Create a new token and try again.":
-    "Le jeton d’accès Miro a été refusé. Créez un nouveau jeton et réessayez.",
+    "Miro 存取權杖已被拒絕。請建立新權杖後再試一次。",
   "The Miro token does not have permission for this request.":
-    "Le jeton Miro n’a pas l’autorisation requise pour cette demande.",
-  "The Miro resource was not found.": "La ressource Miro est introuvable.",
+    "Miro 權杖沒有執行此請求的權限。",
+  "The Miro resource was not found.": "找不到 Miro 資源。",
   "Miro rate limits were exceeded. Try again later.":
-    "Les limites de débit de Miro ont été dépassées. Réessayez plus tard.",
-  "Miro returned an error ({status}).": "Miro a renvoyé une erreur ({status}).",
-  "The board could not be created.": "Le tableau n’a pas pu être créé.",
+    "已超過 Miro 的速率限制。請稍後再試。",
+  "Miro returned an error ({status}).": "Miro 傳回錯誤（{status}）。",
+  "The board could not be created.": "無法建立白板。",
   "The migration log could not be saved. The run was stopped so no board is left untracked.":
-    "Le journal de migration n’a pas pu être enregistré. L’opération a été arrêtée pour qu’aucun tableau ne reste sans suivi.",
+    "無法儲存遷移記錄。作業已停止，以免有白板未被追蹤。",
   "The board could not be migrated ({reason}), and the shared board created for it ({room}) could not be removed. Remove it from Organization boards.":
-    "Le tableau n’a pas pu être migré ({reason}), et le tableau partagé créé pour lui ({room}) n’a pas pu être supprimé. Supprimez-le depuis Tableaux de l’organisation.",
+    "白板無法遷移（{reason}），且為其建立的共用白板（{room}）無法移除。請從「組織白板」中移除它。",
   "The migration log could not be saved, so the run was stopped. The board copied from {name} ({id}) is not in the saved log; download the report to keep a record of it.":
-    "Le journal de migration n’a pas pu être enregistré, l’opération a donc été arrêtée. Le tableau copié depuis {name} ({id}) ne figure pas dans le journal enregistré; téléchargez le rapport pour en garder une trace.",
+    "無法儲存遷移記錄，因此執行已停止。從 {name}（{id}）複製的白板不在已儲存的記錄中；請下載報告以保留其記錄。",
   "The migration log could not be saved. The rollback was stopped so no board is left untracked.":
-    "Le journal de migration n’a pas pu être enregistré. L’annulation a été arrêtée pour qu’aucun tableau ne reste sans suivi.",
+    "無法儲存遷移紀錄。回復已停止，以免任何白板失去追蹤。",
   "The migration log could not be read.":
-    "Le journal de migration est illisible.",
+    "無法讀取遷移日誌。",
   "Miro item type {type} could not be copied. A placeholder linking to it on the Miro board was added in its place.":
-    "Le type d’élément Miro {type} n’a pas pu être copié. Un espace réservé qui mène à l’élément sur le tableau Miro a été ajouté à sa place.",
+    "無法複製 Miro 項目類型 {type}。已在其位置新增一個連到 Miro 白板上該項目的預留位置。",
   "Miro's API does not provide the cells of tables, so a table was not copied. A placeholder linking to it on the Miro board was added in its place.":
-    "L’API de Miro ne fournit pas les cellules des tableaux de données; un tableau de données n’a donc pas été copié. Un espace réservé qui mène à celui-ci sur le tableau Miro a été ajouté à sa place.",
+    "Miro API 不提供表格儲存格，因此未複製表格，改為加入連結至 Miro 白板上該表格的預留位置。",
   "Miro's API does not provide comments, so comments on this board were not copied. Review them in Miro.":
-    "L’API de Miro ne fournit pas les commentaires; les commentaires de ce tableau n’ont donc pas été copiés. Consultez-les dans Miro.",
+    "Miro 的 API 不提供留言，因此此白板上的留言未被複製。請在 Miro 中查看。",
   "Miro did not list this board's groups, so its objects were copied ungrouped.":
-    "Miro n’a pas fourni les groupes de ce tableau; ses objets ont donc été copiés sans groupes.",
+    "Miro 未列出此白板的群組，因此其物件已在未分組的狀態下複製。",
   "Miro did not list this board's mind maps, so they were not copied.":
-    "Miro n’a pas fourni les cartes mentales de ce tableau; elles n’ont donc pas été copiées.",
+    "Miro 未列出此白板的心智圖，因此未複製這些內容。",
   "Miro did not list which objects carry some tags, so those tags may be missing from objects.":
-    "Miro n’a pas indiqué quels objets portent certaines étiquettes; ces étiquettes pourraient donc manquer sur des objets.",
+    "Miro 未列出哪些物件帶有某些標籤，因此物件上可能缺少那些標籤。",
   "Part of a group was not copied; the objects that were copied stay grouped.":
-    "Une partie d’un groupe n’a pas été copiée; les objets copiés restent groupés.",
+    "群組的一部分未複製；已複製的物件仍保持群組狀態。",
   "An object belonged to more than one group and was kept in the first.":
-    "Un objet appartenait à plus d’un groupe et a été conservé dans le premier.",
+    "有一個物件屬於多個群組，已保留在第一個群組中。",
   "A mind map node's parent was not found, so the node starts its own mind map.":
-    "Le parent d’un nœud de carte mentale est introuvable; le nœud commence donc sa propre carte mentale.",
+    "找不到心智圖節點的父節點，因此該節點會開始自己的心智圖。",
   "Miro gave no position for a mind map, so it was laid out automatically.":
-    "Miro n’a fourni aucune position pour une carte mentale; elle a donc été disposée automatiquement.",
+    "Miro 未提供心智圖的位置，因此已自動排版。",
   "The object is outside the supported board area.":
-    "L’objet se trouve hors de la zone prise en charge du tableau.",
+    "物件位於支援的白板範圍之外。",
   "The object could not be converted: {reason}":
-    "L’objet n’a pas pu être converti : {reason}",
+    "無法轉換物件：{reason}",
   "Shape {shape} was approximated as {target}.":
-    "La forme {shape} a été remplacée par une forme proche ({target}).",
+    "形狀 {shape} 已近似為 {target}。",
   "Unknown shape {shape} became a rectangle.":
-    "La forme inconnue {shape} est devenue un rectangle.",
+    "未知形狀 {shape} 已變成矩形。",
   "Text was shortened to 20,000 characters.":
-    "Le texte a été raccourci à 20 000 caractères.",
+    "文字已縮短為 20,000 個字元。",
   "Rotation is not supported for this object type.":
-    "La rotation n’est pas prise en charge pour ce type d’objet.",
+    "此物件類型不支援旋轉。",
   "This board was migrated to another device. Roll it back on that device.":
-    "Ce tableau a été migré vers un autre appareil. Annulez la migration sur cet appareil.",
+    "此白板已遷移到另一台裝置。請在該裝置上復原遷移。",
   "A shape without a fill became white and was placed behind other objects.":
-    "Une forme sans remplissage est devenue blanche et a été placée derrière les autres objets.",
+    "一個沒有填滿的形狀變成白色，並置於其他物件後方。",
   "Image {title} could not be copied ({reason}). A placeholder was added.":
-    "L’image {title} n’a pas pu être copiée ({reason}). Un espace réservé a été ajouté.",
+    "無法複製圖片 {title} ({reason})。已新增預留位置。",
   "Document {title} was added as a link; its file was not copied.":
-    "Le document {title} a été ajouté comme lien; son fichier n’a pas été copié.",
+    "文件 {title} 已以連結形式新增；其檔案未被複製。",
   "Document {title} could not be copied ({reason}). A link was added instead.":
-    "Le document {title} n’a pas pu être copié ({reason}). Un lien a été ajouté à la place.",
+    "無法複製文件 {title}（{reason}），已改為加入連結。",
   "Link {url} is not a web address. A text card was added.":
-    "Le lien {url} n’est pas une adresse Web. Une carte de texte a été ajoutée.",
+    "連結 {url} 不是網址。已新增一張文字卡片。",
   "Only the first 8 tags were kept on an object.":
-    "Seules les 8 premières étiquettes d’un objet ont été conservées.",
+    "物件上僅保留前 8 個標籤。",
   "Tags are kept only on sticky notes, so this object's tags were added to its text.":
-    "Les étiquettes sont conservées seulement sur les notes adhésives; les étiquettes de cet objet ont donc été ajoutées à son texte.",
+    "標籤只會保留在便利貼上，因此此物件的標籤已加入其文字中。",
   "An object referenced a tag that is not on the board.":
-    "Un objet faisait référence à une étiquette absente du tableau.",
+    "某個物件參照了不在白板上的標籤。",
   "Only the first 1,000 board tags were kept.":
-    "Seules les 1 000 premières étiquettes du tableau ont été conservées.",
+    "僅保留前 1,000 個白板標籤。",
   "Tag {name} duplicated another tag and was merged.":
-    "L’étiquette {name} en doublait une autre et a été fusionnée.",
+    "標籤 {name} 與另一個標籤重複，已合併。",
   "A tag without a usable name was skipped.":
-    "Une étiquette sans nom utilisable a été ignorée.",
+    "已略過一個沒有可用名稱的標籤。",
   "A frame inside another frame kept its position but is no longer nested.":
-    "Un cadre placé dans un autre cadre a gardé sa position, mais n’y est plus imbriqué.",
+    "位於另一框架內的框架保留了其位置，但不再巢狀嵌套。",
   "Frames here have no background color, so this frame's background ({color}) is not shown.":
-    "Les cadres n’ont pas de couleur de fond ici : le fond de ce cadre ({color}) n’est donc pas affiché.",
+    "此處的框架沒有背景顏色，因此不會顯示此框架的背景 ({color})。",
   "An object's parent was not found; its position may be approximate.":
-    "Le parent d’un objet est introuvable; sa position peut être approximative.",
+    "找不到物件的上層；其位置可能為近似值。",
   "A connector attached to a frame now has a free endpoint.":
-    "Un connecteur relié à un cadre a maintenant une extrémité libre.",
+    "連接到框架的連接器現在有一個自由端點。",
   "A connector endpoint was not migrated and is now free.":
-    "Une extrémité de connecteur n’a pas été migrée et est maintenant libre.",
+    "一個連接器端點未遷移，現在處於未連接狀態。",
   "Connectors from an object to itself are not supported.":
-    "Les connecteurs d’un objet vers lui-même ne sont pas pris en charge.",
+    "不支援從物件連到自身的連接器。",
   "Neither connector endpoint could be placed.":
-    "Aucune extrémité du connecteur n’a pu être placée.",
+    "連接線的兩個端點都無法放置。",
   "Several connector captions were combined into one.":
-    "Plusieurs légendes de connecteur ont été combinées en une seule.",
+    "多個連接線標題已合併為一個。",
   "Line end {cap} was approximated.":
-    "L’extrémité de ligne {cap} a été remplacée par une extrémité proche.",
+    "線條端點 {cap} 已近似處理。",
   "This board has {count} objects after conversion, more than 20 boards of 5,000 objects hold. Split it in Miro (for example by frame) and migrate the parts.":
-    "Ce tableau compte {count} objets après conversion, plus que n’en contiennent 20 tableaux de 5 000 objets. Divisez-le dans Miro (par exemple par cadre) et migrez les parties.",
+    "此白板轉換後有 {count} 個物件，超過 20 個各含 5,000 個物件的白板所能容納的數量。請在 Miro 中分割（例如依框架），然後遷移各部分。",
   "This board has {count} objects, more than the 5,000 a board holds, so it was migrated as {parts} boards. Each frame, group and mind map is kept whole on one of them.":
-    "Ce tableau compte {count} objets, plus que les 5 000 qu’un tableau contient; il a donc été migré en {parts} tableaux. Chaque cadre, groupe et carte mentale reste entier sur l’un d’eux.",
+    "此白板有 {count} 個物件，超過一塊白板可容納的 5,000 個，因此已遷移為 {parts} 塊白板。每個框架、群組和心智圖都會完整保留在其中一塊白板上。",
   "{count} connectors joined objects now on different boards; each stays on the board of its start, with a free end.":
-    "{count} connecteurs reliaient des objets maintenant sur des tableaux différents; chacun reste sur le tableau de son départ, avec une extrémité libre.",
-  "{title} ({n} of {total})": "{title} ({n} sur {total})",
-  "as {parts} boards": "en {parts} tableaux",
+    "{count} 條連接線連接的物件現在位於不同白板上；每條連接線會保留在其起點所在的白板上，另一端為自由端。",
+  "{title} ({n} of {total})": "{title}（{n} / {total}）",
+  "as {parts} boards": "分為 {parts} 個白板",
   "The converted board is about {size} MB; boards over 100 MB may not open or export.":
-    "Le tableau converti pèse environ {size} Mo; les tableaux de plus de 100 Mo pourraient ne pas s’ouvrir ni s’exporter.",
+    "轉換後的白板約為 {size} MB；超過 100 MB 的白板可能無法開啟或匯出。",
   "The converted board failed validation: {reason}":
-    "Le tableau converti n’a pas passé la validation : {reason}",
+    "轉換後的白板未通過驗證：{reason}",
 });
 
 const TYPE_LABELS = {
@@ -390,7 +390,7 @@ const LOG_UNAVAILABLE =
   "The migration log could not be loaded from your Puter drive. Close and reopen this dialog to try again before migrating or rolling back.";
 // A count in the language's digit grouping.
 const num = (count) =>
-  Number(count || 0).toLocaleString(language === "fr" ? "fr-CA" : "en-CA");
+  Number(count || 0).toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA");
 // The one-line summary of a loaded inventory, as "3 boards, 5 people (2
 // guests, 0 without email), 2 teams, 3,702 items."
 export function inventorySummaryText(summary) {

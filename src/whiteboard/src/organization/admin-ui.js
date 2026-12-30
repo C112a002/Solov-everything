@@ -27,14 +27,14 @@ const TABS = [
 ];
 const date = (at) =>
   at
-    ? new Date(at).toLocaleDateString(language === "fr" ? "fr-CA" : "en-CA", {
+    ? new Date(at).toLocaleDateString(language === "zh-TW" ? "zh-TW" : "en-CA", {
         year: "numeric",
         month: "short",
         day: "numeric",
       })
     : "-";
 const dateTime = (at) =>
-  at ? new Date(at).toLocaleString(language === "fr" ? "fr-CA" : "en-CA") : "-";
+  at ? new Date(at).toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA") : "-";
 const user = (value) => `<span data-user-content>${escape(value ?? "")}</span>`;
 // An event's details read as what was recorded, not as JSON: each value
 // with its name, people's text in its own language, and the presentation
@@ -79,7 +79,7 @@ const auditDetails = (event) => {
             ? detailText(details, key, value)
             : escape(
                 typeof value === "number"
-                  ? value.toLocaleString(language === "fr" ? "fr-CA" : "en-CA")
+                  ? value.toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA")
                   : JSON.stringify(value),
               );
       return `<span class="audit-detail"><span class="audit-detail-name">${escape(t(detailName(key), "detail"))}</span> ${shown}</span>`;
@@ -95,7 +95,7 @@ const fill = (text, values) =>
       out.replaceAll(
         `{${key}}`,
         (Number(value) || 0).toLocaleString(
-          language === "fr" ? "fr-CA" : "en-CA",
+          language === "zh-TW" ? "zh-TW" : "en-CA",
         ),
       ),
     t(text),
@@ -106,7 +106,7 @@ const num = (value) => Number(value) || 0;
 // A figure reads with the language's digit grouping: 1,500, not 1500.
 const figure = (value) =>
   typeof value === "number"
-    ? value.toLocaleString(language === "fr" ? "fr-CA" : "en-CA")
+    ? value.toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA")
     : String(value);
 // Time spent on boards, in hours once minutes stop being readable.
 const duration = (minutes) =>

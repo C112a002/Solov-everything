@@ -2,18 +2,18 @@ import { addTranslations, t } from "./i18n.js";
 import { escape } from "./model.js";
 
 addTranslations({
-  "Sign in": "Se connecter",
-  "Sign in to Puter": "Se connecter à Puter",
-  Account: "Compte",
-  "Account menu": "Menu du compte",
-  "Signed in with Puter": "Connecté avec Puter",
-  "Loading your account…": "Chargement de votre compte…",
-  "Sign out": "Se déconnecter",
-  "Signed in as {name}.": "Connecté en tant que {name}.",
-  "Signed in with Puter.": "Connecté avec Puter.",
+  "Sign in": "登入",
+  "Sign in to Puter": "登入 Puter",
+  Account: "帳戶",
+  "Account menu": "帳戶選單",
+  "Signed in with Puter": "已使用 Puter 登入",
+  "Loading your account…": "正在載入你的帳戶…",
+  "Sign out": "登出",
+  "Signed in as {name}.": "已以 {name} 登入。",
+  "Signed in with Puter.": "已使用 Puter 登入。",
   "Signed out. Your local boards are still available.":
-    "Déconnexion effectuée. Vos tableaux locaux restent disponibles.",
-  "Could not sign in. Try again.": "Connexion impossible. Réessayez.",
+    "已登出。你的本機白板仍可使用。",
+  "Could not sign in. Try again.": "無法登入。請再試一次。",
 });
 
 // Whether this person is signed in is answered at a glance, in the same

@@ -8,25 +8,25 @@ import { STATUS_LABELS, PRIORITY_LABELS } from "./planning/task.js";
 import { textLinks } from "./text-link-data.js";
 
 addTranslations({
-  Type: "Type",
+  Type: "類型",
   // A column header, not the form label "Adresse URL".
   "sheet|URL": "URL",
   ID: "ID",
-  Order: "Ordre",
-  Title: "Titre",
-  Connector: "Connecteur",
-  File: "Fichier",
-  Author: "Auteur",
-  Assignee: "Responsable",
-  Due: "Échéance",
-  End: "Fin",
-  Status: "Statut",
-  Priority: "Priorité",
-  Progress: "Progression",
+  Order: "順序",
+  Title: "標題",
+  Connector: "連接線",
+  File: "檔案",
+  Author: "作者",
+  Assignee: "指派對象",
+  Due: "到期日",
+  End: "終點",
+  Status: "狀態",
+  Priority: "優先順序",
+  Progress: "進度",
   "Nothing to export as a spreadsheet in this area.":
-    "Rien à exporter en feuille de calcul dans cette zone.",
+    "此區域沒有可匯出為試算表的內容。",
   "This table is outside the export scope.":
-    "Ce tableau est en dehors de la zone exportée.",
+    "此表格不在匯出範圍內。",
 });
 
 // Optional planning fields, read from item.task (and the same top-level keys),

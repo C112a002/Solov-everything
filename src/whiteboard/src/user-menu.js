@@ -1,15 +1,15 @@
 import { addTranslations, t } from "./i18n.js";
 
 addTranslations({
-  "Sign in": "Se connecter",
-  "Sign out": "Se déconnecter",
-  Apps: "Applications",
-  Close: "Fermer",
-  Account: "Compte",
-  "Manage account": "Gérer le compte",
-  Usage: "Utilisation",
-  "Open Puter": "Ouvrir Puter",
-  "Send feedback": "Envoyer la rétroaction",
+  "Sign in": "登入",
+  "Sign out": "登出",
+  Apps: "應用程式",
+  Close: "關閉",
+  Account: "帳戶",
+  "Manage account": "管理帳戶",
+  Usage: "使用量",
+  "Open Puter": "開啟 Puter",
+  "Send feedback": "傳送意見反應",
 });
 
 export const USER_MENU_TAG = "puter-user-menu";

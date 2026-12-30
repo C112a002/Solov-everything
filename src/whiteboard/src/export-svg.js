@@ -26,7 +26,7 @@ import {
 import { embedCardLayout } from "./content/embed-card.js";
 
 addTranslations({
-  "Exported from Whiteboard": "Exporté depuis Whiteboard",
+  "Exported from Whiteboard": "從 Whiteboard 匯出",
 });
 
 // Vector SVG of one or more export regions. Objects keep their geometry,
@@ -80,7 +80,7 @@ export function exportSVG(b, regions, options = {}) {
   // assistive technology, which would drop the board's text and the
   // descriptions of its images. Its language is the interface's, as in a
   // PDF, so text without a language of its own is read in it.
-  const lang = (options.lang ?? language) === "fr" ? "fr-CA" : "en-CA";
+  const lang = (options.lang ?? language) === "zh-TW" ? "zh-TW" : "en-CA";
   const faces = fontFaces(body.join(""), options.fonts);
   return (
     `<?xml version="1.0" encoding="UTF-8"?>\n` +

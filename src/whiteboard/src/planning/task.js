@@ -247,7 +247,7 @@ export function formatDate(date, lang = "en", options = {}) {
   const key = lang + JSON.stringify(options);
   let format = formatters.get(key);
   if (!format) {
-    format = new Intl.DateTimeFormat(lang === "fr" ? "fr-CA" : "en-CA", {
+    format = new Intl.DateTimeFormat(lang === "zh-TW" ? "zh-TW" : "en-CA", {
       month: "short",
       day: "numeric",
       timeZone: "UTC",

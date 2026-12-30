@@ -31,7 +31,7 @@ const unreadBadge = (count) =>
       : "";
 const when = (at) =>
   at
-    ? new Date(at).toLocaleDateString(language === "fr" ? "fr-CA" : "en-CA", {
+    ? new Date(at).toLocaleDateString(language === "zh-TW" ? "zh-TW" : "en-CA", {
         month: "short",
         day: "numeric",
         year: "numeric",
@@ -44,7 +44,7 @@ const fill = (text, values) =>
   );
 // A count with the language's digit grouping: 1,500, not 1500.
 const figure = (n) =>
-  new Intl.NumberFormat(language === "fr" ? "fr-CA" : "en-CA").format(n);
+  new Intl.NumberFormat(language === "zh-TW" ? "zh-TW" : "en-CA").format(n);
 // Notifications carry their parts, so each person reads them in their own
 // language. Older ones keep the English text they were saved with.
 const assignmentSuffix = (n) =>
@@ -64,9 +64,7 @@ function notificationText(n) {
     return labelled(who, n.excerpt);
   if (n.type === "alert" && n.label) {
     const target = n.target
-      ? language === "fr"
-        ? ` « ${n.target} »`
-        : ` “${n.target}”`
+      ? ` “${n.target}”`
       : "";
     // Guests who joined a board together come as one alert with how many.
     if (n.count > 0) {
@@ -102,7 +100,7 @@ function shownHTML(n) {
 function timeHTML(at) {
   const date = new Date(at);
   if (Number.isNaN(date.getTime())) return "";
-  return `<time datetime="${date.toISOString()}">${escape(date.toLocaleString(language === "fr" ? "fr-CA" : "en-CA", { dateStyle: "medium", timeStyle: "short" }))}</time>`;
+  return `<time datetime="${date.toISOString()}">${escape(date.toLocaleString(language === "zh-TW" ? "zh-TW" : "en-CA", { dateStyle: "medium", timeStyle: "short" }))}</time>`;
 }
 // Which board a notification is about, as two from different boards would
 // otherwise read the same.
@@ -1055,122 +1053,122 @@ export function createOrganizationHome({
 }
 
 addTranslations({
-  Spaces: "Espaces",
-  "due {date}": "échéance le {date}",
-  Unread: "Non lue",
-  "one|{count} unread": "{count} non lue",
-  "{count} unread": "{count} non lues",
-  "More than {count} unread": "Plus de {count} non lues",
-  "and 1 more": "et 1 autre",
-  "and {count} more": "et {count} autres",
-  Someone: "Quelqu’un",
-  "A participant": "Un participant",
+  Spaces: "空間",
+  "due {date}": "到期日 {date}",
+  Unread: "未讀",
+  "one|{count} unread": "{count} 則未讀",
+  "{count} unread": "{count} 則未讀",
+  "More than {count} unread": "超過 {count} 則未讀",
+  "and 1 more": "以及另外 1 個",
+  "and {count} more": "以及另外 {count} 個",
+  Someone: "某人",
+  "A participant": "一位參與者",
   "Anyone with a board’s link was given more access":
-    "Toute personne ayant le lien d’un tableau a obtenu plus d’accès",
+    "任何擁有白板連結的人都獲得了更多存取權限",
   "A board was opened to anyone with the link":
-    "Un tableau a été ouvert à toute personne ayant le lien",
-  "A guest joined a board": "Un invité s’est joint à un tableau",
+    "一個白板已開放給任何擁有連結的人",
+  "A guest joined a board": "一位訪客加入了白板",
   "one|{count} more guest joined a board":
-    "{count} autre invité s’est joint à un tableau",
+    "又有 {count} 位訪客加入白板",
   "{count} more guests joined a board":
-    "{count} autres invités se sont joints à un tableau",
-  "Board permissions changed": "Les autorisations d’un tableau ont changé",
-  "A board was given a new owner": "Un tableau a un nouveau propriétaire",
-  "An organization role changed": "Un rôle dans l’organisation a changé",
-  "An API key was created": "Une clé d’API a été créée",
-  "Organization policy changed": "La politique de l’organisation a changé",
-  "Join an organization": "Se joindre à une organisation",
-  "Set up an organization": "Créer une organisation",
-  "Organization boards": "Tableaux de l’organisation",
-  Notifications: "Notifications",
-  "Organization library": "Bibliothèque de l’organisation",
+    "另外 {count} 位訪客加入了白板",
+  "Board permissions changed": "白板權限已變更",
+  "A board was given a new owner": "一塊白板已指派新擁有者",
+  "An organization role changed": "組織角色已變更",
+  "An API key was created": "已建立 API 金鑰",
+  "Organization policy changed": "組織政策已變更",
+  "Join an organization": "加入組織",
+  "Set up an organization": "設定組織",
+  "Organization boards": "組織白板",
+  Notifications: "通知",
+  "Organization library": "組織資料庫",
   "Showing {shown} of {total} boards.":
-    "{shown} tableaux affichés sur {total}.",
-  "Show more boards": "Afficher plus de tableaux",
+    "顯示 {total} 個白板中的 {shown} 個。",
+  "Show more boards": "顯示更多白板",
   "Some notifications could not be loaded.":
-    "Certaines notifications n’ont pas pu être chargées.",
+    "部分通知無法載入。",
   "Could not update notifications.":
-    "Impossible de mettre à jour les notifications.",
-  "Verify your email": "Vérifier votre courriel",
-  "Verify a work email": "Vérifier un courriel professionnel",
-  "Join your organization": "Joignez-vous à votre organisation",
+    "無法更新通知。",
+  "Verify your email": "驗證你的電子郵件",
+  "Verify a work email": "驗證工作電子郵件",
+  "Join your organization": "加入您的組織",
   "Open the organization link from your administrator, or verify your work email.":
-    "Ouvrez le lien de l’organisation fourni par votre administrateur, ou vérifiez votre courriel professionnel.",
+    "開啟管理員提供的組織連結，或驗證你的工作電子郵件。",
   "Search organization boards":
-    "Rechercher dans les tableaux de l’organisation",
-  Show: "Afficher",
-  "Boards shared with me": "Tableaux partagés avec moi",
+    "搜尋組織白板",
+  Show: "顯示",
+  "Boards shared with me": "與我分享的白板",
   "All organization boards I can open":
-    "Tous les tableaux de l’organisation que je peux ouvrir",
-  "Search names and content": "Rechercher dans les noms et le contenu",
-  Hide: "Masquer",
+    "我可以開啟的所有組織白板",
+  "Search names and content": "搜尋名稱與內容",
+  Hide: "隱藏",
   // Archived boards listed with the others.
-  "archived|Include": "Inclure",
-  "Empty boards": "Tableaux vides",
-  Sort: "Trier",
-  "Last activity": "Dernière activité",
-  Created: "Création",
-  "Only archived": "Archivés seulement",
-  "More filters": "Plus de filtres",
-  "Clear filters": "Effacer les filtres",
-  board: "tableau",
-  boards: "tableaux",
-  notification: "notification",
-  notifications: "notifications",
+  "archived|Include": "包含",
+  "Empty boards": "空白白板",
+  Sort: "排序",
+  "Last activity": "上次活動",
+  Created: "已建立",
+  "Only archived": "僅已封存",
+  "More filters": "更多篩選條件",
+  "Clear filters": "清除篩選條件",
+  board: "白板",
+  boards: "個白板",
+  notification: "通知",
+  notifications: "則通知",
   "Boards your organization shares with you.":
-    "Les tableaux que votre organisation partage avec vous.",
-  "New space": "Nouvel espace",
-  "Space name": "Nom de l’espace",
-  "Create space": "Créer l’espace",
-  objects: "objets",
-  Facilitator: "Animateur",
-  "Can edit": "Peut modifier",
-  "Can comment": "Peut commenter",
-  "Can view": "Peut consulter",
-  "Open to the organization": "Ouvert à l’organisation",
-  "Open to its team": "Ouvert à son équipe",
-  "No boards found": "Aucun tableau trouvé",
+    "組織與您分享的白板。",
+  "New space": "新增空間",
+  "Space name": "空間名稱",
+  "Create space": "建立空間",
+  objects: "物件",
+  Facilitator: "引導者",
+  "Can edit": "可編輯",
+  "Can comment": "可留言",
+  "Can view": "可檢視",
+  "Open to the organization": "對組織開放",
+  "Open to its team": "對其團隊開放",
+  "No boards found": "找不到白板",
   "Try other filters, or search all organization boards.":
-    "Essayez d’autres filtres ou cherchez dans tous les tableaux de l’organisation.",
+    "嘗試其他篩選條件，或搜尋組織中的所有白板。",
   "Email me about mentions, replies, and tasks assigned to me":
-    "M’envoyer un courriel pour les mentions, les réponses et les tâches qui me sont assignées",
+    "當有人提及我、回覆我或指派任務給我時，以電子郵件通知我",
   "Verify your email to receive notifications by email.":
-    "Vérifiez votre courriel pour recevoir les notifications par courriel.",
-  "Mark all as read": "Tout marquer comme lu",
-  Mention: "Mention",
-  "Security alert": "Alerte de sécurité",
-  Assignment: "Affectation",
-  Update: "Mise à jour",
-  "You're all caught up.": "Vous êtes à jour.",
-  "Organization link": "Lien de l’organisation",
+    "請驗證您的電子郵件，以透過電子郵件接收通知。",
+  "Mark all as read": "全部標示為已讀",
+  Mention: "提及",
+  "Security alert": "安全性警示",
+  Assignment: "指派",
+  Update: "更新",
+  "You're all caught up.": "您已看完所有內容。",
+  "Organization link": "組織連結",
   "Sign in with Puter. If your organization uses domain capture, you can join by verifying your work email instead of an invitation.":
-    "Connectez-vous avec Puter. Si votre organisation utilise la capture de domaine, vous pouvez vous joindre en vérifiant votre courriel professionnel plutôt qu’avec une invitation.",
-  "Join organization": "Se joindre à l’organisation",
-  "Join {name} at {host}?": "Se joindre à {name} à l’adresse {host}?",
+    "使用 Puter 登入。如果你的組織使用網域擷取，你可以驗證工作電子郵件來加入，無須邀請。",
+  "Join organization": "加入組織",
+  "Join {name} at {host}?": "要在 {host} 加入 {name} 嗎？",
   "This replaces {name} as your organization.":
-    "Cette organisation remplacera {name}.",
-  "this organization": "cette organisation",
-  "Confirm and join": "Confirmer et se joindre",
+    "這將取代 {name}，成為你的組織。",
+  "this organization": "此組織",
+  "Confirm and join": "確認並加入",
   "Paste the organization link your administrator sent you.":
-    "Collez le lien de l’organisation que votre administrateur vous a envoyé.",
-  "You're in the organization.": "Vous faites partie de l’organisation.",
-  "Welcome to the organization.": "Bienvenue dans l’organisation.",
-  "Work email": "Courriel professionnel",
-  "Send code": "Envoyer le code",
-  "Six-digit code": "Code à six chiffres",
-  Verify: "Vérifier",
+    "貼上管理員傳送給您的組織連結。",
+  "You're in the organization.": "您已加入該組織。",
+  "Welcome to the organization.": "歡迎加入組織。",
+  "Work email": "工作電子郵件",
+  "Send code": "傳送驗證碼",
+  "Six-digit code": "六位數驗證碼",
+  Verify: "驗證",
   "We sent a code. It expires in 15 minutes.":
-    "Nous avons envoyé un code. Il expire dans 15 minutes.",
+    "我們已傳送驗證碼，將於 15 分鐘後到期。",
   "Email verified. You're in the organization.":
-    "Courriel vérifié. Vous faites partie de l’organisation.",
-  "Email verified.": "Courriel vérifié.",
+    "電子郵件已驗證。你已加入組織。",
+  "Email verified.": "電子郵件已驗證。",
   "Your Puter account becomes the organization's account owner. Organization boards, audit logs, and settings are stored in this account.":
-    "Votre compte Puter devient le compte titulaire de l’organisation. Les tableaux, les journaux d’audit et les paramètres de l’organisation sont stockés dans ce compte.",
-  "Email domains (optional)": "Domaines de courriel (facultatif)",
-  "Create organization": "Créer l’organisation",
-  "Organization ready": "Organisation prête",
+    "您的 Puter 帳戶將成為組織的帳戶擁有者。組織白板、稽核記錄與設定皆儲存於此帳戶。",
+  "Email domains (optional)": "電子郵件網域（選填）",
+  "Create organization": "建立組織",
+  "Organization ready": "組織已就緒",
   "Share this link so people can join. You can create invitations and turn on domain capture in Organization settings.":
-    "Partagez ce lien pour que les gens puissent se joindre. Vous pouvez créer des invitations et activer la capture de domaine dans les paramètres de l’organisation.",
-  "Preparing collaboration…": "Préparation de la collaboration…",
-  "Starting collaboration…": "Démarrage de la collaboration…",
+    "分享此連結，讓其他人加入。您可以在組織設定中建立邀請並開啟網域擷取。",
+  "Preparing collaboration…": "正在準備協作…",
+  "Starting collaboration…": "正在開始協作…",
 });

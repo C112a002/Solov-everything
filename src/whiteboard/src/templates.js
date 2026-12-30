@@ -74,7 +74,8 @@ export function searchTemplates(query = "", category = "") {
     words.every((word) => matchesWord(nameText.get(def.id), word));
   return [...found.filter(named), ...found.filter((def) => !named(def))];
 }
-const languageIndex = (lang) => (lang === "fr" ? 1 : 0);
+// Template name/description arrays are [English, French]; zh-TW uses English.
+const languageIndex = () => 0;
 // Text without its own color follows the theme and turns light in dark
 // mode; on a light shape, note, or table it keeps dark ink instead.
 const lightFill = (hex) => {
@@ -108,7 +109,7 @@ function inkOnLightFills(items) {
 export function fromTemplate(id, lang = "en") {
   const definition = TEMPLATE_CATALOG.find((t) => t.id === id);
   if (!definition)
-    return board(lang === "fr" ? "Tableau sans titre" : "Untitled board");
+    return board(lang === "zh-TW" ? "未命名白板" : "Untitled board");
   const kit = createKit(lang);
   builders.get(id)(kit);
   const b = board(definition.name[languageIndex(lang)]);
@@ -118,7 +119,7 @@ export function fromTemplate(id, lang = "en") {
       i.lang === undefined &&
       (i.text || i.alt || i.cells?.some((row) => row.some(Boolean)))
     )
-      i.lang = lang === "fr" ? "fr-CA" : "en";
+      i.lang = lang === "zh-TW" ? "zh-TW" : "en";
   inferParents(b.items);
   updateConnectors(b.items);
   inkOnLightFills(b.items);

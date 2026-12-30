@@ -1,11 +1,11 @@
 import { addTranslations } from "./i18n.js";
 
 addTranslations({
-  Apps: "Applications",
-  "Open in new tab": "Ouvrir dans un nouvel onglet",
-  "Open apps in a new tab": "Ouvrir les applications dans un nouvel onglet",
-  "Your Puter apps": "Vos applications Puter",
-  "Loading apps": "Chargement des applications",
+  Apps: "應用程式",
+  "Open in new tab": "在新分頁開啟",
+  "Open apps in a new tab": "在新分頁開啟應用程式",
+  "Your Puter apps": "你的 Puter 應用程式",
+  "Loading apps": "正在載入應用程式",
 });
 
 export const APPS_EMBED_URL = "https://puter.com/embed/apps";

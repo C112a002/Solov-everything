@@ -173,7 +173,7 @@ export function attachMentions(field, people) {
 }
 
 addTranslations({
-  "People to mention": "Personnes à mentionner",
-  "person to mention": "personne à mentionner",
-  "people to mention": "personnes à mentionner",
+  "People to mention": "要提及的人",
+  "person to mention": "要提及的人",
+  "people to mention": "要提及的人",
 });

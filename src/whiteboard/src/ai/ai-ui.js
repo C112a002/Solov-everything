@@ -267,7 +267,7 @@ async function downscale(file, max = 2000, crop) {
   }
 }
 const languageName = (value = language) =>
-  value === "fr" ? "Canadian French" : "English";
+  value === "zh-TW" ? "Traditional Chinese (Taiwan)" : "English";
 
 export function createAI({
   org,
@@ -872,83 +872,83 @@ export function createAI({
 
 addTranslations({
   "You’re viewing a different board. Return to the original board to use this draft, or close this dialog and open AI again.":
-    "Vous consultez un autre tableau. Revenez au tableau d’origine pour utiliser ce brouillon, ou fermez cette fenêtre et rouvrez l’assistant IA.",
+    "你正在檢視不同的白板。請返回原本的白板以使用此草稿，或關閉此對話框並重新開啟 AI。",
   "Your request changed while AI was working. It has been kept. Generate again to use it.":
-    "Votre demande a changé pendant le travail de l’IA. Elle a été conservée. Relancez la génération pour l’utiliser.",
-  "AI assistant": "Assistant IA",
+    "AI 處理期間你的要求已變更，該要求已保留。請再次生成以使用它。",
+  "AI assistant": "AI 助理",
   "Requests go through your organization, which controls these features and records their use in the audit log.":
-    "Les demandes passent par votre organisation, qui contrôle ces fonctions et en consigne l’utilisation dans le journal d’audit.",
+    "請求會經由您的組織處理；組織會控管這些功能，並在稽核日誌中記錄其使用情況。",
   "Requests use Puter AI with your Puter account. Board content you choose is sent to the AI model.":
-    "Les demandes utilisent l’IA de Puter avec votre compte Puter. Le contenu du tableau que vous choisissez est envoyé au modèle d’IA.",
+    "請求會使用您的 Puter 帳戶透過 Puter AI 處理。您選取的白板內容會傳送給 AI 模型。",
   "Your organization has turned off AI features.":
-    "Votre organisation a désactivé les fonctions d’IA.",
+    "您的組織已關閉 AI 功能。",
   "Your organization has turned off this AI feature.":
-    "Votre organisation a désactivé cette fonction d’IA.",
+    "你的組織已停用此 AI 功能。",
   "This board’s organization has turned off AI features.":
-    "L’organisation de ce tableau a désactivé les fonctions d’IA.",
+    "此白板的組織已關閉 AI 功能。",
   "This board’s organization has turned off this AI feature.":
-    "L’organisation de ce tableau a désactivé cette fonction d’IA.",
+    "此白板所屬組織已關閉此 AI 功能。",
   "AI features are turned off on this device.":
-    "Les fonctions d’IA sont désactivées sur cet appareil.",
-  "Puter AI is not available.": "L’IA de Puter n’est pas disponible.",
-  Summarize: "Résumer",
-  "The selected objects": "Les objets sélectionnés",
-  "The whole board": "Le tableau entier",
-  "Group into themes": "Regrouper par thème",
+    "此裝置上的 AI 功能已停用。",
+  "Puter AI is not available.": "Puter AI 目前無法使用。",
+  Summarize: "製作摘要",
+  "The selected objects": "選取的物件",
+  "The whole board": "整個白板",
+  "Group into themes": "分組為主題",
   "Select two or more sticky notes":
-    "Sélectionnez au moins deux notes adhésives",
-  "Photo to sticky notes": "Photo en notes adhésives",
-  "Turn handwritten notes into digital ones": "Numériser des notes manuscrites",
-  "Generate ideas": "Générer des idées",
-  "Sticky notes from a prompt": "Notes adhésives à partir d’une consigne",
+    "選取兩張以上的便利貼",
+  "Photo to sticky notes": "將照片轉為便利貼",
+  "Turn handwritten notes into digital ones": "將手寫筆記轉成數位筆記",
+  "Generate ideas": "產生想法",
+  "Sticky notes from a prompt": "依提示詞產生便利貼",
   "Allow AI features on this device":
-    "Autoriser les fonctions d’IA sur cet appareil",
-  "There is no text to summarize.": "Il n’y a aucun texte à résumer.",
-  "Summarizing…": "Résumé en cours…",
-  "ai|Summary": "Résumé",
-  Copy: "Copier",
-  "Add to board": "Ajouter au tableau",
+    "允許在此裝置上使用 AI 功能",
+  "There is no text to summarize.": "沒有可摘要的文字。",
+  "Summarizing…": "正在摘要…",
+  "ai|Summary": "摘要",
+  Copy: "複製",
+  "Add to board": "加入白板",
   "Summary ready. Review it before adding it to the board.":
-    "Résumé prêt. Relisez-le avant de l’ajouter au tableau.",
+    "摘要已就緒。加入白板前請先檢視。",
   "Some source text was shortened or left out to fit the summary limit. Check the original content before using this summary.":
-    "Une partie du texte source a été raccourcie ou omise pour respecter la limite du résumé. Vérifiez le contenu original avant d’utiliser ce résumé.",
-  "Copied.": "Copié.",
-  "Summary added.": "Résumé ajouté.",
+    "部分來源文字已縮短或省略，以符合摘要長度限制。使用此摘要前請檢查原始內容。",
+  "Copied.": "已複製。",
+  "Summary added.": "已新增摘要。",
   "Select two or more sticky notes with text.":
-    "Sélectionnez au moins deux notes adhésives contenant du texte.",
+    "請選取兩張以上含有文字的便利貼。",
   "Select up to 300 sticky notes at a time.":
-    "Sélectionnez jusqu’à 300 notes adhésives à la fois.",
-  "Finding themes…": "Recherche de thèmes…",
-  Theme: "Thème",
-  Other: "Autre",
-  "Suggested themes": "Thèmes proposés",
-  "Theme name": "Nom du thème",
-  notes: "notes",
-  "Arrange into frames": "Disposer dans des cadres",
+    "一次最多選取 300 張便利貼。",
+  "Finding themes…": "正在尋找主題…",
+  Theme: "主題",
+  Other: "其他",
+  "Suggested themes": "建議主題",
+  "Theme name": "主題名稱",
+  notes: "張便利貼",
+  "Arrange into frames": "排列至框架中",
   "Review the themes, rename them if needed, then arrange.":
-    "Examinez les thèmes, renommez-les au besoin, puis disposez-les.",
+    "檢視這些主題，必要時重新命名，然後排列。",
   "Notes arranged into themes. Undo restores them.":
-    "Notes regroupées par thème. Annulez pour les rétablir.",
-  "Reading the photo…": "Lecture de la photo…",
+    "筆記已依主題排列。復原可將其還原。",
+  "Reading the photo…": "正在讀取照片…",
   "No ideas came back. Try rewording the request.":
-    "Aucune idée n’a été proposée. Essayez de reformuler la demande.",
+    "沒有產生任何想法。請試著換個說法提出要求。",
   "No sticky notes were found in this photo.":
-    "Aucune note adhésive n’a été trouvée sur cette photo.",
+    "在這張照片中找不到便利貼。",
   "Check the transcription. Edit or remove notes before adding them.":
-    "Vérifiez la transcription. Modifiez ou retirez des notes avant de les ajouter.",
-  "What should the ideas be about?": "Sur quoi les idées doivent-elles porter?",
-  "How many sticky notes": "Nombre de notes adhésives",
-  Generate: "Générer",
-  "Generating ideas…": "Génération d’idées…",
+    "請檢查轉錄內容。新增筆記前，請先編輯或移除筆記。",
+  "What should the ideas be about?": "想法應該圍繞什麼主題？",
+  "How many sticky notes": "便利貼數量",
+  Generate: "產生",
+  "Generating ideas…": "正在產生想法…",
   "Review the ideas before adding them.":
-    "Examinez les idées avant de les ajouter.",
-  "One sticky note per line": "Une note adhésive par ligne",
-  "Add sticky notes": "Ajouter des notes adhésives",
-  "{count} sticky note added.": "{count} note adhésive ajoutée.",
-  "{count} sticky notes added.": "{count} notes adhésives ajoutées.",
-  "Enter at least one line to add.": "Saisissez au moins une ligne à ajouter.",
-  "The AI reply could not be read.": "La réponse de l’IA n’a pas pu être lue.",
-  "This image could not be read.": "Cette image n’a pas pu être lue.",
+    "新增想法前請先檢視。",
+  "One sticky note per line": "每行一張便利貼",
+  "Add sticky notes": "新增便利貼",
+  "{count} sticky note added.": "已新增 {count} 張便利貼。",
+  "{count} sticky notes added.": "已新增 {count} 張便利貼。",
+  "Enter at least one line to add.": "請輸入至少一行要新增的內容。",
+  "The AI reply could not be read.": "無法讀取 AI 回覆。",
+  "This image could not be read.": "無法讀取此圖片。",
   "This would exceed the board limit of 5,000 objects.":
-    "Cela dépasserait la limite de 5 000 objets par tableau.",
+    "這會超過白板 5,000 個物件的上限。",
 });

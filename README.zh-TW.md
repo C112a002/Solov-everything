@@ -1,4 +1,3 @@
-<p align="center"><img src="assets/everything.png" width="300" alt="Everything"></p>
 
 <h3 align="center">全世界的軟體，從零重建，全部開源。</h3>
 

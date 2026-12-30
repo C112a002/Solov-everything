@@ -25,7 +25,7 @@ function screen(...children) {
 
 function loading(text = 'Opening your notebooks...') {
   root.setAttribute('aria-busy', 'true');
-  root.replaceChildren(h('div.splash', { role: 'status' }, h('img.splash-logo', { src: './favicon.svg', alt: '' }), h('div.spinner'), h('p', text)));
+  root.replaceChildren(h('div.splash', { role: 'status' }, h('img.splash-logo', { src: './solov-icon.svg', alt: '' }), h('div.spinner'), h('p', text)));
 }
 
 function signInScreen(onSignedIn) {
@@ -47,7 +47,7 @@ function signInScreen(onSignedIn) {
   });
   const feature = (ic, text) => h('li', icon(ic, 18, undefined, { plain: true }), h('span', text));
   screen(
-    h('img.splash-logo', { src: './favicon.svg', alt: '' }),
+    h('img.splash-logo', { src: './solov-icon.svg', alt: '' }),
     h('h1.splash-title', 'Notes'),
     h('p.splash-sub', 'A free-form digital notebook for everything you want to remember.'),
     h('ul.splash-features',
@@ -136,7 +136,7 @@ async function viewShared(url) {
   document.title = `${title || 'Shared page'} - Notes`;
   const host = h('div.canvas-col');
   root.replaceChildren(h('div.shared-view',
-    h('header.read-only-banner', { role: 'banner' }, h('img', { src: './favicon.svg', alt: '', width: 20, height: 20 }), h('strong', 'Notes'), h('span.banner-wide', 'Shared read-only page'), h('span.banner-narrow', 'Read-only'), h('span.spacer'), Number.isNaN(published.getTime()) ? null : h('span', h('span.banner-published', 'Published '), published.toLocaleDateString())),
+    h('header.read-only-banner', { role: 'banner' }, h('img', { src: './solov-icon.svg', alt: '', width: 20, height: 20 }), h('strong', 'Notes'), h('span.banner-wide', 'Shared read-only page'), h('span.banner-narrow', 'Read-only'), h('span.spacer'), Number.isNaN(published.getTime()) ? null : h('span', h('span.banner-published', 'Published '), published.toLocaleDateString())),
     h('main#main.main', host),
   ));
   installTooltips(document);

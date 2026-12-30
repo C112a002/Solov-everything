@@ -14,7 +14,7 @@ import { App } from './ui/app.js';
 const root = document.getElementById('app');
 applyTheme();
 
-const logo = () => h('img.splash-logo', { src: './icon-192.png', alt: '', width: 56, height: 56 });
+const logo = () => h('img.splash-logo', { src: './solov-icon.svg', alt: '', width: 56, height: 56 });
 
 function screen(...children) {
   root.removeAttribute('aria-busy');

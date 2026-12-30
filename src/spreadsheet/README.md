@@ -1,4 +1,4 @@
-<img src="./icon.png" alt="Spreadsheet icon" width="80" height="80" />
+<img src="./public/solov-icon.svg" alt="Solov Spreadsheet icon" width="80" height="80" />
 
 # Spreadsheet
 
